@@ -1,11 +1,4 @@
-# 二进制包（GitHub 单文件上限 100MB）
-*.jar
-*.war
-*.tar.gz
-*.tgz
-*.zip
-
-# 构建产物与依赖
+# 构建产物与依赖（当前无此类文件，防御性保留）
 target/
 node_modules/
 *.class
