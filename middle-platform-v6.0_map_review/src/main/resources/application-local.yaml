@@ -1,0 +1,104 @@
+spring:
+  data:
+    mongodb:
+      #      uri: mongodb://mushiny:q1w2e3r4@127.0.0.1:27017/mushiny?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      #uri: mongodb://127.0.0.1:27017/coordinator?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      #      uri: mongodb://coordinator:coordinator@192.168.0.21:27017/coordinator?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      #uri: mongodb://latent-lifting-wcs:latent-lifting-wcs@192.168.0.11:27017/latent-lifting-wcs?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      #uri: mongodb://wcs:wcs@52.83.193.245:10106/wcs?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+#      uri: mongodb://127.0.0.1:27017/wcs?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      uri: mongodb://127.0.0.1:27017/wcs?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 300MB
+      max-request-size: 300MB
+
+server:
+  port: 8088
+  servlet:
+    context-path:
+
+currentUrl: "http://127.0.0.1:8088"
+
+thread_sleep_time: 10
+
+highAvailable: false
+
+certificateUrl: "http://irms-auth.mushiny.com"
+
+influxdb:
+  bucket: "irms"
+  org: "mushiny"
+  url: "http://127.0.0.1:8086"
+  token: "yEx8RbiElsWIA3QCA3gjKRDS8KTkqpDvHYdpyTbPE7YlOrKdYWq0sgl9EeQ8UB4vcje3Bl6Qy58nWL2Ddo9uzQ=="
+
+sftp:
+  ip: 52.83.230.100
+  port: 22
+  username: staging
+  password: ailOozM02xafgxz+
+  filePath: /data/log_test
+
+
+
+
+
+outerApi:
+  value:
+    searchBin: /dispatcher/searchBin
+    conveyorPortInquiry: /conveyorPortInquiry
+    conveyorPortResult: /conveyorPortResult
+
+# SFE4J configuration
+sfe4j:
+  base-dir-path: ${BASE_DIR_PATH:${user.home}\logs}
+  restrict-to-base-dir: ${RESTRICT_TO_BASE_DIR:true}
+  title: ${TITLE:SFE4J}
+  description: ${DESCRIPTION:Log explorer}
+  quick-links:
+    middle-platform: middle-platform #日志快捷目录
+    adapter: adapter #日志快捷目录
+    hardware: hardware #日志快捷目录
+
+onlineUpgrade:
+  upgrade:
+    be:
+      path: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/be
+      plugin: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/be/plugin
+      okName: middle_platform_be_update.ok
+    fe:
+      path: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe
+      ui: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe/ui
+      help_doc: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe/help_doc
+      pda: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe/pda
+      pda_apk: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe/pda_apk
+      okName: middle_platform_fe_update.ok
+      ui_plugin: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade/fe/ui_plugin
+  backup: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/backup
+  deployment:
+    be:
+      path: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/deployment/be
+      plugin: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/deployment/be/plugin
+    fe:
+      path: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/deployment/fe
+      plugin: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/deployment/fe/ui
+  user: ${BASE_DIR_PATH:${user.home}/mushiny_middleplatform/middle_platform_home}/upgrade
+
+#onlineUpgrade:
+#  upgrade:
+#    be:
+#      path: ${mushiny_middleplatform_upgrade_be_dir}
+#      plugin: ${mushiny_middleplatform_upgrade_be_dir}/plugin
+#      okName: middle_platform_be_update.ok
+#    fe:
+#      path: ${mushiny_middleplatform_upgrade_fe_dir}
+#      ui: ${mushiny_middleplatform_upgrade_fe_ui_dir}
+#      help_doc: ${mushiny_middleplatform_upgrade_fe_helpdoc_dir}
+#      pda: ${mushiny_middleplatform_upgrade_fe_pda_dir}
+#      pda_apk: ${mushiny_middleplatform_upgrade_fe_pda_apk_dir}
+#      okName: middle_platform_fe_update.ok
+#  backup:
+#    be: ${mushiny_middleplatform_backup_be_dir}
+#    fe: ${mushiny_middleplatform_backup_fe_dir}
+
