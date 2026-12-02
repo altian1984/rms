@@ -1,0 +1,6 @@
+version: ${git.build.version}
+git commit: ${git.commit.id.abbrev}
+git branch: ${git.branch}
+build time: ${git.build.time}
+
+Copyright@2019 Mushiny

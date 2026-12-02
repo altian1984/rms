@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[9404],{79404:(e,t,u)=>{u.r(t),u.d(t,{default:()=>l});var a=u(96540);let l=(0,a.memo)(e=>{let{}=e;return a.createElement("div",null,"DataBase")})}}]);

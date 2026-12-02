@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[259],{259:(e,t,l)=>{l.r(t),l.d(t,{default:()=>u});var r=l(96540);let u=(0,r.memo)(e=>{let{}=e;return r.createElement("div",null,"NetworkHealth")})}}]);

@@ -1,0 +1,1 @@
+window.synallPlugins=["plugin-rbrain-editor","plugin-toyota"];

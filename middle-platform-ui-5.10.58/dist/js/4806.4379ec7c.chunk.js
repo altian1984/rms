@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[4806],{54806:(e,l,r)=>{r.r(l),r.d(l,{default:()=>u});var t=r(96540);let u=(0,t.memo)(e=>{let{}=e;return t.createElement("div",null,"FlowReport")})}}]);

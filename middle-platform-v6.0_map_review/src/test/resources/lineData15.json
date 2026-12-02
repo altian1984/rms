@@ -1,0 +1,9270 @@
+{
+  "16-14": {
+    "id": "16-14",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "16-17": {
+    "id": "16-17",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28040.0,
+    "source": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "33-34": {
+    "id": "33-34",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 34100.0,
+    "source": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A34",
+      "x": 12829,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "106-63": {
+    "id": "106-63",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13440.0,
+    "source": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A63",
+      "x": 20298,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "105-98": {
+    "id": "105-98",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "7-64": {
+    "id": "7-64",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 46600.0,
+    "source": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A64",
+      "x": 18862,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "39-117": {
+    "id": "39-117",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 346700.0,
+    "source": {
+      "id": "A39",
+      "x": 6036,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A117",
+      "x": 6036,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "27-24": {
+    "id": "27-24",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27540.0,
+    "source": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "72-71": {
+    "id": "72-71",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 43080.0,
+    "source": {
+      "id": "A72",
+      "x": 38443,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A71",
+      "x": 38443,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "49-50": {
+    "id": "49-50",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 30860.0,
+    "source": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "72-70": {
+    "id": "72-70",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 24120.0,
+    "source": {
+      "id": "A72",
+      "x": 38443,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A70",
+      "x": 37237,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "27-26": {
+    "id": "27-26",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A26",
+      "x": 8766,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "33-36": {
+    "id": "33-36",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 96000.0,
+    "source": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A36",
+      "x": 11124,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "44-43": {
+    "id": "44-43",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 31160.0,
+    "source": {
+      "id": "A44",
+      "x": 32349,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "10-9": {
+    "id": "10-9",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "80-22": {
+    "id": "80-22",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "7-6": {
+    "id": "7-6",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "100-95": {
+    "id": "100-95",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "111-112": {
+    "id": "111-112",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "83-82": {
+    "id": "83-82",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "7-8": {
+    "id": "7-8",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "111-110": {
+    "id": "111-110",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "83-84": {
+    "id": "83-84",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28040.0,
+    "source": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "100-99": {
+    "id": "100-99",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "11-10": {
+    "id": "11-10",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 153960.0,
+    "source": {
+      "id": "A11",
+      "x": 30791,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "98-105": {
+    "id": "98-105",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "106-105": {
+    "id": "106-105",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "9-10": {
+    "id": "9-10",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "94-99": {
+    "id": "94-99",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "106-107": {
+    "id": "106-107",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "79-24": {
+    "id": "79-24",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "38-31": {
+    "id": "38-31",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 96000.0,
+    "source": {
+      "id": "A38",
+      "x": 7754,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "33-29": {
+    "id": "33-29",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 8520.0,
+    "source": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "22-20": {
+    "id": "22-20",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "94-95": {
+    "id": "94-95",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "22-23": {
+    "id": "22-23",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "22-24": {
+    "id": "22-24",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "94-93": {
+    "id": "94-93",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "49-48": {
+    "id": "49-48",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 32680.0,
+    "source": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "118-117": {
+    "id": "118-117",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 34360.0,
+    "source": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A117",
+      "x": 6036,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "49-46": {
+    "id": "49-46",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 30560.0,
+    "source": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A46",
+      "x": 32319,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "83-86": {
+    "id": "83-86",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "118-119": {
+    "id": "118-119",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 33840.0,
+    "source": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "20-81": {
+    "id": "20-81",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "84-83": {
+    "id": "84-83",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28040.0,
+    "source": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "111-102": {
+    "id": "111-102",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "103-104": {
+    "id": "103-104",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "35-121": {
+    "id": "35-121",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 346700.0,
+    "source": {
+      "id": "A35",
+      "x": 12829,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A121",
+      "x": 12829,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "4-13": {
+    "id": "4-13",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 122700.0,
+    "source": {
+      "id": "A4",
+      "x": 4764,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A13",
+      "x": 4764,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "84-85": {
+    "id": "84-85",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A85",
+      "x": 3982,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "103-100": {
+    "id": "103-100",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "10-11": {
+    "id": "10-11",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 153960.0,
+    "source": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A11",
+      "x": 30791,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "103-102": {
+    "id": "103-102",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "56-55": {
+    "id": "56-55",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 43080.0,
+    "source": {
+      "id": "A56",
+      "x": 23811,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "123-69": {
+    "id": "123-69",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 14420.0,
+    "source": {
+      "id": "A123",
+      "x": 37237,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A69",
+      "x": 37237,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "89-90": {
+    "id": "89-90",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "90-89": {
+    "id": "90-89",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "118-38": {
+    "id": "118-38",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 346700.0,
+    "source": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A38",
+      "x": 7754,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "95-94": {
+    "id": "95-94",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "95-96": {
+    "id": "95-96",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A96",
+      "x": 17472,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "21-23": {
+    "id": "21-23",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "21-20": {
+    "id": "21-20",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "60-116": {
+    "id": "60-116",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 14360.0,
+    "source": {
+      "id": "A60",
+      "x": 23811,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "67-68": {
+    "id": "67-68",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 43080.0,
+    "source": {
+      "id": "A67",
+      "x": 36030,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A68",
+      "x": 36030,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "43-50": {
+    "id": "43-50",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 31460.0,
+    "source": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "67-66": {
+    "id": "67-66",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 104780.0,
+    "source": {
+      "id": "A67",
+      "x": 36030,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A66",
+      "x": 30791,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "112-52": {
+    "id": "112-52",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 14360.0,
+    "source": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A52",
+      "x": 23811,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "48-66": {
+    "id": "48-66",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 87060.0,
+    "source": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A66",
+      "x": 30791,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "6-7": {
+    "id": "6-7",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "90-79": {
+    "id": "90-79",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "114-109": {
+    "id": "114-109",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "71-124": {
+    "id": "71-124",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 14420.0,
+    "source": {
+      "id": "A71",
+      "x": 38443,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A124",
+      "x": 38443,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "89-88": {
+    "id": "89-88",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "8-63": {
+    "id": "8-63",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 46600.0,
+    "source": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A63",
+      "x": 20298,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "32-31": {
+    "id": "32-31",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 33840.0,
+    "source": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "103-110": {
+    "id": "103-110",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "89-80": {
+    "id": "89-80",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "78-77": {
+    "id": "78-77",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A78",
+      "x": 3982,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "90-78": {
+    "id": "90-78",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27540.0,
+    "source": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A78",
+      "x": 3982,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "51-52": {
+    "id": "51-52",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 43080.0,
+    "source": {
+      "id": "A51",
+      "x": 25965,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A52",
+      "x": 23811,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "73-74": {
+    "id": "73-74",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 43080.0,
+    "source": {
+      "id": "A73",
+      "x": 39665,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A74",
+      "x": 39665,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "51-54": {
+    "id": "51-54",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A51",
+      "x": 25965,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "32-37": {
+    "id": "32-37",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 96000.0,
+    "source": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A37",
+      "x": 9446,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "43-44": {
+    "id": "43-44",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 31160.0,
+    "source": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A44",
+      "x": 32349,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "114-113": {
+    "id": "114-113",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "114-115": {
+    "id": "114-115",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "43-41": {
+    "id": "43-41",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 76680.0,
+    "source": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A41",
+      "x": 30791,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "37-32": {
+    "id": "37-32",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 96000.0,
+    "source": {
+      "id": "A37",
+      "x": 9446,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "101-96": {
+    "id": "101-96",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A96",
+      "x": 17472,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "38-118": {
+    "id": "38-118",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 346700.0,
+    "source": {
+      "id": "A38",
+      "x": 7754,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "119-118": {
+    "id": "119-118",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 33840.0,
+    "source": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "79-77": {
+    "id": "79-77",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27540.0,
+    "source": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "91-76": {
+    "id": "91-76",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13220.0,
+    "source": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A76",
+      "x": 4764,
+      "y": -21528,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "109-110": {
+    "id": "109-110",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "109-104": {
+    "id": "109-104",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "114-56": {
+    "id": "114-56",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 14360.0,
+    "source": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A56",
+      "x": 23811,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "32-29": {
+    "id": "32-29",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 25040.0,
+    "source": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "109-108": {
+    "id": "109-108",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "24-79": {
+    "id": "24-79",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "48-49": {
+    "id": "48-49",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 32680.0,
+    "source": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "48-47": {
+    "id": "48-47",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 31460.0,
+    "source": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A47",
+      "x": 32364,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "119-120": {
+    "id": "119-120",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 33560.0,
+    "source": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "13-76": {
+    "id": "13-76",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 110860.0,
+    "source": {
+      "id": "A13",
+      "x": 4764,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A76",
+      "x": 4764,
+      "y": -21528,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "21-19": {
+    "id": "21-19",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "5-12": {
+    "id": "5-12",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 122700.0,
+    "source": {
+      "id": "A5",
+      "x": 8766,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A12",
+      "x": 8766,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "78-90": {
+    "id": "78-90",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27540.0,
+    "source": {
+      "id": "A78",
+      "x": 3982,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "15-17": {
+    "id": "15-17",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "84-91": {
+    "id": "84-91",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 17060.0,
+    "source": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "100-101": {
+    "id": "100-101",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "15-14": {
+    "id": "15-14",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28040.0,
+    "source": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "97-106": {
+    "id": "97-106",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "57-58": {
+    "id": "57-58",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 43080.0,
+    "source": {
+      "id": "A57",
+      "x": 23811,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "100-103": {
+    "id": "100-103",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "18-82": {
+    "id": "18-82",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "65-6": {
+    "id": "65-6",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 46600.0,
+    "source": {
+      "id": "A65",
+      "x": 17472,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "26-25": {
+    "id": "26-25",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27540.0,
+    "source": {
+      "id": "A26",
+      "x": 8766,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "120-36": {
+    "id": "120-36",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 346700.0,
+    "source": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A36",
+      "x": 11124,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "26-27": {
+    "id": "26-27",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A26",
+      "x": 8766,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "15-19": {
+    "id": "15-19",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "110-111": {
+    "id": "110-111",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "81-20": {
+    "id": "81-20",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "110-113": {
+    "id": "110-113",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "68-67": {
+    "id": "68-67",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 43080.0,
+    "source": {
+      "id": "A68",
+      "x": 36030,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A67",
+      "x": 36030,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "14-12": {
+    "id": "14-12",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 124080.0,
+    "source": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A12",
+      "x": 8766,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "20-18": {
+    "id": "20-18",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "124-71": {
+    "id": "124-71",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 14420.0,
+    "source": {
+      "id": "A124",
+      "x": 38443,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A71",
+      "x": 38443,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "79-90": {
+    "id": "79-90",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A90",
+      "x": 3982,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "14-15": {
+    "id": "14-15",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28040.0,
+    "source": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "14-16": {
+    "id": "14-16",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "85-91": {
+    "id": "85-91",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15640.0,
+    "source": {
+      "id": "A85",
+      "x": 3982,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "80-81": {
+    "id": "80-81",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "19-21": {
+    "id": "19-21",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "31-30": {
+    "id": "31-30",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 34360.0,
+    "source": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A30",
+      "x": 6036,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "92-65": {
+    "id": "92-65",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13440.0,
+    "source": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A65",
+      "x": 17472,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "104-109": {
+    "id": "104-109",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "9-62": {
+    "id": "9-62",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 46600.0,
+    "source": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A62",
+      "x": 21672,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "31-32": {
+    "id": "31-32",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 33840.0,
+    "source": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "17-83": {
+    "id": "17-83",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "52-51": {
+    "id": "52-51",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 43080.0,
+    "source": {
+      "id": "A52",
+      "x": 23811,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A51",
+      "x": 25965,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "31-38": {
+    "id": "31-38",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 96000.0,
+    "source": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A38",
+      "x": 7754,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "25-23": {
+    "id": "25-23",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "74-73": {
+    "id": "74-73",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 43080.0,
+    "source": {
+      "id": "A74",
+      "x": 39665,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A73",
+      "x": 39665,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "74-72": {
+    "id": "74-72",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 24440.0,
+    "source": {
+      "id": "A74",
+      "x": 39665,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A72",
+      "x": 38443,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "25-24": {
+    "id": "25-24",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "110-109": {
+    "id": "110-109",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "25-26": {
+    "id": "25-26",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27540.0,
+    "source": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A26",
+      "x": 8766,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "42-41": {
+    "id": "42-41",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 137160.0,
+    "source": {
+      "id": "A42",
+      "x": 37649,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A41",
+      "x": 30791,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "4-3": {
+    "id": "4-3",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 58460.0,
+    "source": {
+      "id": "A4",
+      "x": 4764,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A3",
+      "x": 1841,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "80-89": {
+    "id": "80-89",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "110-103": {
+    "id": "110-103",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "79-80": {
+    "id": "79-80",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "85-86": {
+    "id": "85-86",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28040.0,
+    "source": {
+      "id": "A85",
+      "x": 3982,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "91-85": {
+    "id": "91-85",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15640.0,
+    "source": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A85",
+      "x": 3982,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "61-116": {
+    "id": "61-116",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13440.0,
+    "source": {
+      "id": "A61",
+      "x": 23093,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "107-62": {
+    "id": "107-62",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13440.0,
+    "source": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A62",
+      "x": 21672,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "91-84": {
+    "id": "91-84",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 17060.0,
+    "source": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "36-33": {
+    "id": "36-33",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 96000.0,
+    "source": {
+      "id": "A36",
+      "x": 11124,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "106-97": {
+    "id": "106-97",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "115-108": {
+    "id": "115-108",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "76-13": {
+    "id": "76-13",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 110860.0,
+    "source": {
+      "id": "A76",
+      "x": 4764,
+      "y": -21528,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A13",
+      "x": 4764,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "96-95": {
+    "id": "96-95",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A96",
+      "x": 17472,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "115-116": {
+    "id": "115-116",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "64-7": {
+    "id": "64-7",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 46600.0,
+    "source": {
+      "id": "A64",
+      "x": 18862,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "97-64": {
+    "id": "97-64",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13440.0,
+    "source": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A64",
+      "x": 18862,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "119-37": {
+    "id": "119-37",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 346700.0,
+    "source": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A37",
+      "x": 9446,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "115-114": {
+    "id": "115-114",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "109-114": {
+    "id": "109-114",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "104-105": {
+    "id": "104-105",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "82-18": {
+    "id": "82-18",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "104-103": {
+    "id": "104-103",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "20-22": {
+    "id": "20-22",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "47-48": {
+    "id": "47-48",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 31460.0,
+    "source": {
+      "id": "A47",
+      "x": 32364,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "20-21": {
+    "id": "20-21",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "80-79": {
+    "id": "80-79",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "113-53": {
+    "id": "113-53",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 14360.0,
+    "source": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A53",
+      "x": 23811,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "86-87": {
+    "id": "86-87",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "108-107": {
+    "id": "108-107",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "86-85": {
+    "id": "86-85",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28040.0,
+    "source": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A85",
+      "x": 3982,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "108-109": {
+    "id": "108-109",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A109",
+      "x": 21672,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "86-83": {
+    "id": "86-83",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "108-105": {
+    "id": "108-105",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "58-57": {
+    "id": "58-57",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 43080.0,
+    "source": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A57",
+      "x": 23811,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "58-59": {
+    "id": "58-59",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A59",
+      "x": 25965,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "58-55": {
+    "id": "58-55",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "96-101": {
+    "id": "96-101",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A96",
+      "x": 17472,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "97-98": {
+    "id": "97-98",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "37-119": {
+    "id": "37-119",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 346700.0,
+    "source": {
+      "id": "A37",
+      "x": 9446,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "97-92": {
+    "id": "97-92",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "83-17": {
+    "id": "83-17",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "29-40": {
+    "id": "29-40",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 105000.0,
+    "source": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A40",
+      "x": 10698,
+      "y": -36576,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "3-4": {
+    "id": "3-4",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 58460.0,
+    "source": {
+      "id": "A3",
+      "x": 1841,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A4",
+      "x": 4764,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "75-6": {
+    "id": "75-6",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 75860.0,
+    "source": {
+      "id": "A75",
+      "x": 13679,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "75-5": {
+    "id": "75-5",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 98260.0,
+    "source": {
+      "id": "A75",
+      "x": 13679,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A5",
+      "x": 8766,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "19-18": {
+    "id": "19-18",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "19-15": {
+    "id": "19-15",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "70-67": {
+    "id": "70-67",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 24140.0,
+    "source": {
+      "id": "A70",
+      "x": 37237,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A67",
+      "x": 36030,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "70-69": {
+    "id": "70-69",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 43080.0,
+    "source": {
+      "id": "A70",
+      "x": 37237,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A69",
+      "x": 37237,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "30-31": {
+    "id": "30-31",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 34360.0,
+    "source": {
+      "id": "A30",
+      "x": 6036,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A31",
+      "x": 7754,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "53-54": {
+    "id": "53-54",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 43080.0,
+    "source": {
+      "id": "A53",
+      "x": 23811,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "53-113": {
+    "id": "53-113",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 14360.0,
+    "source": {
+      "id": "A53",
+      "x": 23811,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "69-70": {
+    "id": "69-70",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 43080.0,
+    "source": {
+      "id": "A69",
+      "x": 37237,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A70",
+      "x": 37237,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "63-8": {
+    "id": "63-8",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 46600.0,
+    "source": {
+      "id": "A63",
+      "x": 20298,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "115-57": {
+    "id": "115-57",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 14360.0,
+    "source": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A57",
+      "x": 23811,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "30-39": {
+    "id": "30-39",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 96000.0,
+    "source": {
+      "id": "A30",
+      "x": 6036,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A39",
+      "x": 6036,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "121-120": {
+    "id": "121-120",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 34100.0,
+    "source": {
+      "id": "A121",
+      "x": 12829,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "41-43": {
+    "id": "41-43",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 76680.0,
+    "source": {
+      "id": "A41",
+      "x": 30791,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "41-42": {
+    "id": "41-42",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 137160.0,
+    "source": {
+      "id": "A41",
+      "x": 30791,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A42",
+      "x": 37649,
+      "y": -24582,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "18-17": {
+    "id": "18-17",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "18-19": {
+    "id": "18-19",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A19",
+      "x": 8766,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "11-66": {
+    "id": "11-66",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 35900.0,
+    "source": {
+      "id": "A11",
+      "x": 30791,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A66",
+      "x": 30791,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "46-49": {
+    "id": "46-49",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 30560.0,
+    "source": {
+      "id": "A46",
+      "x": 32319,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "35-34": {
+    "id": "35-34",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 96000.0,
+    "source": {
+      "id": "A35",
+      "x": 12829,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A34",
+      "x": 12829,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "112-111": {
+    "id": "112-111",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "101-100": {
+    "id": "101-100",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "105-108": {
+    "id": "105-108",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "101-102": {
+    "id": "101-102",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "105-106": {
+    "id": "105-106",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "112-113": {
+    "id": "112-113",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "13-4": {
+    "id": "13-4",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 122700.0,
+    "source": {
+      "id": "A13",
+      "x": 4764,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A4",
+      "x": 4764,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "66-11": {
+    "id": "66-11",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 35900.0,
+    "source": {
+      "id": "A66",
+      "x": 30791,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A11",
+      "x": 30791,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "81-80": {
+    "id": "81-80",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "81-82": {
+    "id": "81-82",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "116-115": {
+    "id": "116-115",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "125-73": {
+    "id": "125-73",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 14420.0,
+    "source": {
+      "id": "A125",
+      "x": 39665,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A73",
+      "x": 39665,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "105-104": {
+    "id": "105-104",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A105",
+      "x": 20298,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "108-115": {
+    "id": "108-115",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "120-119": {
+    "id": "120-119",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 33560.0,
+    "source": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A119",
+      "x": 9446,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "18-20": {
+    "id": "18-20",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A20",
+      "x": 6384,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "24-27": {
+    "id": "24-27",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27540.0,
+    "source": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "92-97": {
+    "id": "92-97",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "59-58": {
+    "id": "59-58",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A59",
+      "x": 25965,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "121-35": {
+    "id": "121-35",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 346700.0,
+    "source": {
+      "id": "A121",
+      "x": 12829,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A35",
+      "x": 12829,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "5-75": {
+    "id": "5-75",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 98260.0,
+    "source": {
+      "id": "A5",
+      "x": 8766,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A75",
+      "x": 13679,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "16-84": {
+    "id": "16-84",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "62-9": {
+    "id": "62-9",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 46600.0,
+    "source": {
+      "id": "A62",
+      "x": 21672,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "77-27": {
+    "id": "77-27",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "24-22": {
+    "id": "24-22",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "92-93": {
+    "id": "92-93",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "24-25": {
+    "id": "24-25",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A24",
+      "x": 6384,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "69-123": {
+    "id": "69-123",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 14420.0,
+    "source": {
+      "id": "A69",
+      "x": 37237,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A123",
+      "x": 37237,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "81-88": {
+    "id": "81-88",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "22-80": {
+    "id": "22-80",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A80",
+      "x": 5617,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "29-33": {
+    "id": "29-33",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 8520.0,
+    "source": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "73-125": {
+    "id": "73-125",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 14420.0,
+    "source": {
+      "id": "A73",
+      "x": 39665,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A125",
+      "x": 39665,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "116-107": {
+    "id": "116-107",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "29-32": {
+    "id": "29-32",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 25040.0,
+    "source": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A32",
+      "x": 9446,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "61-10": {
+    "id": "61-10",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 46600.0,
+    "source": {
+      "id": "A61",
+      "x": 23093,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "82-81": {
+    "id": "82-81",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "82-83": {
+    "id": "82-83",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A83",
+      "x": 5617,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "95-100": {
+    "id": "95-100",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A95",
+      "x": 17472,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "12-14": {
+    "id": "12-14",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 124080.0,
+    "source": {
+      "id": "A12",
+      "x": 8766,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A14",
+      "x": 8766,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "59-60": {
+    "id": "59-60",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 43080.0,
+    "source": {
+      "id": "A59",
+      "x": 25965,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A60",
+      "x": 23811,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "54-51": {
+    "id": "54-51",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A51",
+      "x": 25965,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "93-98": {
+    "id": "93-98",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27800.0,
+    "source": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "54-55": {
+    "id": "54-55",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "54-53": {
+    "id": "54-53",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 43080.0,
+    "source": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A53",
+      "x": 23811,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "120-121": {
+    "id": "120-121",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 34100.0,
+    "source": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A121",
+      "x": 12829,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "45-50": {
+    "id": "45-50",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 30860.0,
+    "source": {
+      "id": "A45",
+      "x": 32334,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "23-21": {
+    "id": "23-21",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28320.0,
+    "source": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A21",
+      "x": 8766,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "23-22": {
+    "id": "23-22",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 47640.0,
+    "source": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A22",
+      "x": 6384,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "93-94": {
+    "id": "93-94",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "23-25": {
+    "id": "23-25",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A23",
+      "x": 8766,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A25",
+      "x": 8766,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "56-114": {
+    "id": "56-114",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 14360.0,
+    "source": {
+      "id": "A56",
+      "x": 23811,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "93-92": {
+    "id": "93-92",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "60-59": {
+    "id": "60-59",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 43080.0,
+    "source": {
+      "id": "A60",
+      "x": 23811,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A59",
+      "x": 25965,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "64-97": {
+    "id": "64-97",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13440.0,
+    "source": {
+      "id": "A64",
+      "x": 18862,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "62-107": {
+    "id": "62-107",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13440.0,
+    "source": {
+      "id": "A62",
+      "x": 21672,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "12-5": {
+    "id": "12-5",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 122700.0,
+    "source": {
+      "id": "A12",
+      "x": 8766,
+      "y": -15985,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A5",
+      "x": 8766,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "82-87": {
+    "id": "82-87",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "87-88": {
+    "id": "87-88",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "87-86": {
+    "id": "87-86",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A86",
+      "x": 3982,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "104-99": {
+    "id": "104-99",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "66-48": {
+    "id": "66-48",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 87060.0,
+    "source": {
+      "id": "A66",
+      "x": 30791,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A48",
+      "x": 30791,
+      "y": -15998,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "9-8": {
+    "id": "9-8",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "52-112": {
+    "id": "52-112",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 14360.0,
+    "source": {
+      "id": "A52",
+      "x": 23811,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "87-82": {
+    "id": "87-82",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A82",
+      "x": 5617,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "34-35": {
+    "id": "34-35",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 96000.0,
+    "source": {
+      "id": "A34",
+      "x": 12829,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A35",
+      "x": 12829,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "117-118": {
+    "id": "117-118",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 34360.0,
+    "source": {
+      "id": "A117",
+      "x": 6036,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A118",
+      "x": 7754,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "34-33": {
+    "id": "34-33",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 34100.0,
+    "source": {
+      "id": "A34",
+      "x": 12829,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A33",
+      "x": 11124,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "122-68": {
+    "id": "122-68",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 14420.0,
+    "source": {
+      "id": "A122",
+      "x": 36030,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A68",
+      "x": 36030,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "6-65": {
+    "id": "6-65",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 46600.0,
+    "source": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A65",
+      "x": 17472,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "71-72": {
+    "id": "71-72",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 43080.0,
+    "source": {
+      "id": "A71",
+      "x": 38443,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A72",
+      "x": 38443,
+      "y": -11645,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "98-97": {
+    "id": "98-97",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 24440.0,
+    "source": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A97",
+      "x": 18862,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "27-77": {
+    "id": "27-77",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 15340.0,
+    "source": {
+      "id": "A27",
+      "x": 6384,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "107-108": {
+    "id": "107-108",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 24440.0,
+    "source": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A108",
+      "x": 21672,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "98-99": {
+    "id": "98-99",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 22900.0,
+    "source": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "99-104": {
+    "id": "99-104",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28720.0,
+    "source": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A104",
+      "x": 20298,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "107-106": {
+    "id": "107-106",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27480.0,
+    "source": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "117-39": {
+    "id": "117-39",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 346700.0,
+    "source": {
+      "id": "A117",
+      "x": 6036,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A39",
+      "x": 6036,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "98-93": {
+    "id": "98-93",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A93",
+      "x": 17472,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "116-60": {
+    "id": "116-60",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 14360.0,
+    "source": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A60",
+      "x": 23811,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "99-100": {
+    "id": "99-100",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A100",
+      "x": 18862,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "28-40": {
+    "id": "28-40",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 119920.0,
+    "source": {
+      "id": "A28",
+      "x": 10698,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A40",
+      "x": 10698,
+      "y": -36576,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "84-16": {
+    "id": "84-16",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 15340.0,
+    "source": {
+      "id": "A84",
+      "x": 5617,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "116-61": {
+    "id": "116-61",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 13440.0,
+    "source": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A61",
+      "x": 23093,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "88-89": {
+    "id": "88-89",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 28320.0,
+    "source": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A89",
+      "x": 3982,
+      "y": -27787,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "88-87": {
+    "id": "88-87",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27800.0,
+    "source": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A87",
+      "x": 3982,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "40-28": {
+    "id": "40-28",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 119920.0,
+    "source": {
+      "id": "A40",
+      "x": 10698,
+      "y": -36576,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A28",
+      "x": 10698,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "113-110": {
+    "id": "113-110",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28420.0,
+    "source": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A110",
+      "x": 21672,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "113-114": {
+    "id": "113-114",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 25060.0,
+    "source": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A114",
+      "x": 23093,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "88-81": {
+    "id": "88-81",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 32700.0,
+    "source": {
+      "id": "A88",
+      "x": 3982,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A81",
+      "x": 5617,
+      "y": -26371,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "113-112": {
+    "id": "113-112",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 23200.0,
+    "source": {
+      "id": "A113",
+      "x": 23093,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A112",
+      "x": 23093,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "40-29": {
+    "id": "40-29",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 105000.0,
+    "source": {
+      "id": "A40",
+      "x": 10698,
+      "y": -36576,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A29",
+      "x": 10698,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "6-75": {
+    "id": "6-75",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 75860.0,
+    "source": {
+      "id": "A6",
+      "x": 17472,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A75",
+      "x": 13679,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "39-30": {
+    "id": "39-30",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 96000.0,
+    "source": {
+      "id": "A39",
+      "x": 6036,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A30",
+      "x": 6036,
+      "y": -41826,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "77-78": {
+    "id": "77-78",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 32700.0,
+    "source": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A78",
+      "x": 3982,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "77-79": {
+    "id": "77-79",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 27540.0,
+    "source": {
+      "id": "A77",
+      "x": 5617,
+      "y": -30580,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A79",
+      "x": 5617,
+      "y": -29203,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "36-120": {
+    "id": "36-120",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 346700.0,
+    "source": {
+      "id": "A36",
+      "x": 11124,
+      "y": -46626,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A120",
+      "x": 11124,
+      "y": -63961,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "99-98": {
+    "id": "99-98",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A98",
+      "x": 18862,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "99-94": {
+    "id": "99-94",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 27800.0,
+    "source": {
+      "id": "A99",
+      "x": 18862,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A94",
+      "x": 17472,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "102-103": {
+    "id": "102-103",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 23200.0,
+    "source": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A103",
+      "x": 20298,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "102-101": {
+    "id": "102-101",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A101",
+      "x": 18862,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "107-116": {
+    "id": "107-116",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 28420.0,
+    "source": {
+      "id": "A107",
+      "x": 21672,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A116",
+      "x": 23093,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "17-16": {
+    "id": "17-16",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 28040.0,
+    "source": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A16",
+      "x": 6384,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "10-61": {
+    "id": "10-61",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 46600.0,
+    "source": {
+      "id": "A10",
+      "x": 23093,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A61",
+      "x": 23093,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "17-18": {
+    "id": "17-18",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 27800.0,
+    "source": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A18",
+      "x": 6384,
+      "y": -24981,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "8-7": {
+    "id": "8-7",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 28720.0,
+    "source": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A7",
+      "x": 18862,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "8-9": {
+    "id": "8-9",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A8",
+      "x": 20298,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A9",
+      "x": 21672,
+      "y": -9850,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "76-91": {
+    "id": "76-91",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13220.0,
+    "source": {
+      "id": "A76",
+      "x": 4764,
+      "y": -21528,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A91",
+      "x": 4764,
+      "y": -22189,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "17-15": {
+    "id": "17-15",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 47640.0,
+    "source": {
+      "id": "A17",
+      "x": 6384,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A15",
+      "x": 8766,
+      "y": -23591,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "57-115": {
+    "id": "57-115",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 14360.0,
+    "source": {
+      "id": "A57",
+      "x": 23811,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A115",
+      "x": 23093,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "55-56": {
+    "id": "55-56",
+    "startDegreeRange": 180,
+    "angleDeviation": 180,
+    "endDegreeRange": 180,
+    "cost": 43080.0,
+    "source": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A56",
+      "x": 23811,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "63-106": {
+    "id": "63-106",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13440.0,
+    "source": {
+      "id": "A63",
+      "x": 20298,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A106",
+      "x": 20298,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "55-54": {
+    "id": "55-54",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 25060.0,
+    "source": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A54",
+      "x": 25965,
+      "y": -16472,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "50-43": {
+    "id": "50-43",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 31460.0,
+    "source": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A43",
+      "x": 30791,
+      "y": -20748,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "50-45": {
+    "id": "50-45",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 30860.0,
+    "source": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A45",
+      "x": 32334,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "55-58": {
+    "id": "55-58",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 22900.0,
+    "source": {
+      "id": "A55",
+      "x": 25965,
+      "y": -15219,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A58",
+      "x": 25965,
+      "y": -14074,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "65-92": {
+    "id": "65-92",
+    "startDegreeRange": 270,
+    "angleDeviation": 180,
+    "endDegreeRange": 270,
+    "cost": 13440.0,
+    "source": {
+      "id": "A65",
+      "x": 17472,
+      "y": -12180,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A92",
+      "x": 17472,
+      "y": -12852,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "50-49": {
+    "id": "50-49",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 30860.0,
+    "source": {
+      "id": "A50",
+      "x": 30791,
+      "y": -19175,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A49",
+      "x": 30791,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "68-122": {
+    "id": "68-122",
+    "startDegreeRange": 90,
+    "angleDeviation": 180,
+    "endDegreeRange": 90,
+    "cost": 14420.0,
+    "source": {
+      "id": "A68",
+      "x": 36030,
+      "y": -9491,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A122",
+      "x": 36030,
+      "y": -8770,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  },
+  "102-111": {
+    "id": "102-111",
+    "startDegreeRange": 0,
+    "angleDeviation": 180,
+    "endDegreeRange": 0,
+    "cost": 27480.0,
+    "source": {
+      "id": "A102",
+      "x": 20298,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "target": {
+      "id": "A111",
+      "x": 21672,
+      "y": -17632,
+      "outLines": [],
+      "inLines": [],
+      "time": 0,
+      "gScore": 0,
+      "hScore": 0
+    },
+    "lineType": "STRAIGHT_LINE"
+  }
+}

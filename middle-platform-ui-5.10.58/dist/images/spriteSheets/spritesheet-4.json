@@ -1,0 +1,93 @@
+{"frames": {
+
+"charger.png":
+{
+	"frame": {"x":1281,"y":1093,"w":446,"h":207},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":446,"h":207},
+	"sourceSize": {"w":446,"h":207}
+},
+"elevator.png":
+{
+	"frame": {"x":1620,"y":641,"w":312,"h":482},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":312,"h":482},
+	"sourceSize": {"w":312,"h":482}
+},
+"latent_vehicle_green.png":
+{
+	"frame": {"x":1,"y":1139,"w":638,"h":807},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":638,"h":807},
+	"sourceSize": {"w":638,"h":807}
+},
+"latent_vehicle_grey.png":
+{
+	"frame": {"x":641,"y":1139,"w":638,"h":807},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":638,"h":807},
+	"sourceSize": {"w":638,"h":807}
+},
+"latent_vehicle_purple.png":
+{
+	"frame": {"x":1106,"y":1,"w":638,"h":807},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":638,"h":807},
+	"sourceSize": {"w":638,"h":807}
+},
+"tiny_right.png":
+{
+	"frame": {"x":1106,"y":641,"w":512,"h":450},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":31,"w":512,"h":450},
+	"sourceSize": {"w":512,"h":512}
+},
+"vehicle_manually_all.png":
+{
+	"frame": {"x":1468,"y":1639,"w":187,"h":217},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":57,"y":19,"w":187,"h":217},
+	"sourceSize": {"w":296,"h":296}
+},
+"vehicle_manually_charge.png":
+{
+	"frame": {"x":1281,"y":1541,"w":185,"h":229},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":59,"y":7,"w":185,"h":229},
+	"sourceSize": {"w":296,"h":296}
+},
+"work_station.png":
+{
+	"frame": {"x":1,"y":1,"w":1103,"h":1136},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1103,"h":1136},
+	"sourceSize": {"w":1103,"h":1136}
+},
+"work_station_4.png":
+{
+	"frame": {"x":1490,"y":1125,"w":512,"h":512},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":512,"h":512},
+	"sourceSize": {"w":512,"h":512}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "spritesheet-4.png",
+	"format": "RGBA8888",
+	"size": {"w":2003,"h":1947},
+	"scale": "1",
+	"related_multi_packs": [ "spritesheet-1.json", "spritesheet-2.json", "spritesheet-3.json", "spritesheet-5.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:c73f745e522ea125907983cb5bf4aafa:bd7464c48929d8e47ccbd7f3236bc899:d4054e996a44b440b4ef5f1d480a06ea$"
+}
+}

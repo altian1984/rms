@@ -1,0 +1,68 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://${mushiny_middle_platform_db_mongodb_username}:${mushiny_middle_platform_db_mongodb_password}@${mushiny_middle_platform_db_mongodb_ip_and_port}/${mushiny_middle_platform_db_mongodb_name}?minPoolSize=3&maxPoolSize=150&connectTimeoutMS=30000&socketTimeoutMS=30000
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 300MB
+      max-request-size: 300MB
+
+server:
+  port: 8083
+  servlet:
+    context-path:
+
+thread_sleep_time: ${mushiny_middle_platform_wcs_coordinator_thread_sleep_time}
+
+# 高可用下使用,填写访问该项目地址
+currentUrl: ${mushiny_middle_platform_highavailable_deployment_this_instance_url}
+# 在高可用下使用,jar包所在的服务器的ip,多个间使用,分割；如果是非高可用发布，不需要动
+highAvailable: false
+
+certificateUrl: "http://irms-auth.mushiny.com"
+# SFE4J configuration
+sfe4j:
+  base-dir-path: ${mushiny_middle_platform_sfe4j_base_dir_path:${user.home}/logs}
+  restrict-to-base-dir: ${mushiny_middle_platform_sfe4j_restrict_to_base_dir:true}
+  title: ${mushiny_middle_platform_sfe4j_title:SFE4J}
+  description: ${mushiny_middle_platform_sfe4j_description:Log explorer}
+  quick-links:
+    middle-platform: middle-platform #日志快捷目录
+    adapter: adapter #日志快捷目录
+    hardware: hardware #日志快捷目录
+
+#在线升级配置文件目录
+onlineUpgrade:
+  upgrade:
+    be:
+      path: ${mushiny_middleplatform_upgrade_be_dir}
+      plugin: ${mushiny_middleplatform_upgrade_be_dir}/plugin
+      okName: middle_platform_be_update.ok
+    fe:
+      path: ${mushiny_middleplatform_upgrade_fe_dir}
+      ui: ${mushiny_middleplatform_upgrade_fe_ui_dir}
+      help_doc: ${mushiny_middleplatform_upgrade_fe_helpdoc_dir}
+      pda: ${mushiny_middleplatform_upgrade_fe_pda_dir}
+      pda_apk: ${mushiny_middleplatform_upgrade_fe_pda_apk_dir}
+      okName: middle_platform_fe_update.ok
+      ui_plugin: ${mushiny_middleplatform_upgrade_fe_ui_plugin_dir}
+  backup: ${mushiny_middleplatform_backup_dir}
+  deployment:
+    be:
+      path: ${mushiny_middleplatform_deployment_be_dir}
+      plugin: ${mushiny_middleplatform_deployment_be_dir}/plugin
+    fe:
+      path: ${mushiny_middleplatform_deployment_fe_dir}
+      plugin: ${mushiny_middleplatform_deployment_fe_dir}/ui
+  user: ${mushiny_middleplatform_user_dir}
+
+arthas:
+  agent-id: nt16
+  tunnel-server: ws://192.168.0.16:7777/ws
+
+influxdb:
+  bucket: "irms"
+  org: "mushiny"
+  url: "http://127.0.0.1:8086"
+  token: "yEx8RbiElsWIA3QCA3gjKRDS8KTkqpDvHYdpyTbPE7YlOrKdYWq0sgl9EeQ8UB4vcje3Bl6Qy58nWL2Ddo9uzQ=="

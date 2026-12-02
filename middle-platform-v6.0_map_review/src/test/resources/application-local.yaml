@@ -1,0 +1,63 @@
+spring:
+  redis:
+    host: 127.0.0.1
+    port: 6379
+  data:
+    mongodb:
+#      uri: mongodb://mushiny:q1w2e3r4@127.0.0.1:27017/mushiny?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+      uri: mongodb://127.0.0.1:27017/coordinator?minPoolSize=3&connectTimeoutMS=20000&socketTimeoutMS=20000
+  rabbitmq:
+    host: 127.0.0.1
+    port: 5672
+    username: wcs-test
+    password: wcs-test
+    virtualhost: /
+    publisher-confirms: true
+
+server:
+  port: 8090
+  servlet:
+    context-path: /coordinator
+
+wcs:  # wcs所有自定义配置都在此节点下面
+  turning_coefficient: 3 # 转弯系数，即转弯一次相当于走直接走了几格
+  cell_locked_timeout: 10000 # 锁格超时10s
+  vehicle_status_timeout: 30000 #心跳或者实时消息如果是30s没有更新，则认为小车下线
+  api:
+    endpoint: http://127.0.0.1:8089/latent-lifting
+    useWcs: true
+
+sso:
+  api:
+#    endpoint: http://sso-api-dev.mushiny.com/sso/user/
+    endpoint: http://sso-api-dev.mushiny.com/sso
+    username: admin
+    password: Abcd1234
+
+I18N:
+  api:
+#    endpoint: http://127.0.0.1:8085/translation
+    endpoint: http://translation-api-dev.mushiny.com/translation
+    translateByI18N: false
+
+
+sftp:
+  ip: 52.83.230.100
+  port: 22
+  username: staging
+  password: ailOozM02xafgxz+
+  filePath: /data/log_test
+
+rcs:
+  salt: "wju&2*2hsk)Y"
+
+toteWcs:
+  api:
+    endpoint: http://turnover-box-api-dev.mushiny.com/tote
+    useWcs: true
+
+shedLock:
+  dataBaseName: coordinator
+
+app:
+  version: "1.0.0"

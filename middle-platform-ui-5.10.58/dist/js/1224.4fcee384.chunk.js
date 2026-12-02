@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[1224],{31224:(e,r,l)=>{l.r(r),l.d(r,{default:()=>u});var t=l(96540);let u=(0,t.memo)(e=>{let{}=e;return t.createElement("div",null,"ScoringAlgorithm")})}}]);

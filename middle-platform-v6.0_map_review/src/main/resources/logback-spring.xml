@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration debug="false">
+    <contextName>WCS</contextName>
+    <property name="LOG_HOME" value="${user.home}" />
+    <!-- 控制台输出 -->
+<!--    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">-->
+<!--        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">-->
+<!--            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{50} - %msg%n</pattern>-->
+<!--        </encoder>-->
+<!--        <filter class="com.dao.config.LogThresholdFilter">-->
+<!--            <level>DEBUG</level>-->
+<!--        </filter>-->
+<!--    </appender>-->
+
+
+<!--    <appender name="RMP_ROOT_ERROR" class="com.dao.config.LogAppenderWithHeader">-->
+<!--        &lt;!&ndash; 添加ThresholdFilter过滤WARN以下级别 &ndash;&gt;-->
+<!--        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">-->
+<!--            <level>WARN</level>-->
+<!--        </filter>-->
+<!--        <encoder>-->
+<!--            <pattern>-->
+<!--                [%-5level] [%date{yyyy-MM-dd HH:mm:ss.SSS}] %logger{35} - %msg%n-->
+<!--            </pattern>-->
+<!--            <charset>UTF-8</charset>-->
+<!--            &lt;!&ndash;  此处设置字符集，防止中文乱码  &ndash;&gt;-->
+<!--        </encoder>-->
+<!--        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">-->
+<!--            &lt;!&ndash; 日志文件输出的文件地址和名称 &ndash;&gt;-->
+<!--            <FileNamePattern>${LOG_HOME}/logs/global/rmp-root-errors/%d{yyyy-MM-dd, aux}/%d{HH, aux}/rmp_error__%d{yyyy-MM-dd_HH}.%i.log.gz</FileNamePattern>-->
+<!--            <maxFileSize>200 MB</maxFileSize>-->
+<!--            <MaxHistory>336</MaxHistory>-->
+<!--            <totalSizeCap>300GB</totalSizeCap>-->
+<!--            <cleanHistoryOnStart>true</cleanHistoryOnStart>-->
+<!--        </rollingPolicy>-->
+<!--    </appender>-->
+<!--    &lt;!&ndash;     记录DEBUG日志到控制台，如果遇到warn级别以上的，继续在ROOT记录一份&ndash;&gt;-->
+<!--    <logger name="com.dao" level="DEBUG" additivity="true">-->
+<!--        <appender-ref ref="STDOUT"/>-->
+<!--    </logger>-->
+<!--    <logger name="io.vertx.core.impl.BlockedThreadChecker" level="DEBUG"  additivity="false">-->
+<!--        <appender-ref ref="STDOUT"/>-->
+<!--        <appender-ref ref="RMP_ROOT_ERROR"/>-->
+<!--    </logger>-->
+<!--    &lt;!&ndash;    <logger name="io.vertx" level="WARN" additivity="false">&ndash;&gt;-->
+<!--    &lt;!&ndash;        <appender-ref ref="STDOUT"/>&ndash;&gt;-->
+<!--    &lt;!&ndash;        <appender-ref ref="RMP_ROOT_ERROR"/>&ndash;&gt;-->
+<!--    &lt;!&ndash;    </logger>&ndash;&gt;-->
+<!--    &lt;!&ndash;    所有错误都统一记录一份到 rmp error来看&ndash;&gt;-->
+<!--    <root level="WARN">-->
+<!--        <appender-ref ref="RMP_ROOT_ERROR"/>-->
+<!--    </root>-->
+</configuration>

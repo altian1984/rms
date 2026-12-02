@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[8769],{68769:(e,l,t)=>{t.r(l),t.d(l,{default:()=>r});var u=t(96540);let r=(0,u.memo)(e=>{let{}=e;return u.createElement("div",null,"ToteTaskPool")})}}]);

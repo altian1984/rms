@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[4388],{84388:(e,s,a)=>{a.r(s),a.d(s,{default:()=>i});var r=a(96540),t=a(64569),c=a.n(t);let i=(0,r.memo)(()=>r.createElement("div",{id:"screenMonitorMask",className:c().mapSelectionMask}))}}]);

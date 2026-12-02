@@ -1,0 +1,1142 @@
+[
+  {
+    errorName: "wcs.vehicleErrorDefinition.0001.errorName",
+    errorCode: "0001",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0001.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0002.errorName",
+    errorCode: "0002",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0002.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0003.errorName",
+    errorCode: "0003",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0003.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0004.errorName",
+    errorCode: "0004",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0004.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0005.errorName",
+    errorCode: "0005",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0005.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0006.errorName",
+    errorCode: "0006",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0006.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.0007.errorName",
+    errorCode: "0007",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.0007.description",
+    autoRecover: false,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2000.errorName",
+    errorCode: "2000",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.finallySeeQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    description: "wcs.vehicleErrorDefinition.2000.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2001.errorName",
+    errorCode: "2001",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastSeeQrCode",
+    description: "wcs.vehicleErrorDefinition.2001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2002.errorName",
+    errorCode: "2002",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.finallySeeQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastSeeQrCode",
+    description: "wcs.vehicleErrorDefinition.2002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2003.errorName",
+    errorCode: "2003",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.finallySeeQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    description: "wcs.vehicleErrorDefinition.2003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2004.errorName",
+    errorCode: "2004",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.finallySeeQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    description: "wcs.vehicleErrorDefinition.2004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2005.errorName",
+    errorCode: "2005",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.seeQrCode",
+    description: "wcs.vehicleErrorDefinition.2005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2006.errorName",
+    errorCode: "2006",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.exceptQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.exceptQrCode",
+    description: "wcs.vehicleErrorDefinition.2006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2007.errorName",
+    errorCode: "2007",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.exceptQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentDisplacement",
+    description: "wcs.vehicleErrorDefinition.2007.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2008.errorName",
+    errorCode: "2008",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.exceptPodId",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.2008.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.200B.errorName",
+    errorCode: "200B",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.exceptPodId",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentSeePodId",
+    description: "wcs.vehicleErrorDefinition.200B.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.200C.errorName",
+    errorCode: "200C",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.podId",
+    description: "wcs.vehicleErrorDefinition.200C.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2010.errorName",
+    errorCode: "2010",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.leftAndRightDeviation",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.happenAddressCode",
+    description: "wcs.vehicleErrorDefinition.2010.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2011.errorName",
+    errorCode: "2011",
+    level: "2",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.2011.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2012.errorName",
+    errorCode: "2012",
+    level: "2",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.leftAndRightDeviation",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.angularDeviation",
+    description: "wcs.vehicleErrorDefinition.2012.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2013.errorName",
+    errorCode: "2013",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    description: "wcs.vehicleErrorDefinition.2013.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2014.errorName",
+    errorCode: "2014",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    description: "wcs.vehicleErrorDefinition.2014.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2015.errorName",
+    errorCode: "2015",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.startFirstCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.secondCode",
+    description: "wcs.vehicleErrorDefinition.2015.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2016.errorName",
+    errorCode: "2016",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.angular*1000",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.addressCode",
+    description: "wcs.vehicleErrorDefinition.2016.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2017.errorName",
+    errorCode: "2017",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastSeeQrCode",
+    description: "wcs.vehicleErrorDefinition.2017.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2018.errorName",
+    errorCode: "2018",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastSeeQrCode",
+    description: "wcs.vehicleErrorDefinition.2018.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2019.errorName",
+    errorCode: "2019",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    description: "wcs.vehicleErrorDefinition.2019.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2020.errorName",
+    errorCode: "2020",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastSeeQrCode",
+    description: "wcs.vehicleErrorDefinition.2020.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2021.errorName",
+    errorCode: "2021",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.loginBackType",
+    description: "wcs.vehicleErrorDefinition.2021.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2100.errorName",
+    errorCode: "2100",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.loginBackType",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.podIdInPath",
+    description: "wcs.vehicleErrorDefinition.2100.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2101.errorName",
+    errorCode: "2101",
+    level: "2",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.loginBackType",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.podIdInPath",
+    description: "wcs.vehicleErrorDefinition.2101.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2102.errorName",
+    errorCode: "2102",
+    level: "2",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.loginBackType",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.zero",
+    description: "wcs.vehicleErrorDefinition.2102.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2103.errorName",
+    errorCode: "2103",
+    level: "2",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.apparentConfirmNumber",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.zero",
+    description: "wcs.vehicleErrorDefinition.2103.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2104.errorName",
+    errorCode: "2104",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.apparentConfirmNumber",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.zero",
+    description: "wcs.vehicleErrorDefinition.2104.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2105.errorName",
+    errorCode: "2105",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.distance",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.podId",
+    description: "wcs.vehicleErrorDefinition.2105.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.2200.errorName",
+    errorCode: "2200",
+    level: "4",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.podId",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    description: "wcs.vehicleErrorDefinition.2200.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3001.errorName",
+    errorCode: "3001",
+    level: "1",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.3001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3002.errorName",
+    errorCode: "3002",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.finallySeeQrCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.distanceOfTarget",
+    description: "wcs.vehicleErrorDefinition.3002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3003.errorName",
+    errorCode: "3003",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.radarErrorCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.gear",
+    description: "wcs.vehicleErrorDefinition.3003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3004.errorName",
+    errorCode: "3004",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.3004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3010.errorName",
+    errorCode: "3010",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.stutterStopCurrentState",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.stutterStopLastState",
+    description: "wcs.vehicleErrorDefinition.3010.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3011.errorName",
+    errorCode: "3011",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.touchEdgeCurrentState",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.touchEdgeLastState",
+    description: "wcs.vehicleErrorDefinition.3011.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3020.errorName",
+    errorCode: "3020",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.afterObstacleAvoidanceDistance",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.afterObstacleAvoidanceGear",
+    description: "wcs.vehicleErrorDefinition.3020.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.3021.errorName",
+    errorCode: "3021",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.afterObstacleAvoidanceDistance",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.afterObstacleAvoidanceGear",
+    description: "wcs.vehicleErrorDefinition.3021.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4001.errorName",
+    errorCode: "4001",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    description: "wcs.vehicleErrorDefinition.4001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4002.errorName",
+    errorCode: "4002",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    description: "wcs.vehicleErrorDefinition.4002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4003.errorName",
+    errorCode: "4003",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    description: "wcs.vehicleErrorDefinition.4003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4004.errorName",
+    errorCode: "4004",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.residualPulseValue",
+    description: "wcs.vehicleErrorDefinition.4004.errorName",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4004.errorName",
+    errorCode: "4005",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.residualPulseValue",
+    description: "wcs.vehicleErrorDefinition.4005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4006.errorName",
+    errorCode: "4006",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.maxBattery",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.residualPulseValue",
+    description: "wcs.vehicleErrorDefinition.4006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4007.errorName",
+    errorCode: "4007",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.maxBattery",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.residualPulseValue",
+    description: "wcs.vehicleErrorDefinition.4007.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4008.errorName",
+    errorCode: "4008",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.remainPulseValue",
+    description: "wcs.vehicleErrorDefinition.4008.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4009.errorName",
+    errorCode: "4009",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.targetAngle",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.4009.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400A.errorName",
+    errorCode: "400A",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.targetAngle",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.400A.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400B.errorName",
+    errorCode: "400B",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.targetAngle",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.400B.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400C.errorName",
+    errorCode: "400C",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.targetAngle",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.400C.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400D.errorName",
+    errorCode: "400D",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.targetAngle",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.400D.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400E.errorName",
+    errorCode: "400E",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastPosition",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentPosition",
+    description: "wcs.vehicleErrorDefinition.400E.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.400F.errorName",
+    errorCode: "400F",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.beforeResetPosition",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.afterResetPosition",
+    description: "wcs.vehicleErrorDefinition.400F.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4010.errorName",
+    errorCode: "4010",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.lastAbsolutePosition",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAbsolutePosition",
+    description: "wcs.vehicleErrorDefinition.4010.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.4011.errorName",
+    errorCode: "4011",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.limitSwitchValue",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.upState",
+    description: "wcs.vehicleErrorDefinition.4011.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5000.errorName",
+    errorCode: "5000",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5000.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5001.errorName",
+    errorCode: "5001",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5002.errorName",
+    errorCode: "5002",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5003.errorName",
+    errorCode: "5003",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5004.errorName",
+    errorCode: "5004",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5005.errorName",
+    errorCode: "5005",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5006.errorName",
+    errorCode: "5006",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5007.errorName",
+    errorCode: "5007",
+    level: "4",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5007.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5008.errorName",
+    errorCode: "5008",
+    level: "4",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5008.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5009.errorName",
+    errorCode: "5009",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5009.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.500A.errorName",
+    errorCode: "500A",
+    level: "4",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.500A.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.500B.errorName",
+    errorCode: "500B",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.500B.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.500C.errorName",
+    errorCode: "500C",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.500C.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5010.errorName",
+    errorCode: "5010",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.INSAngle*1000",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.enCoderAngle*1000",
+    description: "wcs.vehicleErrorDefinition.5011.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5011.errorName",
+    errorCode: "5011",
+    level: "3",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.5011.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.5012.errorName",
+    errorCode: "5012",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.INSAngle*1000",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.enCoderAngle*1000",
+    description: "wcs.vehicleErrorDefinition.5012.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6000.errorName",
+    errorCode: "6000",
+    level: "4",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentAddressCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.InPathQrCode",
+    description: "wcs.vehicleErrorDefinition.6000.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6001.errorName",
+    errorCode: "6001",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.6001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6002.errorName",
+    errorCode: "6002",
+    level: "5",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.6002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6003.errorName",
+    errorCode: "6003",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.motorInitMark",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.offlineErrorMark",
+    description: "wcs.vehicleErrorDefinition.6003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6004.errorName",
+    errorCode: "6004",
+    level: "4",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.motorId",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.errorCode",
+    description: "wcs.vehicleErrorDefinition.6004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6005.errorName",
+    errorCode: "6005",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.leftWheelErrorCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.rightWheelErrorCode",
+    description: "wcs.vehicleErrorDefinition.6005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6006.errorName",
+    errorCode: "6006",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.motorId",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.enCodeLocation",
+    description: "wcs.vehicleErrorDefinition.6006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.6007.errorName",
+    errorCode: "6007",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.rotateMotorEnCode",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.globalEnCodeLocation",
+    description: "wcs.vehicleErrorDefinition.6007.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7000.errorName",
+    errorCode: "7000",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryVoltage",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7000.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7001.errorName",
+    errorCode: "7001",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryVoltage",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryElectricity",
+    description: "wcs.vehicleErrorDefinition.7001.description",
+    autoRecover: true,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7002.errorName",
+    errorCode: "7002",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryVoltage",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryPower",
+    description: "wcs.vehicleErrorDefinition.7002.description",
+    autoRecover: true,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7003.errorName",
+    errorCode: "7003",
+    level: "1",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryVoltage",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7003.description",
+    autoRecover: true,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7004.errorName",
+    errorCode: "7004",
+    level: "3",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryVoltage",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7004.description",
+    autoRecover: true,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7005.errorName",
+    errorCode: "7005",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryTemperature",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7006.errorName",
+    errorCode: "7006",
+    level: "4",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryTemperature",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7006.description",
+    autoRecover: true,
+    additionalContent: ""
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7007.errorName",
+    errorCode: "7007",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryElectricity",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryErrorCode",
+    description: "wcs.vehicleErrorDefinition.7007.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7008.errorName",
+    errorCode: "7008",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryTemperature",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.setTemperatureThreshold",
+    description: "wcs.vehicleErrorDefinition.7008.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.7009.errorName",
+    errorCode: "7009",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.7009.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8001.errorName",
+    errorCode: "8001",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8002.errorName",
+    errorCode: "8002",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8003.errorName",
+    errorCode: "8003",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8004.errorName",
+    errorCode: "8004",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8005.errorName",
+    errorCode: "8005",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.8006.errorName",
+    errorCode: "8006",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.8006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.9001.errorName",
+    errorCode: "9001",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.stateOfChargeSensor",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.chargePhase",
+    description: "wcs.vehicleErrorDefinition.9001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.9002.errorName",
+    errorCode: "9002",
+    level: "3",
+    preDataDefinition: 0,
+    curDataDefinition: 0,
+    description: "wcs.vehicleErrorDefinition.9002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.9003.errorName",
+    errorCode: "9003",
+    level: "5",
+    preDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.currentId",
+    curDataDefinition: "wcs.vehicleErrorDefinition.dataDefinition.batteryElectricity",
+    description: "wcs.vehicleErrorDefinition.9003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A001.errorName",
+    errorCode: "A001",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A001.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A002.errorName",
+    errorCode: "A002",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A002.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A003.errorName",
+    errorCode: "A003",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A003.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A004.errorName",
+    errorCode: "A004",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A004.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A005.errorName",
+    errorCode: "A005",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A005.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A006.errorName",
+    errorCode: "A006",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A006.errorName",
+    errorCode: "A007",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A006.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A006.errorName",
+    errorCode: "A008",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A008.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  },
+  {
+    errorName: "wcs.vehicleErrorDefinition.A009.errorName",
+    errorCode: "A009",
+    level: "0",
+    preDataDefinition: "",
+    curDataDefinition: "",
+    description: "wcs.vehicleErrorDefinition.A009.description",
+    autoRecover: false,
+    additionalContent: "wcs.vehicleErrorDefinition.additionalContent.waitManualProcess"
+  }
+]

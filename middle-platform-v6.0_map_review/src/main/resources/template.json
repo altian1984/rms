@@ -1,0 +1,1547 @@
+[
+  {
+    "name": "coordinator.template.tab.trafficManage.name",
+    "tabContent": [
+      {
+        "groupName": "coordinator.template.group.safeSet.name",
+        "group": [
+          {
+            "name": "coordinator.template.crossLevelComparison.name",
+            "key": "crossLevelComparison",
+            "type": "boolean",
+            "description": "coordinator.template.crossLevelComparison.description",
+            "defaultValue": true,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.bezierCoefficient.name",
+            "key": "bezierCoefficient",
+            "type": "number",
+            "description": "platform.template.bezierCoefficient.description",
+            "defaultValue": 1,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.canComputeRoute.name",
+            "key": "canComputeRoute",
+            "type": "boolean",
+            "description": "platform.template.canComputeRoute.description",
+            "defaultValue": true,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.confidence.name",
+            "key": "confidence",
+            "type": "number",
+            "description": "coordinator.template.confidence.description",
+            "defaultValue": 90,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.locationCheckTime.name",
+            "key": "locationCheckTime",
+            "type": "boolean",
+            "description": "coordinator.template.locationCheckTime.description",
+            "defaultValue": true,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.goToRest.name",
+            "key": "goToRest",
+            "type": "radio",
+            "items": [
+              {
+                "label": "platform.template.vehicleType.NotBack.name",
+                "value": "NotGoBack"
+              },
+              {
+                "label": "platform.template.vehicleType.NoPrepareTask.name",
+                "value": "NoPrepareTask"
+              },
+              {
+                "label": "platform.template.vehicleType.NotSpecifyCurrentVehicle.name",
+                "value": "NotSpecifyCurrentVehicle"
+              }
+            ],
+            "description": "platform.template.goToRest.description",
+            "defaultValue": "NotGoBack",
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": true,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.driveAway.name",
+            "key": "driveAway",
+            "type": "boolean",
+            "description": "platform.template.driveAway.description",
+            "defaultValue": true,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.driveAwayCanUseVehicle.name",
+            "key": "driveAwayCanUseVehicle",
+            "type": "boolean",
+            "description": "platform.template.driveAwayCanUseVehicle.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.restDriveAway.name",
+            "key": "restDriveAway",
+            "type": "boolean",
+            "description": "platform.template.restDriveAway.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.restTarget.name",
+            "key": "restTarget",
+            "type": "checkbox",
+            "items": [
+              {
+                "label": "platform.template.restTarget.hasLoadDeepStorage.name",
+                "value": "1"
+              },
+              {
+                "label": "platform.template.restTarget.hasLoadStorage.name",
+                "value": "2"
+              },
+              {
+                "label": "platform.template.restTarget.deepStorage.name",
+                "value": "3"
+              },
+              {
+                "label": "platform.template.restTarget.storage.name",
+                "value": "4"
+              }
+            ],
+            "description": "platform.template.restTarget.description",
+            "defaultValue": "1",
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.appointVehicleRest.name",
+            "key": "appointVehicleRest",
+            "type": "boolean",
+            "description": "platform.template.appointVehicleRest.name",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.storageOutOfBound.name",
+            "key": "storageOutOfBound",
+            "type": "boolean",
+            "description": "coordinator.template.storageOutOfBound.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.lockTargetMethod.name",
+            "key": "lockTargetMethod",
+            "type": "boolean",
+            "description": "coordinator.template.lockTargetMethod.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.lockStorageMethod.name",
+            "key": "lockStorageMethod",
+            "type": "boolean",
+            "description": "coordinator.template.lockStorageMethod.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "groupName": "coordinator.template.group.routePlan.name",
+        "group": [
+          {
+            "name": "coordinator.template.isNeedCheckBestPathCells.name",
+            "key": "isNeedCheckBestPathCells",
+            "type": "boolean",
+            "description": "coordinator.template.isNeedCheckBestPathCells.name",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.checkBestPathCells.name",
+            "key": "checkBestPathCells",
+            "type": "number",
+            "description": "coordinator.template.checkBestPathCells.description",
+            "defaultValue": 5,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.loadAngleOffset.name",
+            "key": "loadAngleOffset",
+            "type": "number",
+            "description": "coordinator.template.loadAngleOffset.name",
+            "defaultValue": 5,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.isNeedGetNextPath.name",
+            "key": "isNeedGetNextPath",
+            "type": "boolean",
+            "description": "coordinator.template.isNeedGetNextPath.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.needGetNextPathCells.name",
+            "key": "needGetNextPathCells",
+            "type": "number",
+            "description": "coordinator.template.needGetNextPathCells.description",
+            "defaultValue": 5,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.vehicleNochangeLockTimeout.name",
+            "key": "vehicleNochangeLockTimeout",
+            "type": "number",
+            "description": "coordinator.template.vehicleNochangeLockTimeout.description",
+            "defaultValue": 120000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.vehicleWarnTimeout.name",
+            "key": "vehicleWarnTimeout",
+            "type": "number",
+            "description": "coordinator.template.vehicleWarnTimeout.description",
+            "defaultValue": 60000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.vehicleErrorTimeout.name",
+            "key": "vehicleErrorTimeout",
+            "type": "number",
+            "description": "coordinator.template.vehicleErrorTimeout.description",
+            "defaultValue": 120000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.vehicleType.name",
+            "key": "vehicleType",
+            "type": "checkbox",
+            "items": [
+              {
+                "label": "coordinator.template.vehicleType.latent.name",
+                "value": "LatentLifting"
+              },
+              {
+                "label": "coordinator.template.vehicleType.tote.name",
+                "value": "Tote"
+              },
+              {
+                "label": "coordinator.template.vehicleType.Sorter.name",
+                "value": "Sorter"
+              }
+            ],
+            "description": "coordinator.template.vehicleType.description",
+            "defaultValue": "LatentLifting",
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": true
+          },
+          {
+            "name": "coordinator.template.vehicleStatus.name",
+            "key": "vehicleStatus",
+            "type": "checkbox",
+            "items": [
+              {
+                "label": "coordinator.template.vehicleStatus.emptyCar.name",
+                "value": "1"
+              },
+              {
+                "label": "coordinator.template.vehicleStatus.heavyCar.name",
+                "value": "2"
+              }
+            ],
+            "description": "coordinator.template.vehicleStatus.description",
+            "defaultValue": "1",
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": true
+          },
+          {
+            "name": "coordinator.template.check_change_task.name",
+            "key": "check_change_task",
+            "type": "boolean",
+            "description": "coordinator.template.check_change_task.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.canRemoveTaskLoad.name",
+            "key": "canRemoveTaskLoad",
+            "type": "boolean",
+            "description": "platform.template.canRemoveTaskLoad.description",
+            "defaultValue": true,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          }
+        ]
+      },
+
+      {
+        "groupName": "coordinator.template.group.newDynamicPath.name",
+        "group": [
+          {
+            "name": "platform.template.isNewDynamicPathEffect.name",
+            "key": "isNewDynamicPathEffect",
+            "type": "boolean",
+            "description": "platform.template.isNewDynamicPathEffect.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.calculationTimeLimit.name",
+            "key": "calculationTimeLimit",
+            "type": "number",
+            "description": "platform.template.calculationTimeLimit.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 100,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.maxRecalculationDuration.name",
+            "key": "maxRecalculationDuration",
+            "type": "number",
+            "description": "platform.template.maxRecalculationDuration.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 10000,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.isEffectPathPlan.name",
+            "key": "isEffectPathPlan",
+            "type": "boolean",
+            "description": "platform.template.isEffectPathPlan.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.vehicleRecalculationInterval.name",
+            "key": "vehicleRecalculationInterval",
+            "type": "number",
+            "description": "platform.template.vehicleRecalculationInterval.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 30000,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.viewFuturePathCount.name",
+            "key": "viewFuturePathCount",
+            "type": "number",
+            "description": "platform.template.viewFuturePathCount.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 10,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.vehicle_lock_priority_weight_a.name",
+            "key": "vehicle_lock_priority_weight_a",
+            "type": "number",
+            "description": "platform.template.vehicle_lock_priority_weight_a.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.conflict_cost_weight_b.name",
+            "key": "conflict_cost_weight_b",
+            "type": "number",
+            "description": "platform.template.conflict_cost_weight_b.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.recalc_time_weight_c.name",
+            "key": "recalc_time_weight_c",
+            "type": "number",
+            "description": "platform.template.recalc_time_weight_c.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+
+          {
+            "name": "platform.template.straightMoveCost.name",
+            "key": "straightMoveCost",
+            "type": "number",
+            "description": "platform.template.straightMoveCost.description",
+            "defaultValue": 1,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.turningCostWhileMoving.name",
+            "key": "turningCostWhileMoving",
+            "type": "number",
+            "description": "platform.template.turningCostWhileMoving.description",
+            "defaultValue": 5000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.turningCostAtStartPoint.name",
+            "key": "turningCostAtStartPoint",
+            "type": "number",
+            "description": "platform.template.turningCostAtStartPoint.description",
+            "defaultValue": 8000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.bodyBlockCost.name",
+            "key": "bodyBlockCost",
+            "type": "number",
+            "description": "platform.template.bodyBlockCost.description",
+            "defaultValue": 5000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.lockBlockCost.name",
+            "key": "lockBlockCost",
+            "type": "number",
+            "description": "platform.template.lockBlockCost.description",
+            "defaultValue": 3000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.pathBlockCost.name",
+            "key": "pathBlockCost",
+            "type": "number",
+            "description": "platform.template.pathBlockCost.description",
+            "defaultValue": 1000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.sameCostMultiplier.name",
+            "key": "sameCostMultiplier",
+            "type": "number",
+            "description": "platform.template.sameCostMultiplier.description",
+            "defaultValue": 1,
+            "maxNum": 1000000000,
+            "minNum": -1000000000,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+
+          {
+            "name": "platform.template.oppositeCostMultiplier.name",
+            "key": "oppositeCostMultiplier",
+            "type": "number",
+            "description": "platform.template.oppositeCostMultiplier.description",
+            "defaultValue": 10000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.intersectCostMultiplier.name",
+            "key": "intersectCostMultiplier",
+            "type": "number",
+            "description": "platform.template.intersectCostMultiplier.description",
+            "defaultValue": 2,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          },
+          {
+            "name": "platform.template.standbyPointMultiplier.name",
+            "key": "standbyPointMultiplier",
+            "type": "number",
+            "description": "platform.template.standbyPointMultiplier.description",
+            "defaultValue": 1000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false
+          }
+        ]
+      },
+
+      {
+        "groupName": "platform.template.group.conflictBasedSearch.name",
+        "group": [
+          {
+            "name": "platform.template.isConflictBasedSearchEffect.name",
+            "key": "isConflictBasedSearchEffect",
+            "type": "boolean",
+            "description": "platform.template.isConflictBasedSearchEffect.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.triggerInterval.name",
+            "key": "triggerInterval",
+            "type": "number",
+            "description": "platform.template.triggerInterval.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 8000,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.isConflictBasedSearchDebug.name",
+            "key": "isConflictBasedSearchDebug",
+            "type": "boolean",
+            "description": "platform.template.isConflictBasedSearchDebug.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.allVehicleParticipate.name",
+            "key": "allVehicleParticipate",
+            "type": "boolean",
+            "description": "platform.template.allVehicleParticipate.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": true,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.searchTimeLimit.name",
+            "key": "searchTimeLimit",
+            "type": "number",
+            "description": "platform.template.searchTimeLimit.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 30000,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.singleSearchCountLimit.name",
+            "key": "singleSearchCountLimit",
+            "type": "number",
+            "description": "platform.template.singleSearchCountLimit.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 50000,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.validityPeriodOfTheSolution.name",
+            "key": "validityPeriodOfTheSolution",
+            "type": "number",
+            "description": "platform.template.validityPeriodOfTheSolution.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 60,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.cbsCoefficientOfEmptyVehicleInStorage.name",
+            "key": "cbsCoefficientOfEmptyVehicleInStorage",
+            "type": "number",
+            "description": "platform.template.cbsCoefficientOfEmptyVehicleInStorage.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 0.2,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.cbsCoefficientOfHeavyVehicleInStorage.name",
+            "key": "cbsCoefficientOfHeavyVehicleInStorage",
+            "type": "number",
+            "description": "platform.template.cbsCoefficientOfHeavyVehicleInStorage.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 2.0,
+            "labelCol": 12
+          }
+        ]
+      },
+
+
+      {
+        "groupName": "platform.template.group.lockPriority.name",
+        "group": [
+          {
+            "name": "platform.template.lockPriority.name",
+            "key": "lockPriority",
+            "type": "boolean",
+            "description": "platform.template.lockPriority.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.taskPriorityWeight.name",
+            "key": "taskPriorityWeight",
+            "type": "number",
+            "description": "platform.template.taskPriorityWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.subTaskPriorityTrafficWeight.name",
+            "key": "subTaskPriorityTrafficWeight",
+            "type": "number",
+            "description": "platform.template.subTaskPriorityTrafficWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.loadCountWeight.name",
+            "key": "loadCountWeight",
+            "type": "number",
+            "description": "platform.template.loadCountWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.mapPriorityWeight.name",
+            "key": "mapPriorityWeight",
+            "type": "number",
+            "description": "platform.template.mapPriorityWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.taskRemainingTimeWeight.name",
+            "key": "taskRemainingTimeWeight",
+            "type": "number",
+            "description": "platform.template.taskRemainingTimeWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.vehicleSpeedStatusWeight.name",
+            "key": "vehicleSpeedStatusWeight",
+            "type": "number",
+            "description": "platform.template.vehicleSpeedStatusWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.VehicleSpecificationsWeight.name",
+            "key": "VehicleSpecificationsWeight",
+            "type": "number",
+            "description": "platform.template.VehicleSpecificationsWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.BlockedVehicleNumberWeight.name",
+            "key": "BlockedVehicleNumberWeight",
+            "type": "number",
+            "description": "platform.template.BlockedVehicleNumberWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.BlockedTimeWeight.name",
+            "key": "BlockedTimeWeight",
+            "type": "number",
+            "description": "platform.template.BlockedTimeWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.RemainingTraversableGridsWeight.name",
+            "key": "RemainingTraversableGridsWeight",
+            "type": "number",
+            "description": "platform.template.RemainingTraversableGridsWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 1,
+            "labelCol": 12
+          }
+          ]
+      },
+      {
+        "groupName": "platform.template.group.pointHeat.name",
+        "group": [
+          {
+            "name": "platform.template.activatePointHeat.name",
+            "key": "activatePointHeat",
+            "type": "boolean",
+            "description": "platform.template.activatePointHeat.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.realTimeHeatWeight.name",
+            "key": "realTimeHeatWeight",
+            "type": "number",
+            "description": "platform.template.realTimeHeatWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 6,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.futureHeatWeight.name",
+            "key": "futureHeatWeight",
+            "type": "number",
+            "description": "platform.template.futureHeatWeight.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 4,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.realTimeHeatSamplingCount.name",
+            "key": "realTimeHeatSamplingCount",
+            "type": "number",
+            "description": "platform.template.realTimeHeatSamplingCount.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 360,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.futureHeatSamplingCount.name",
+            "key": "futureHeatSamplingCount",
+            "type": "number",
+            "description": "platform.template.futureHeatSamplingCount.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 120,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.futureHeatSelectNodeCount.name",
+            "key": "futureHeatSelectNodeCount",
+            "type": "number",
+            "description": "platform.template.futureHeatSelectNodeCount.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 5,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.costOfUnitHeat.name",
+            "key": "costOfUnitHeat",
+            "type": "number",
+            "description": "platform.template.costOfUnitHeat.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 100,
+            "labelCol": 12
+          }
+        ]
+      },
+      {
+        "groupName": "platform.template.group.pathProperty.name",
+        "isExpert": true,
+        "group": [
+          {
+            "name": "platform.template.turnCoefficient.name",
+            "key": "turnCoefficient",
+            "type": "number",
+            "description": "platform.template.turnCoefficient.description",
+            "defaultValue": 5000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.emptyHighwayCoefficient.name",
+            "key": "emptyHighwayCoefficient",
+            "type": "number",
+            "description": "platform.template.emptyHighwayCoefficient.description",
+            "defaultValue": 20,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.costBase.name",
+            "key": "costBase",
+            "type": "number",
+            "description": "platform.template.costBase.description",
+            "defaultValue": 1.01,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.functionMultiplier.name",
+            "key": "functionMultiplier",
+            "type": "number",
+            "description": "platform.template.functionMultiplier.description",
+            "defaultValue": 40000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.minStopCost.name",
+            "key": "minStopCost",
+            "type": "number",
+            "description": "platform.template.minStopCost.description",
+            "defaultValue": 1500,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.maxStopCost.name",
+            "key": "maxStopCost",
+            "type": "number",
+            "description": "platform.template.maxStopCost.description",
+            "defaultValue": 100000000,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.greenCost.name",
+            "key": "greenCost",
+            "type": "number",
+            "description": "platform.template.greenCost.description",
+            "defaultValue": 1,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.blueCost.name",
+            "key": "blueCost",
+            "type": "number",
+            "description": "platform.template.blueCost.description",
+            "defaultValue": 3,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.yellowCost.name",
+            "key": "yellowCost",
+            "type": "number",
+            "description": "platform.template.yellowCost.description",
+            "defaultValue": 10,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.redCost.name",
+            "key": "redCost",
+            "type": "number",
+            "description": "platform.template.redCost.description",
+            "defaultValue": 100,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.startTurnCost.name",
+            "key": "startTurnCost",
+            "type": "number",
+            "description": "platform.template.startTurnCost.description",
+            "defaultValue": 100,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.isHeavyBlockStoreCell.name",
+            "key": "isHeavyBlockStoreCell",
+            "type": "boolean",
+            "description": "platform.template.isHeavyBlockStoreCell.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": true,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.heavyStoreCellCost.name",
+            "key": "heavyStoreCellCost",
+            "type": "number",
+            "description": "platform.template.heavyStoreCellCost.description",
+            "defaultValue": 3,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "platform.template.coefficientOfEmptyVehicleInStorage.name",
+            "key": "coefficientOfEmptyVehicleInStorage",
+            "type": "number",
+            "description": "platform.template.coefficientOfEmptyVehicleInStorage.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 0.2,
+            "labelCol": 12
+          },
+          {
+            "name": "platform.template.coefficientOfHeavyVehicleInStorage.name",
+            "key": "coefficientOfHeavyVehicleInStorage",
+            "type": "number",
+            "description": "platform.template.coefficientOfHeavyVehicleInStorage.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": 2.0,
+            "labelCol": 12
+          }
+        ]
+      },
+      {
+        "groupName": "platform.template.group.speedSimulation.name",
+        "isExpert": false,
+        "group": [
+          {
+            "name": "platform.template.openSpeedSimulation.name",
+            "key": "openSpeedSimulation",
+            "type": "boolean",
+            "description": "platform.template.openSpeedSimulation.description",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "platform.template.speedValue.name",
+            "key": "speedValue",
+            "type": "number",
+            "description": "platform.template.speedValue.description",
+            "defaultValue": 1,
+            "maxNum": 8,
+            "minNum": 1,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coordinator.template.tab.priorityCoefficient.name",
+    "isExpert": true,
+    "tabContent": [
+      {
+        "groupName": "coordinator.template.group.task.vehicle.name",
+        "group": [
+          {
+            "name": "coordinator.template.use_last_vehicle.name",
+            "key": "use_last_vehicle",
+            "type": "boolean",
+            "description": "coordinator.template.use_last_vehicle.name",
+            "defaultValue": false,
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": false,
+            "isExpert": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coordinator.template.tab.systemMaintenance.name",
+    "tabContent": [
+      {
+        "groupName": "coordinator.template.group.dataTimeClear.name",
+        "group": [
+          {
+            "name": "coordinator.template.metricsRecordBackUpHour.name",
+            "key": "metricsRecordBackUpHour",
+            "type": "number",
+            "description": "coordinator.template.metricsRecordBackUpHour.description",
+            "defaultValue": 24,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.dataBackupPeriodDay.name",
+            "key": "data_backup_period_day",
+            "type": "number",
+            "description": "coordinator.template.dataBackupPeriodDay.description",
+            "defaultValue": 200,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.dataHistoryHoldMonth.name",
+            "key": "data_history_hold_month",
+            "type": "number",
+            "description": "coordinator.template.dataHistoryHoldMonth.description",
+            "defaultValue": 6,
+            "maxNum": 12,
+            "minNum": 1,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.taskLogAndAlertPeriodDay.name",
+            "key": "taskLogAndAlertPeriodDay",
+            "type": "number",
+            "description": "coordinator.template.taskLogAndAlertPeriodDay.name",
+            "defaultValue": 7,
+            "maxNum": 7,
+            "minNum": 1,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.dataPeriodBackUpTime.name",
+            "key": "data_period_back_up_time",
+            "type": "string",
+            "description": "coordinator.template.dataPeriodBackUpTime.description",
+            "defaultValue": "02:00",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.clearBackUpDataTime.name",
+            "key": "clear_back_up_data_time",
+            "type": "string",
+            "description": "coordinator.template.clearBackUpDataTime.description",
+            "defaultValue": "02:30",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.saveOutTimeLog.name",
+            "key": "saveOutTimeLog",
+            "type": "string",
+            "description": "coordinator.template.saveOutTimeLog.description",
+            "defaultValue": "20",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false,
+            "isExpert": false
+          },
+          {
+            "name": "coordinator.template.saveRcsHistory.name",
+            "key": "saveRcsHistory",
+            "type": "boolean",
+            "description": "coordinator.template.saveRcsHistory.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.savePathLog.name",
+            "key": "savePathLog",
+            "type": "boolean",
+            "description": "coordinator.template.savePathLog.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.useSameLogicResource.name",
+            "key": "useSameLogicResource",
+            "type": "boolean",
+            "description": "coordinator.template.useSameLogicResource.description",
+            "defaultValue": true,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.useDeepLoad.name",
+            "key": "useDeepLoad",
+            "type": "boolean",
+            "description": "coordinator.template.useDeepLoad.description",
+            "defaultValue": true,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.restCancel.name",
+            "key": "restCancel",
+            "type": "boolean",
+            "description": "coordinator.template.restCancel.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.sendUiLog.name",
+            "key": "sendUiLog",
+            "type": "boolean",
+            "description": "coordinator.template.sendUiLog.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.checkTaskCanPrepare.name",
+            "key": "checkTaskCanPrepare",
+            "type": "boolean",
+            "description": "coordinator.template.checkTaskCanPrepare.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.checkFailedResource.name",
+            "key": "checkFailedResource",
+            "type": "boolean",
+            "description": "coordinator.template.checkFailedResource.description",
+            "defaultValue": true,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.orderNeedLockLoad.name",
+            "key": "orderNeedLockLoad",
+            "type": "boolean",
+            "description": "coordinator.template.orderNeedLockLoad.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.recoverTaskFailedLog.name",
+            "key": "recoverTaskFailedLog",
+            "type": "boolean",
+            "description": "coordinator.template.recoverTaskFailedLog.description",
+            "defaultValue": false,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coordinator.template.tab.emailReming.name",
+    "isExpert": true,
+    "tabContent": [
+      {
+        "groupName": "coordinator.template.group.healthReport.name",
+        "group": [
+          {
+            "name": "wcs.systemParam.health_report_email_address.name",
+            "key": "health_report_email_address",
+            "type": "tag",
+            "items": [
+            ],
+            "description": "wcs.systemParam.health_report_email_address.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "coordinator.template.useLatentLiftingWcs.name",
+            "key": "use_latent_lifting_wcs",
+            "type": "boolean",
+            "description": "coordinator.template.useLatentLiftingWcs.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "coordinator.template.useToteWcs.name",
+            "key": "use_tote_wcs",
+            "type": "boolean",
+            "description": "coordinator.template.useToteWcs.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "coordinator.template.useForkWcs.name",
+            "key": "use_fork_lifting_wcs",
+            "type": "boolean",
+            "description": "coordinator.template.useForkWcs.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12
+          },
+          {
+            "name": "wcs.systemParam.involve_address_num.name",
+            "key": "involve_address_num",
+            "type": "number",
+            "description": "wcs.systemParam.involve_address_num.description",
+            "defaultValue": 3,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.vehicle_misscode_count.name",
+            "key": "vehicle_misscode_count",
+            "type": "number",
+            "defaultValue": 15,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "description": "wcs.systemParam.vehicle_misscode_count.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.involve_vehicle_num.name",
+            "key": "involve_vehicle_num",
+            "type": "number",
+            "defaultValue": 3,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "description": "wcs.systemParam.involve_vehicle_num.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.address_misscode_count.name",
+            "key": "address_misscode_count",
+            "type": "number",
+            "defaultValue": 15,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "description": "wcs.systemParam.address_misscode_count.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.send_health_email_time.name",
+            "key": "send_health_email_time",
+            "type": "string",
+            "defaultValue": "07:00",
+            "description": "wcs.systemParam.send_health_email_time.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.health_report_min_task_num.name",
+            "key": "health_report_min_task_num",
+            "type": "number",
+            "defaultValue": 20,
+            "maxNum": 1000000000,
+            "minNum": 0,
+            "description": "wcs.systemParam.health_report_min_task_num.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.client_timezone_id.name",
+            "key": "client_timezone_id",
+            "type": "string",
+            "defaultValue": "",
+            "description": "wcs.systemParam.client_timezone_id.description",
+            "readonly": true,
+            "labelCol": 12,
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "groupName": "coordinator.template.group.notificationEmail.name",
+        "group": [
+          {
+            "name": "wcs.systemParam.notification_email_address.name",
+            "key": "notification_email_address",
+            "type": "tag",
+            "items": [
+            ],
+            "description": "wcs.systemParam.notification_email_address.description",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": false
+          },
+          {
+            "name": "wcs.systemParam.open_new_problem_remind.name",
+            "key": "open_new_problem_remind",
+            "type": "boolean",
+            "description": "wcs.systemParam.open_new_problem_remind.description",
+            "readonly": false,
+            "isRequired": false,
+            "defaultValue": false,
+            "labelCol": 12,
+            "formatMessage": "wcs.systemParam.open_new_problem_remind.description"
+          },
+          {
+            "name": "coordinator.template.problemRemindEmailLanguage.name",
+            "key": "problem_remind_email_language",
+            "type": "radio",
+            "items": [
+              {
+                "label": "中文",
+                "value": "zh-CN"
+              },
+              {
+                "label": "English",
+                "value": "en-US"
+              },
+              {
+                "label": "한글",
+                "value": "ko-KR"
+              },
+              {
+                "label": "Tiếng Việt",
+                "value": "vi-VN"
+              }
+            ],
+            "description": "wcs.systemParam.problem_remind_email_language.description",
+            "defaultValue": "en-US",
+            "labelCol": 12,
+            "readonly": false,
+            "isRequired": true
+          }
+        ]
+      },
+      {
+        "groupName": "coordinator.template.group.broadCast_email.name",
+        "group": [
+          {
+            "name": "wcs.systemParam.broadCast_email_userName.name",
+            "key": "broadCast_email_userName",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_userName.description",
+            "defaultValue": "No_reply@mushiny.com",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "wcs.systemParam.broadCast_email_password.name",
+            "key": "broadCast_email_password",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_password.description",
+            "defaultValue": "33wogdhlkcdszwl8",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "wcs.systemParam.broadCast_email_protocol.name",
+            "key": "broadCast_email_protocol",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_protocol.description",
+            "defaultValue": "smtp",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "wcs.systemParam.broadCast_email_smtp_host.name",
+            "key": "broadCast_email_smtp_host",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_smtp_host.description",
+            "defaultValue": "smtp.exmail.qq.com",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "wcs.systemParam.broadCast_email_smtp_port.name",
+            "key": "broadCast_email_smtp_port",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_smtp_port.description",
+            "defaultValue": "465",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          },
+          {
+            "name": "wcs.systemParam.broadCast_email_smtp_auth.name",
+            "key": "broadCast_email_smtp_auth",
+            "type": "string",
+            "description": "wcs.systemParam.broadCast_email_smtp_auth.description",
+            "defaultValue": "true",
+            "readonly": false,
+            "labelCol": 12,
+            "isRequired": true
+          }
+        ]
+      }
+    ]
+  }
+]

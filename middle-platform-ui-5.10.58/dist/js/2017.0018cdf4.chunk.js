@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[2017],{32017:(e,t,r)=>{r.r(t),r.d(t,{default:()=>a});var s=r(96540),u=r(48001),l=r(98470);let a=(0,s.memo)(()=>{let[e,t]=(0,s.useState)([]);return(0,s.useEffect)(()=>{(0,u.MyF)().then(e=>{t(e.filter(({storageType:e})=>e===l.eL.ASRS))})},[]),s.createElement("div",null,"AsrsStorageTab")})}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[8517],{78517:(e,l,u)=>{u.r(l),u.d(l,{default:()=>r});var a=u(96540);let r=(0,a.memo)(()=>a.createElement("div",null,"LabelTinyPropPanel"))}}]);

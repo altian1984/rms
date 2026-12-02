@@ -1,0 +1,23 @@
+[
+  {
+    "stationProxyTasks" : [
+      {
+        "executeExpression" : [],
+        "skipExpression" : [],
+        "params" : {
+          "run_target" : [
+          ]
+        },
+        "reExecuteAfterCancel" : true,
+        "customTaskCode" : "EMPTY_RUN_WAIT"
+      },
+      {
+        "executeExpression" : [],
+        "skipExpression" : [],
+        "reExecuteAfterCancel" : true,
+        "customTaskCode" : "CARRY_LOAD"
+      }
+    ],
+    "stationProxyType" : "Prepare_Vehicle"
+  }
+]

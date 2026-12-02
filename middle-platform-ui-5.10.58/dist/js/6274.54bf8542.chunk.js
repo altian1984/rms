@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[6274],{66274:(e,t,r)=>{r.r(t),r.d(t,{default:()=>a});var u=r(96540);let a=(0,u.memo)(e=>{let{}=e;return u.createElement("div",null,"CustomDashboard: https://github.com/react-grid-layout/react-grid-layout")})}}]);

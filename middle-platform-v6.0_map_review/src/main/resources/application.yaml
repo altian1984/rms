@@ -1,0 +1,5 @@
+# SPRING PROFILES
+spring:
+  profiles:
+    active: local
+

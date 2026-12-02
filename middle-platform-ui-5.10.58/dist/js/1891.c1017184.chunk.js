@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[1891],{11891:(e,r,l)=>{l.r(r),l.d(r,{default:()=>a});var u=l(96540);let a=(0,u.memo)(e=>{let{}=e;return u.createElement("div",null,"UnmannedCarryTaskPool")})}}]);

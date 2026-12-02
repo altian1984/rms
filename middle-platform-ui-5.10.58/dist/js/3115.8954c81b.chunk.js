@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[3115],{23115:(e,r,u)=>{u.r(r),u.d(r,{default:()=>l});var t=u(96540);let l=(0,t.memo)(e=>{let{}=e;return t.createElement("div",null,"ArcPathConfigure")})}}]);

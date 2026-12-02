@@ -1,0 +1,388 @@
+[{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bd95c9e8144893bf134",
+  "score":-1884988633,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+  "vehicleStatus":"Idle",
+  "createTime":1732844505972,
+  "distanceCoefficient":100000,
+  "failedReason":"success",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdd5c9e8144893bf532",
+  "score":-3074992640,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+  "vehicleStatus":"Idle",
+  "createTime":1732844509979,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdf5c9e8144893bf6d4",
+  "score":-2234994633,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+  "vehicleStatus":"Idle",
+  "createTime":1732844511972,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdc5c9e8144893bf45c",
+  "score":-3074991642,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+  "vehicleStatus":"Idle",
+  "createTime":1732844508981,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdc5c9e8144893bf412",
+  "score":-3144991133,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+  "vehicleStatus":"Idle",
+  "createTime":1732844508472,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdc5c9e8144893bf459",
+  "score":-2304991632,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844508971,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491be25c9e8144893bf904",
+  "score":-2654997133,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844514472,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bdf5c9e8144893bf6d9",
+  "score":-3144994641,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844511980,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b715c9e8144893b938c",
+  "score":-2654884133,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844401472,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bd45c9e8144893beca9",
+  "score":-1814983139,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844500478,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bb65c9e8144893bd1b9",
+  "score":-3074953133,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844470472,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b9a5c9e8144893bb84d",
+  "score":-3494925141,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844442480,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b915c9e8144893bb0bd",
+  "score":-2654916134,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844433473,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b935c9e8144893bb2a3",
+  "score":-3494918639,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844435978,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bc65c9e8144893be107",
+  "score":-2304969634,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844486973,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b625c9e8144893b86d1",
+  "score":-3564869641,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844386980,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b9c5c9e8144893bbaa9",
+  "score":-2724927638,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844444977,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bc55c9e8144893bdf33",
+  "score":-1814968133,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844485472,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bb95c9e8144893bd471",
+  "score":-2304956132,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844473471,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bbf5c9e8144893bda14",
+  "score":-1884962633,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844479972,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bc25c9e8144893bdc78",
+  "score":-2304965134,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844482473,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491bc75c9e8144893be156",
+  "score":-2724970134,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844487473,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b835c9e8144893ba462",
+  "score":-3144902142,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844419481,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b8f5c9e8144893baeff",
+  "score":-2724914154,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844431493,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+},{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b615c9e8144893b85fb",
+  "score":-3494868646,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844385985,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+}
+,{
+  "vehicleCode":"23",
+  "vehicleType":"simulated_latent",
+  "vehicleModel":"simulated_latent",
+  "vehicleWorking":false,
+  "vehicleTask":"67491b5f5c9e8144893b847e",
+  "score":-3074866648,
+  "jobPriority":5,
+  "currentLocaionId":"865",
+
+  "vehicleStatus":"Idle",
+  "createTime":1732844383987,
+  "distanceCoefficient":100000,
+  "failedReason":"vehicleIsUse",
+  "timeStamp":1732844515339
+}
+]

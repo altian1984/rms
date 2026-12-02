@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[6321],{76321:(e,t,u)=>{u.r(t),u.d(t,{default:()=>s});var a=u(96540),l=u(46859);let s=(0,a.memo)(()=>a.createElement(l.default,{vehicleType:"LatentTote"}))}}]);

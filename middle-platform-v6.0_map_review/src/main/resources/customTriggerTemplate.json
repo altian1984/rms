@@ -1,0 +1,42 @@
+[
+  {
+    "name": "点位组载具监控",
+    "jsData": "var stationCells = \"{{stationCells}}\";\nvar memory = triggerService.getTriggerMemory();\nfor (var i = 0; i < stationCells.length;i++ ) {\n  var load = triggerService.getLoadByLocationId(stationCells[i]);\n  var key = stationCells[i];\n  var downTime = memory.get(key);\n  var hasTaskKey = key + \"_hasTask\";\n  var locationTask = memory.get(hasTaskKey);\n  var hasTask = false;\n  if(locationTask != null){\n    var task = siteMemory.getTaskFromPipelineByTaskId(locationTask);\n    if(task == null){\n      task = siteMemory.getTaskFromExecute(locationTask);\n    }\n    if(task != null){\n      hasTask = true;\n    }\n  }\n  var timestamp = new Date().getTime();\n  if(load !=null){\n    triggerService.sendLoadMessage(load.id,load.loadCode,key,downTime,timestamp,\"{{intval}}\");\n    if(memory == null || downTime == null){\n      triggerService.saveTriggerMemory(key,timestamp);\n    }else{\n    if((timestamp - downTime)/1000 > \"{{intval}}\" && !hasTask){\n          var param = {\n            \"distribute\" : key\n          }\n        var taskId = triggerService.runCustomTask(\"{{taskCode}}\",param);\n        if(taskId != null){\n          triggerService.saveTriggerMemory(hasTaskKey,taskId);\n        }\n      }\n    }\n  }else{\n    triggerService.sendLoadMessage(null,null,key,null,timestamp,\"{{intval}}\");\n    triggerService.removeTriggerMemory(hasTaskKey); \n    triggerService.removeTriggerMemory(key);\n  }\n}",
+    "jsParams": {
+      "stationCells" : {
+        "key" : "stationCells",
+        "type" : "LIST",
+        "value" : 20
+      },
+      "intval" : {
+        "key" : "intval",
+        "type" : "NUMBER",
+        "value" : "taskFlow_rVM3fXgc"
+      },
+      "taskCode" : {
+        "key" : "taskCode",
+        "type" : "STRING",
+        "value" : [
+        ]
+      }
+    }
+  },
+  {
+    "name": "定点定时删除载具",
+    "jsData": "var stationCells = \"{{stationCells}}\";\r\nvar memory = triggerService.getTriggerMemory();\r\nfor (var i = 0; i < stationCells.length;i++ ) {\r\n  var load = triggerService.getLoadByLocationId(stationCells[i]);\r\n  var key = stationCells[i];\r\n  var downTime = memory.get(key);\r\n  if(load !=null){\r\n    var timestamp = new Date().getTime();\r\n    if(memory == null || downTime == null){\r\n      triggerService.saveTriggerMemory(key,timestamp);\r\n    }else{\r\n      if((timestamp - downTime)/1000 > \"{{intval}}\"){\r\n        triggerService.deleteLoadById(load.id);\r\n        triggerService.removeTriggerMemory(key);\r\n      }\r\n    }\r\n  }\r\n}",
+    "jsParams": {
+      "stationCells" : {
+        "key" : "stationCells",
+        "type" : "LIST",
+        "value" : [
+
+        ]
+      },
+      "intval" : {
+        "key" : "intval",
+        "type" : "NUMBER",
+        "value" : 20
+      }
+    }
+  }
+]

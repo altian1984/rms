@@ -1,0 +1,110 @@
+[
+  {
+    key: "safety_area_cells",
+    value: ",",
+    paramType: "WCS",
+    description: "wcs.systemParam.safety_area_cells.description"
+  },
+  {
+    key: "enable_send_message_to_bearychat",
+    value: "false",
+    paramType: "WCS",
+    description: "wcs.systemParam.enable_send_message_to_bearychat.description"
+  },
+  {
+    key: "bearychat_warning_vehicle_webhook_url",
+    value: "https://hook.bearychat.com/=bwDJo/incoming/ed26881f8c6c0246c639d840c4ef4572",
+    paramType: "WCS",
+    description: "wcs.systemParam.bearychat_warning_vehicle_webhook_url.description"
+  },
+  {
+    key: "notification_email_address",
+    value: ",",
+    paramType: "WCS",
+    description: "wcs.systemParam.notification_email_address.description"
+  },
+  {
+    key: "involve_address_num",
+    value: "3",
+    paramType: "WCS",
+    description: "wcs.systemParam.involve_address_num.description"
+  },
+  {
+    key: "vehicle_misscode_count",
+    value: "15",
+    paramType: "WCS",
+    description: "wcs.systemParam.vehicle_misscode_count.description"
+  },
+  {
+    key: "involve_vehicle_num",
+    value: "3",
+    paramType: "WCS",
+    description: "wcs.systemParam.involve_vehicle_num.description"
+  },
+  {
+    key: "address_misscode_count",
+    value: "15",
+    paramType: "WCS",
+    description: "wcs.systemParam.address_misscode_count.description"
+  },
+  {
+    key: "data_backup_period_day",
+    value: "7",
+    paramType: "WCS",
+    description: "wcs.systemParam.data_backup_period_day.description"
+  },
+  {
+    key: "data_history_hold_time",
+    value: "12",
+    paramType: "WCS",
+    description: "wcs.systemParam.data_history_hold_time.description"
+  },
+  {
+    key: "health_report_email_address",
+    value: ",",
+    paramType: "WCS",
+    description: "wcs.systemParam.health_report_email_address.description"
+  },
+  {
+    key: "send_health_email_time",
+    value: "07:00",
+    paramType: "WCS",
+    description: "wcs.systemParam.send_health_email_time.description"
+  },
+  {
+    key: "health_report_min_task_num",
+    value: "20",
+    paramType: "WCS",
+    description: "wcs.systemParam.health_report_min_task_num.description"
+  },
+  {
+    key: "charge_battery_coefficient",
+    value: "1.0",
+    paramType: "WCS",
+    description: "wcs.systemParam.charge_battery_coefficient.description"
+  },
+  {
+    key: "battery_value_min",
+    value: "50",
+    paramType: "WCS",
+    description: "wcs.systemParam.battery_value_min.description"
+  },
+  {
+    key: "is_battery_by_temperature",
+    value: "false",
+    paramType: "WCS",
+    description: "wcs.systemParam.is_battery_by_temperature.description"
+  },
+  {
+    key: "vehicle_empty_speed",
+    value: "5",
+    paramType: "WCS",
+    description: "wcs.systemParam.vehicle_empty_speed.description"
+  },
+  {
+    key: "vehicle_heavy_speed",
+    value: "4",
+    paramType: "WCS",
+    description: "wcs.systemParam.vehicle_heavy_speed.description"
+  }
+]

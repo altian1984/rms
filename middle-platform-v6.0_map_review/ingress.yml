@@ -1,0 +1,23 @@
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: __CI_BUILD_REF_SLUG__-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "false"
+    nginx.ingress.kubernetes.io/enable-cors: "true"
+    nginx.ingress.kubernetes.io/cors-allow-headers: "x-requested-with,Authorization, Warehouse, Accept, Origin, XRequestedWith, Content-Type, LastModified, cache-control, pragma, siteId"
+#    nginx.ingress.kubernetes.io/rewrite-target: /
+    nginx.ingress.kubernetes.io/proxy-body-size: "50m"
+spec:
+  tls:
+  - hosts:
+    - _LV2_DOMAIN_NAME_.mushiny.com
+    secretName: mushiny-secret
+  rules:
+  - host: _LV2_DOMAIN_NAME_.mushiny.com
+    http:
+      paths:
+      - path: /coordinator
+        backend:
+          serviceName: __CI_BUILD_REF_SLUG__-service
+          servicePort: 8087

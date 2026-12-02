@@ -1,0 +1,2759 @@
+[
+  {
+    "code": "EMPTY_RUN",
+    "label": "@@customTask.emptyRun",
+    "customGlobalParam": [
+      {
+        "key": "sys_target_resource_id-0",
+        "label": "",
+        "name": null,
+        "desc": null,
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": "ARRAY"
+      },
+      {
+        "key": "run_target",
+        "label": "@@run_target",
+        "name": "@@run_target",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "vehicleType",
+        "label": "@@vehicleType",
+        "name": "@@vehicleType",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "vehicle",
+        "label": "@@vehicle",
+        "name": "@@vehicle",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      }
+    ],
+    "customStart": {
+      "code": "startNode",
+      "customType": "START",
+      "vehicle": {
+        "code": [
+          "@vehicle"
+        ],
+        "paramType": "@vehicleType",
+        "type": "VEHICLE",
+        "needFindTypes": null
+      },
+      "customLimit": {
+        "vehicleBatteryLimit": null,
+        "canUseContainerCountLimit": null,
+        "canUseContainerTypeLimit": null,
+        "canUseLoadTypeLimit": [],
+        "isLimitStandBy": false,
+        "canUseWorkLimit": false,
+        "canUseMaintainVehicle": false,
+        "useLoadFull": "noLimit",
+        "useMultipleLogic": false
+      },
+      "speed": 4,
+      "pathCode": null,
+      "canReCalculatePath": true,
+      "useNoGroupVehicle": false,
+      "findVehicleByLoad": true,
+      "skip": false
+    },
+    "vehicleTaskType": "EMPTY_RUN",
+    "customActions": {
+      "ACTION_MOVE": {
+        "id": "SEXemZ_subTaskNode",
+        "code": "ACTION_MOVE",
+        "name": "空跑",
+        "label": "@@customTask.emptyRun.run",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [
+                "@run_target"
+              ],
+              "paramType": null,
+              "type": "CELL",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "1",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.emptyRun.run"
+      }
+    },
+    "customPreActions": {},
+    "customWaits": {},
+    "customExecuteSequenceMap": null,
+    "customEnd": {
+      "code": "finishNode",
+      "customType": "END",
+      "backZone": [],
+      "heavyBackZone": [],
+      "vehicleNeedCharge": true,
+      "skip": false,
+      "remark": null
+    },
+    "codes": [
+      "startNode",
+      "ACTION_MOVE",
+      "finishNode"
+    ],
+    "actionCodes": null,
+    "actualTarget": {},
+    "priority": 5,
+    "desc": null,
+    "sample": null,
+    "immediately": true,
+    "readOnly": true,
+    "customPodStatus": null,
+    "flowInstance": {
+      "nodes": [
+        {
+          "width": 85,
+          "height": 38,
+          "id": "startNode",
+          "type": "startNode",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.startNode",
+            "name": "@@taskFlowBuilder.node.startNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 0
+          },
+          "selected": false,
+          "dragging": null
+        },
+        {
+          "width": 80,
+          "height": 38,
+          "id": "finishNode",
+          "type": "finishNode",
+          "position": {
+            "x": 0,
+            "y": 390
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.finishNode",
+            "name": "@@taskFlowBuilder.node.finishNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 390
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 245,
+          "height": 64,
+          "id": "SEXemZ_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -80,
+            "y": 175
+          },
+          "data": {
+            "label": "@@customTask.emptyRun.run",
+            "name": "空跑",
+            "deletable": true,
+            "step": "1"
+          },
+          "positionAbsolute": {
+            "x": -80,
+            "y": 175
+          },
+          "selected": false,
+          "dragging": false
+        }
+      ],
+      "edges": [
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": null
+          },
+          "source": "startNode",
+          "sourceHandle": "bottom_out",
+          "target": "SEXemZ_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-startNodebottom_out-SEXemZ_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "SEXemZ_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "finishNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-SEXemZ_subTaskNodebottom_out-finishNodetop_in",
+          "data": {}
+        }
+      ]
+    }
+  },
+  {
+    "code": "CARRY_LOAD",
+    "label": "@@customTask.carryLoad",
+    "customGlobalParam": [
+      {
+        "key": "put_target",
+        "label": "@@put_target",
+        "name": "@@put_target",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "put_target_type",
+        "label": "@@put_target_type",
+        "name": "@@put_target_type",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "put_storage",
+        "label": "@@put_storage",
+        "name": "@@put_storage",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "put_storage_type",
+        "label": "@@put_storage_type",
+        "name": "@@put_storage_type",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load",
+        "label": "@@fetch_load",
+        "name": "@@fetch_load",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load_type",
+        "label": "@@fetch_load_type",
+        "name": "@@fetch_load_type",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load_target",
+        "label": "@@fetch_load_target",
+        "name": "@@fetch_load_target",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load_target_type",
+        "label": "@@fetch_load_target_type",
+        "name": "@@fetch_load_target_type",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load_storage",
+        "label": "@@fetch_load_storage",
+        "name": "@@fetch_load_storage",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "fetch_load_storage_type",
+        "label": "@@fetch_load_storage_type",
+        "name": "@@fetch_load_storage_type",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "vehicleType",
+        "label": "@@vehicleType",
+        "name": "@@vehicleType",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "vehicle",
+        "label": "@@vehicle",
+        "name": "@@vehicle",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": "OBJECT"
+      },
+      {
+        "key": "sys_vehicle_angle",
+        "label": "车辆方向",
+        "name": null,
+        "desc": "车辆的方向",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_storage_loads",
+        "label": "车载储位",
+        "name": null,
+        "desc": "车载储位详情,类型是数组，比如有哪些载具(载具id:loadId,载具编码:loadCode,储位:storageId)",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_power",
+        "label": "电量",
+        "name": null,
+        "desc": "车辆的电量",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_logic",
+        "label": "车辆逻辑区",
+        "name": null,
+        "desc": "车辆所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_1",
+        "label": "子任务1的目标资源类型",
+        "name": null,
+        "desc": "子任务1的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_1",
+        "label": "子任务1的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务1的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_1",
+        "label": "子任务1的目标点位",
+        "name": null,
+        "desc": "子任务1的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_1",
+        "label": "子任务1的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务1的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_1",
+        "label": "子任务1使用到的载具",
+        "name": null,
+        "desc": "子任务1使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_1",
+        "label": "子任务1使用到的储位",
+        "name": null,
+        "desc": "子任务1使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      }
+    ],
+    "customStart": {
+      "code": "startNode",
+      "customType": "START",
+      "vehicle": {
+        "code": [
+          "@vehicle"
+        ],
+        "paramType": "@vehicleType",
+        "type": "VEHICLE",
+        "needFindTypes": null
+      },
+      "customLimit": {
+        "vehicleBatteryLimit": null,
+        "canUseContainerCountLimit": null,
+        "canUseContainerTypeLimit": null,
+        "canUseLoadTypeLimit": [],
+        "isLimitStandBy": false,
+        "canUseWorkLimit": false,
+        "canUseMaintainVehicle": false,
+        "useLoadFull": "noLimit",
+        "useMultipleLogic": false
+      },
+      "speed": 4,
+      "pathCode": null,
+      "canReCalculatePath": true,
+      "useNoGroupVehicle": false,
+      "findVehicleByLoad": true,
+      "skip": false
+    },
+    "vehicleTaskType": "CARRY_LOAD",
+    "customActions": {
+      "ACTION_FETCH_LOAD": {
+        "id": "RpZWpY_subTaskNode",
+        "code": "ACTION_FETCH_LOAD",
+        "name": "取载具",
+        "label": "@@customTask.carryLoad.fetchLoad",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [
+                "@fetch_load_target"
+              ],
+              "paramType": null,
+              "type": "@fetch_load_target_type",
+              "needFindTypes": null
+            },
+            "LOAD": {
+              "code": [
+                "@fetch_load"
+              ],
+              "paramType": null,
+              "type": "@fetch_load_type",
+              "needFindTypes": null
+            },
+            "STORE": {
+              "code": [
+                "@fetch_load_storage"
+              ],
+              "paramType": null,
+              "type": "@fetch_load_storage_type",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [
+            {
+              "targetId": null,
+              "targetMethodType": null,
+              "actionType": "Fetch",
+              "actionId": null,
+              "actionDescription": "Fetch",
+              "sequenceId": null,
+              "levels": [
+                "BODY",
+                "FROCK"
+              ],
+              "levelAngle": {
+                "BODY": {
+                  "uniqueId": null,
+                  "type": "VEHICLE",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                },
+                "FROCK": {
+                  "uniqueId": null,
+                  "type": "LOAD",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                }
+              },
+              "lockLevelMap": {},
+              "tfCell": null,
+              "blockingType": "SOFT",
+              "released": false,
+              "releaseTime": 0,
+              "actionState": null,
+              "adapterType": "VEHICLE",
+              "isReadOnly": false,
+              "isUserVisible": true,
+              "deviceId": null,
+              "deviceType": null,
+              "deviceName": null,
+              "timing": null,
+              "actionParameters": [
+                {
+                  "uniqueId": null,
+                  "key": "LOAD",
+                  "value": "",
+                  "valueDataType": "STRING",
+                  "description": "LOAD",
+                  "isOptional": false,
+                  "isReadOnly": false,
+                  "useDefault": true,
+                  "isDefault": true,
+                  "isVisible": true,
+                  "isSupportVariable": false,
+                  "name": "载具",
+                  "code": "LOAD",
+                  "options": null
+                }
+              ],
+              "otherInfo": {},
+              "executeParams": null,
+              "vehicleType": null,
+              "vehicleModel": null,
+              "operateType": "add",
+              "loadAngle": null,
+              "updateActionId": null,
+              "finishTime": 0,
+              "startTime": 0,
+              "responseTime": 0,
+              "executeTime": 0,
+              "priority": 9,
+              "vehicleUniqueId": null,
+              "multiSpeed": 1,
+              "isCommon": true,
+              "updateEstimatedCost": false,
+              "estimatedCost": 0,
+              "estimatedStartTime": 0,
+              "estimatedEndTime": 0,
+              "sendInfo": {},
+              "additional": {}
+            }
+          ],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterStepTaskEnd",
+          "LOAD": "AfterTaskEnd",
+          "STORE": "AfterStepTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime",
+          "LOAD": "WithResourceTime",
+          "STORE": "NO"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "0",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.carryLoad.fetchLoad"
+      },
+      "ACTION_PUT": {
+        "id": "A7HRJe_subTaskNode",
+        "code": "ACTION_PUT",
+        "name": "送货",
+        "label": "@@customTask.carryLoad.put",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [
+                "@put_target"
+              ],
+              "paramType": null,
+              "type": "@put_target_type",
+              "needFindTypes": null
+            },
+            "STORE": {
+              "code": [
+                "@put_storage"
+              ],
+              "paramType": null,
+              "type": "@put_storage_type",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [
+            {
+              "targetId": null,
+              "targetMethodType": null,
+              "actionType": "Put",
+              "actionId": null,
+              "actionDescription": "Put",
+              "sequenceId": null,
+              "levels": [
+                "BODY",
+                "FROCK"
+              ],
+              "levelAngle": {
+                "BODY": {
+                  "uniqueId": null,
+                  "type": "VEHICLE",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                },
+                "FROCK": {
+                  "uniqueId": null,
+                  "type": "LOAD",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                }
+              },
+              "lockLevelMap": {},
+              "tfCell": null,
+              "blockingType": "SOFT",
+              "released": false,
+              "releaseTime": 0,
+              "actionState": null,
+              "adapterType": "VEHICLE",
+              "isReadOnly": false,
+              "isUserVisible": true,
+              "deviceId": null,
+              "deviceType": null,
+              "deviceName": null,
+              "timing": null,
+              "actionParameters": [],
+              "otherInfo": {},
+              "executeParams": null,
+              "vehicleType": null,
+              "vehicleModel": null,
+              "operateType": "add",
+              "loadAngle": null,
+              "updateActionId": null,
+              "finishTime": 0,
+              "startTime": 0,
+              "responseTime": 0,
+              "executeTime": 0,
+              "priority": 2,
+              "vehicleUniqueId": null,
+              "multiSpeed": 1,
+              "isCommon": true,
+              "updateEstimatedCost": false,
+              "estimatedCost": 0,
+              "estimatedStartTime": 0,
+              "estimatedEndTime": 0,
+              "sendInfo": {},
+              "additional": {}
+            }
+          ],
+          "beforeLastActions": []
+        },
+        "checkParams": [
+          {
+            "actionCode": "ACTION_FETCH",
+            "leftParam": null,
+            "expression": null,
+            "rightParam": null,
+            "conditions": [
+              {
+                "key": "@sys_vehicle_storage_loads[0].loadId",
+                "value": "null",
+                "expression": "==",
+                "parser": null
+              }
+            ]
+          }
+        ],
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterTaskEnd",
+          "STORE": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime",
+          "STORE": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SEQUENCE",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "1",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.carryLoad.put"
+      }
+    },
+    "customPreActions": {
+      "ACTION_FETCH": {
+        "id": "ACTION_FETCH",
+        "code": "ACTION_FETCH",
+        "name": "取货",
+        "label": "@@customTask.carryLoad.fetch",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [],
+              "paramType": null,
+              "type": "FROM_LOAD",
+              "needFindTypes": null
+            },
+            "LOAD": {
+              "code": [
+                "@sys_loads-0[0].loadId"
+              ],
+              "paramType": null,
+              "type": "LOAD",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [
+            {
+              "targetId": null,
+              "targetMethodType": null,
+              "actionType": "Fetch",
+              "actionId": null,
+              "actionDescription": "Fetch",
+              "sequenceId": null,
+              "levels": [
+                "BODY",
+                "FROCK"
+              ],
+              "levelAngle": {
+                "BODY": {
+                  "uniqueId": null,
+                  "type": "VEHICLE",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                },
+                "FROCK": {
+                  "uniqueId": null,
+                  "type": "LOAD",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                }
+              },
+              "lockLevelMap": {},
+              "tfCell": null,
+              "blockingType": "SOFT",
+              "released": false,
+              "releaseTime": 0,
+              "actionState": null,
+              "adapterType": "VEHICLE",
+              "isReadOnly": false,
+              "isUserVisible": true,
+              "deviceId": null,
+              "deviceType": null,
+              "deviceName": null,
+              "timing": null,
+              "actionParameters": [
+                {
+                  "uniqueId": null,
+                  "key": "LOAD",
+                  "value": "",
+                  "valueDataType": "STRING",
+                  "description": "LOAD",
+                  "isOptional": false,
+                  "isReadOnly": false,
+                  "useDefault": true,
+                  "isDefault": true,
+                  "isVisible": true,
+                  "isSupportVariable": false,
+                  "name": "载具",
+                  "code": "LOAD",
+                  "options": null
+                }
+              ],
+              "otherInfo": {},
+              "executeParams": null,
+              "vehicleType": null,
+              "vehicleModel": null,
+              "operateType": "add",
+              "loadAngle": null,
+              "updateActionId": null,
+              "finishTime": 0,
+              "startTime": 0,
+              "responseTime": 0,
+              "executeTime": 0,
+              "priority": 9,
+              "vehicleUniqueId": null,
+              "multiSpeed": 1,
+              "isCommon": true,
+              "updateEstimatedCost": false,
+              "estimatedCost": 0,
+              "estimatedStartTime": 0,
+              "estimatedEndTime": 0,
+              "sendInfo": {},
+              "additional": {}
+            }
+          ],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterStepTaskEnd",
+          "LOAD": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime",
+          "LOAD": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "2",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.carryLoad.fetch"
+      }
+    },
+    "customWaits": {},
+    "customExecuteSequenceMap": null,
+    "customEnd": {
+      "code": "finishNode",
+      "customType": "END",
+      "backZone": [],
+      "heavyBackZone": [],
+      "vehicleNeedCharge": true,
+      "skip": false,
+      "remark": null
+    },
+    "codes": [
+      "startNode",
+      "ACTION_FETCH_LOAD",
+      "ACTION_PUT",
+      "finishNode"
+    ],
+    "actionCodes": null,
+    "actualTarget": {},
+    "priority": 5,
+    "desc": null,
+    "sample": null,
+    "immediately": false,
+    "readOnly": true,
+    "customPodStatus": null,
+    "flowInstance": {
+      "nodes": [
+        {
+          "width": 85,
+          "height": 38,
+          "id": "startNode",
+          "type": "startNode",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.startNode",
+            "name": "@@taskFlowBuilder.node.startNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 0
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 80,
+          "height": 38,
+          "id": "finishNode",
+          "type": "finishNode",
+          "position": {
+            "x": 0,
+            "y": 470
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.finishNode",
+            "name": "@@taskFlowBuilder.node.finishNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 470
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 289,
+          "height": 64,
+          "id": "RpZWpY_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -105,
+            "y": 125
+          },
+          "data": {
+            "label": "@@customTask.carryLoad.fetchLoad",
+            "name": "取载具",
+            "deletable": true,
+            "step": "0"
+          },
+          "positionAbsolute": {
+            "x": -105,
+            "y": 125
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 244,
+          "height": 64,
+          "id": "A7HRJe_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -85,
+            "y": 260
+          },
+          "data": {
+            "label": "@@customTask.carryLoad.put",
+            "name": "送货",
+            "deletable": true,
+            "step": "1"
+          },
+          "positionAbsolute": {
+            "x": -85,
+            "y": 260
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 256,
+          "height": 64,
+          "id": "KFHBAU_conditionTaskNode",
+          "type": "conditionTaskNode",
+          "position": {
+            "x": -760,
+            "y": 270
+          },
+          "data": {
+            "label": "@@customTask.carryLoad.fetch",
+            "name": "取货",
+            "deletable": true,
+            "step": "2"
+          },
+          "positionAbsolute": {
+            "x": -760,
+            "y": 270
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 130,
+          "height": 130,
+          "id": "TiNf3p_conditionHubNode",
+          "type": "conditionHubNode",
+          "position": {
+            "x": -330,
+            "y": 235
+          },
+          "data": {
+            "label": "@@customTask.carryLoad.fetch",
+            "name": "取货",
+            "deletable": true,
+            "step": "2"
+          },
+          "positionAbsolute": {
+            "x": -330,
+            "y": 235
+          },
+          "selected": false,
+          "dragging": false
+        }
+      ],
+      "edges": [
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "startNode",
+          "sourceHandle": "bottom_out",
+          "target": "RpZWpY_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-startNodebottom_out-RpZWpY_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "RpZWpY_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "A7HRJe_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-RpZWpY_subTaskNodebottom_out-A7HRJe_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "A7HRJe_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "finishNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-A7HRJe_subTaskNodebottom_out-finishNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "A7HRJe_subTaskNode",
+          "sourceHandle": "@TO_PRE_CONDITION_RIGHT",
+          "target": "TiNf3p_conditionHubNode",
+          "targetHandle": "@TO_PRE_CONDITION_RIGHT",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-A7HRJe_subTaskNode@TO_PRE_CONDITION_RIGHT-TiNf3p_conditionHubNode@TO_PRE_CONDITION_RIGHT",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "TiNf3p_conditionHubNode",
+          "sourceHandle": "@TO_PRE_TASK_RIGHT",
+          "target": "KFHBAU_conditionTaskNode",
+          "targetHandle": "@TO_PRE_TASK_RIGHT",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-TiNf3p_conditionHubNode@TO_PRE_TASK_RIGHT-KFHBAU_conditionTaskNode@TO_PRE_TASK_RIGHT",
+          "data": {}
+        }
+      ]
+    }
+  },
+  {
+    "code": "CHARGE_RUN",
+    "label": "@@customTask.chargeRun",
+    "customGlobalParam": [
+      {
+        "key": "vehicleType",
+        "label": "@@vehicleType",
+        "name": "@@vehicleType",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "vehicle",
+        "label": "@@vehicle",
+        "name": "@@vehicle",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_angle",
+        "label": "车辆方向",
+        "name": null,
+        "desc": "车辆的方向",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_storage_loads",
+        "label": "车载储位",
+        "name": null,
+        "desc": "车载储位详情,类型是数组，比如有哪些载具(载具id:loadId,载具编码:loadCode,储位:storageId)",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_power",
+        "label": "电量",
+        "name": null,
+        "desc": "车辆的电量",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_logic",
+        "label": "车辆逻辑区",
+        "name": null,
+        "desc": "车辆所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_1",
+        "label": "子任务1的目标资源类型",
+        "name": null,
+        "desc": "子任务1的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_1",
+        "label": "子任务1的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务1的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_1",
+        "label": "子任务1的目标点位",
+        "name": null,
+        "desc": "子任务1的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_1",
+        "label": "子任务1的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务1的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_1",
+        "label": "子任务1使用到的载具",
+        "name": null,
+        "desc": "子任务1使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_1",
+        "label": "子任务1使用到的储位",
+        "name": null,
+        "desc": "子任务1使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      }
+    ],
+    "customStart": {
+      "code": "startNode",
+      "customType": "START",
+      "vehicle": {
+        "code": [
+          "@vehicle"
+        ],
+        "paramType": "@vehicleType",
+        "type": "VEHICLE",
+        "needFindTypes": null
+      },
+      "customLimit": {
+        "vehicleBatteryLimit": null,
+        "canUseContainerCountLimit": null,
+        "canUseContainerTypeLimit": null,
+        "canUseLoadTypeLimit": [],
+        "isLimitStandBy": false,
+        "canUseWorkLimit": false,
+        "canUseMaintainVehicle": false,
+        "useLoadFull": "noLimit",
+        "useMultipleLogic": false
+      },
+      "speed": 4,
+      "pathCode": null,
+      "canReCalculatePath": true,
+      "useNoGroupVehicle": false,
+      "findVehicleByLoad": true,
+      "skip": false
+    },
+    "vehicleTaskType": "CHARGE_RUN",
+    "customActions": {
+      "ACTION_CHARGER": {
+        "id": "Eqi7k9_subTaskNode",
+        "code": "ACTION_CHARGER",
+        "name": "充电",
+        "label": "@@customTask.chargeRun.charge",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [],
+              "paramType": null,
+              "type": "CHARGER",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [
+            {
+              "targetId": null,
+              "targetMethodType": null,
+              "actionType": "Charge",
+              "actionId": null,
+              "actionDescription": "开始充电",
+              "sequenceId": null,
+              "levels": [
+                "BODY"
+              ],
+              "levelAngle": {
+                "BODY": {
+                  "uniqueId": null,
+                  "type": "VEHICLE",
+                  "angle": null,
+                  "dimension": null,
+                  "targetAngle": null,
+                  "arriveBoxType": "Rectangle"
+                }
+              },
+              "lockLevelMap": {},
+              "tfCell": null,
+              "blockingType": "HARD",
+              "released": false,
+              "releaseTime": 0,
+              "actionState": null,
+              "adapterType": "VEHICLE",
+              "isReadOnly": false,
+              "isUserVisible": true,
+              "deviceId": null,
+              "deviceType": null,
+              "deviceName": null,
+              "timing": null,
+              "actionParameters": [],
+              "otherInfo": {},
+              "executeParams": null,
+              "vehicleType": null,
+              "vehicleModel": null,
+              "operateType": null,
+              "loadAngle": null,
+              "updateActionId": null,
+              "finishTime": 0,
+              "startTime": 0,
+              "responseTime": 0,
+              "executeTime": 0,
+              "priority": 0,
+              "vehicleUniqueId": null,
+              "multiSpeed": 1,
+              "isCommon": true,
+              "updateEstimatedCost": false,
+              "estimatedCost": 0,
+              "estimatedStartTime": 0,
+              "estimatedEndTime": 0,
+              "sendInfo": {},
+              "additional": {}
+            }
+          ],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "0",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.chargeRun.charge"
+      }
+    },
+    "customPreActions": {},
+    "customWaits": {},
+    "customExecuteSequenceMap": null,
+    "customEnd": {
+      "code": "finishNode",
+      "customType": "END",
+      "backZone": [
+        {
+          "code": [],
+          "paramType": null,
+          "type": "REST",
+          "needFindTypes": null
+        }
+      ],
+      "heavyBackZone": [],
+      "vehicleNeedCharge": true,
+      "skip": false,
+      "remark": null
+    },
+    "codes": [
+      "startNode",
+      "ACTION_CHARGER",
+      "finishNode"
+    ],
+    "actionCodes": null,
+    "actualTarget": {},
+    "priority": 5,
+    "desc": null,
+    "sample": null,
+    "immediately": true,
+    "readOnly": true,
+    "customPodStatus": null,
+    "flowInstance": {
+      "nodes": [
+        {
+          "width": 85,
+          "height": 38,
+          "id": "startNode",
+          "type": "startNode",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.startNode",
+            "name": "@@taskFlowBuilder.node.startNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 0
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 80,
+          "height": 38,
+          "id": "finishNode",
+          "type": "finishNode",
+          "position": {
+            "x": 0,
+            "y": 400
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.finishNode",
+            "name": "@@taskFlowBuilder.node.finishNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 400
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 273,
+          "height": 64,
+          "id": "Eqi7k9_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -95,
+            "y": 180
+          },
+          "data": {
+            "label": "@@customTask.chargeRun.charge",
+            "name": "充电",
+            "deletable": true,
+            "step": "0"
+          },
+          "positionAbsolute": {
+            "x": -95,
+            "y": 180
+          },
+          "selected": false,
+          "dragging": false
+        }
+      ],
+      "edges": [
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "startNode",
+          "sourceHandle": "bottom_out",
+          "target": "Eqi7k9_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-startNodebottom_out-Eqi7k9_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": null
+          },
+          "source": "Eqi7k9_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "finishNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-Eqi7k9_subTaskNodebottom_out-finishNodetop_in",
+          "data": {}
+        }
+      ]
+    }
+  },
+  {
+    "code": "RUN_TO_REST",
+    "label": "@@customTask.runToRest",
+    "customGlobalParam": [
+      {
+        "key": "vehicleType",
+        "label": "@@vehicleType",
+        "name": "@@vehicleType",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "vehicle",
+        "label": "@@vehicle",
+        "name": "@@vehicle",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "rest_target",
+        "label": "@@rest_target",
+        "name": "@@rest_target",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_angle",
+        "label": "车辆方向",
+        "name": null,
+        "desc": "车辆的方向",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_storage_loads",
+        "label": "车载储位",
+        "name": null,
+        "desc": "车载储位详情,类型是数组，比如有哪些载具(载具id:loadId,载具编码:loadCode,储位:storageId)",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_power",
+        "label": "电量",
+        "name": null,
+        "desc": "车辆的电量",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_logic",
+        "label": "车辆逻辑区",
+        "name": null,
+        "desc": "车辆所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_1",
+        "label": "子任务1的目标资源类型",
+        "name": null,
+        "desc": "子任务1的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_1",
+        "label": "子任务1的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务1的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_1",
+        "label": "子任务1的目标点位",
+        "name": null,
+        "desc": "子任务1的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_1",
+        "label": "子任务1的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务1的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_1",
+        "label": "子任务1使用到的载具",
+        "name": null,
+        "desc": "子任务1使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_1",
+        "label": "子任务1使用到的储位",
+        "name": null,
+        "desc": "子任务1使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      }
+    ],
+    "customStart": {
+      "code": "startNode",
+      "customType": "START",
+      "vehicle": {
+        "code": [
+          "@vehicle"
+        ],
+        "paramType": "@vehicleType",
+        "type": "VEHICLE",
+        "needFindTypes": null
+      },
+      "customLimit": {
+        "vehicleBatteryLimit": null,
+        "canUseContainerCountLimit": null,
+        "canUseContainerTypeLimit": null,
+        "canUseLoadTypeLimit": [],
+        "isLimitStandBy": false,
+        "canUseWorkLimit": false,
+        "canUseMaintainVehicle": false,
+        "useLoadFull": "noLimit",
+        "useMultipleLogic": false
+      },
+      "speed": 4,
+      "pathCode": null,
+      "canReCalculatePath": true,
+      "useNoGroupVehicle": false,
+      "findVehicleByLoad": true,
+      "skip": false
+    },
+    "vehicleTaskType": "RUN_TO_REST",
+    "customActions": {
+      "ACTION_REST": {
+        "id": "Eqi7k9_subTaskNode",
+        "code": "ACTION_REST",
+        "name": "休息",
+        "label": "@@customTask.runToRest.rest",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [
+                "@rest_target"
+              ],
+              "paramType": null,
+              "type": "REST",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Interrupter",
+        "step": "0",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.runToRest.rest"
+      }
+    },
+    "customPreActions": {},
+    "customWaits": {},
+    "customExecuteSequenceMap": null,
+    "customEnd": {
+      "code": "finishNode",
+      "customType": "END",
+      "backZone": [],
+      "heavyBackZone": [],
+      "vehicleNeedCharge": true,
+      "skip": false,
+      "remark": null
+    },
+    "codes": [
+      "startNode",
+      "ACTION_REST",
+      "finishNode"
+    ],
+    "actionCodes": null,
+    "actualTarget": {},
+    "priority": 5,
+    "desc": null,
+    "sample": null,
+    "immediately": true,
+    "readOnly": true,
+    "customPodStatus": null,
+    "flowInstance": {
+      "nodes": [
+        {
+          "width": 85,
+          "height": 38,
+          "id": "startNode",
+          "type": "startNode",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.startNode",
+            "name": "@@taskFlowBuilder.node.startNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 0
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 80,
+          "height": 38,
+          "id": "finishNode",
+          "type": "finishNode",
+          "position": {
+            "x": 0,
+            "y": 400
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.finishNode",
+            "name": "@@taskFlowBuilder.node.finishNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 400
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 248,
+          "height": 64,
+          "id": "Eqi7k9_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -85,
+            "y": 185
+          },
+          "data": {
+            "label": "@@customTask.runToRest.rest",
+            "name": "休息",
+            "deletable": true,
+            "step": "0"
+          },
+          "positionAbsolute": {
+            "x": -85,
+            "y": 185
+          },
+          "selected": false,
+          "dragging": false
+        }
+      ],
+      "edges": [
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "startNode",
+          "sourceHandle": "bottom_out",
+          "target": "Eqi7k9_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-startNodebottom_out-Eqi7k9_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": null
+          },
+          "source": "Eqi7k9_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "finishNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-Eqi7k9_subTaskNodebottom_out-finishNodetop_in",
+          "data": {}
+        }
+      ]
+    }
+  },
+  {
+    "code": "RUN_TO_SAFETY_AREA",
+    "label": "@@customTask.runToSafetyArea",
+    "customGlobalParam": [
+      {
+        "key": "vehicleType",
+        "label": "@@vehicleType",
+        "name": "@@vehicleType",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "vehicle",
+        "label": "@@vehicle",
+        "name": "@@vehicle",
+        "desc": null,
+        "open": true,
+        "readonly": false,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_angle",
+        "label": "车辆方向",
+        "name": null,
+        "desc": "车辆的方向",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_storage_loads",
+        "label": "车载储位",
+        "name": null,
+        "desc": "车载储位详情,类型是数组，比如有哪些载具(载具id:loadId,载具编码:loadCode,储位:storageId)",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_power",
+        "label": "电量",
+        "name": null,
+        "desc": "车辆的电量",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_vehicle_logic",
+        "label": "车辆逻辑区",
+        "name": null,
+        "desc": "车辆所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_1",
+        "label": "子任务1的目标资源类型",
+        "name": null,
+        "desc": "子任务1的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_1",
+        "label": "子任务1的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务1的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_1",
+        "label": "子任务1的目标点位",
+        "name": null,
+        "desc": "子任务1的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_1",
+        "label": "子任务1的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务1的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_1",
+        "label": "子任务1使用到的载具",
+        "name": null,
+        "desc": "子任务1使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_1",
+        "label": "子任务1使用到的储位",
+        "name": null,
+        "desc": "子任务1使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_type_code_0",
+        "label": "子任务0的目标资源类型",
+        "name": null,
+        "desc": "子任务0的目标资源类型，如点位CELL",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_resource_id_0",
+        "label": "子任务0的目标资源的id或者编码",
+        "name": null,
+        "desc": "子任务0的目标资源的id或者编码",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_location_id_0",
+        "label": "子任务0的目标点位",
+        "name": null,
+        "desc": "子任务0的目标点位",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_target_logic_0",
+        "label": "子任务0的目标点位所在的逻辑区",
+        "name": null,
+        "desc": "子任务0的目标点位所在的逻辑区id",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_loads_0",
+        "label": "子任务0使用到的载具",
+        "name": null,
+        "desc": "子任务0使用到的载具，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      },
+      {
+        "key": "sys_storages_0",
+        "label": "子任务0使用到的储位",
+        "name": null,
+        "desc": "子任务0使用到的储位，类型是数组",
+        "open": false,
+        "readonly": true,
+        "value": null,
+        "valueDataType": null
+      }
+    ],
+    "customStart": {
+      "code": "startNode",
+      "customType": "START",
+      "vehicle": {
+        "code": [
+          "@vehicle"
+        ],
+        "paramType": "@vehicleType",
+        "type": "VEHICLE",
+        "needFindTypes": null
+      },
+      "customLimit": {
+        "vehicleBatteryLimit": null,
+        "canUseContainerCountLimit": null,
+        "canUseContainerTypeLimit": null,
+        "canUseLoadTypeLimit": [],
+        "isLimitStandBy": false,
+        "canUseWorkLimit": false,
+        "canUseMaintainVehicle": false,
+        "useLoadFull": "noLimit",
+        "useMultipleLogic": false
+      },
+      "speed": 4,
+      "pathCode": null,
+      "canReCalculatePath": true,
+      "useNoGroupVehicle": false,
+      "findVehicleByLoad": true,
+      "skip": false
+    },
+    "vehicleTaskType": "RUN_TO_SAFETY_AREA",
+    "customActions": {
+      "ACTION_MOVE": {
+        "id": "Eqi7k9_subTaskNode",
+        "code": "ACTION_MOVE",
+        "name": "去安全区",
+        "label": "@@customTask.runToSafetyArea.run",
+        "decs": null,
+        "customType": "ACTION",
+        "pathCode": null,
+        "elevators": [],
+        "logicConnects": null,
+        "canReCalculatePath": true,
+        "targetAction": {
+          "target": {
+            "TARGET": {
+              "code": [],
+              "paramType": null,
+              "type": "SAFETY",
+              "needFindTypes": null
+            }
+          },
+          "loadIsFull": null,
+          "firstActions": [],
+          "afterFirstActions": [],
+          "lastActions": [],
+          "beforeLastActions": []
+        },
+        "checkParams": null,
+        "replaceParams": null,
+        "pathProgramming": null,
+        "confirmResourceTime": "BeginTaskStart",
+        "releaseResourceTime": {
+          "TARGET": "AfterTaskEnd"
+        },
+        "lockTimes": {
+          "TARGET": "WithResourceTime"
+        },
+        "loadModelCode": null,
+        "skip": false,
+        "programCode": null,
+        "splitExecute": true,
+        "trafficPriority": 5,
+        "actionExecuteType": "SPLIT",
+        "additional": null,
+        "item": "NORMAL",
+        "remark": null,
+        "parser": null,
+        "canInterrupter": "Not",
+        "step": "0",
+        "executeSequenceCode": null,
+        "stepExecuteSequence": null,
+        "executeStep": null,
+        "actionName": "@@customTask.runToSafetyArea.run"
+      }
+    },
+    "customPreActions": {},
+    "customWaits": {},
+    "customExecuteSequenceMap": null,
+    "customEnd": {
+      "code": "finishNode",
+      "customType": "END",
+      "backZone": [],
+      "heavyBackZone": [],
+      "vehicleNeedCharge": true,
+      "skip": false,
+      "remark": null
+    },
+    "codes": [
+      "startNode",
+      "ACTION_MOVE",
+      "finishNode"
+    ],
+    "actionCodes": null,
+    "actualTarget": {},
+    "priority": 5,
+    "desc": null,
+    "sample": null,
+    "immediately": false,
+    "readOnly": true,
+    "customPodStatus": null,
+    "flowInstance": {
+      "nodes": [
+        {
+          "width": 85,
+          "height": 38,
+          "id": "startNode",
+          "type": "startNode",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.startNode",
+            "name": "@@taskFlowBuilder.node.startNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 0
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 80,
+          "height": 38,
+          "id": "finishNode",
+          "type": "finishNode",
+          "position": {
+            "x": 0,
+            "y": 400
+          },
+          "data": {
+            "label": "@@taskFlowBuilder.node.finishNode",
+            "name": "@@taskFlowBuilder.node.finishNode",
+            "deletable": false,
+            "step": null
+          },
+          "positionAbsolute": {
+            "x": 0,
+            "y": 400
+          },
+          "selected": false,
+          "dragging": false
+        },
+        {
+          "width": 288,
+          "height": 64,
+          "id": "Eqi7k9_subTaskNode",
+          "type": "subTaskNode",
+          "position": {
+            "x": -100,
+            "y": 190
+          },
+          "data": {
+            "label": "@@customTask.runToSafetyArea.run",
+            "name": "去安全区",
+            "deletable": true,
+            "step": "0"
+          },
+          "positionAbsolute": {
+            "x": -100,
+            "y": 190
+          },
+          "selected": false,
+          "dragging": false
+        }
+      ],
+      "edges": [
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "startNode",
+          "sourceHandle": "bottom_out",
+          "target": "Eqi7k9_subTaskNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-startNodebottom_out-Eqi7k9_subTaskNodetop_in",
+          "data": {}
+        },
+        {
+          "animated": true,
+          "type": "buttonEdge",
+          "interactionWidth": 80,
+          "style": {
+            "stroke": "#747474",
+            "strokeWidth": "2px",
+            "strokeOpacity": 1
+          },
+          "source": "Eqi7k9_subTaskNode",
+          "sourceHandle": "bottom_out",
+          "target": "finishNode",
+          "targetHandle": "top_in",
+          "markerEnd": "logo",
+          "label": "default arrow",
+          "id": "reactflow__edge-Eqi7k9_subTaskNodebottom_out-finishNodetop_in",
+          "data": {}
+        }
+      ]
+    }
+  }
+]

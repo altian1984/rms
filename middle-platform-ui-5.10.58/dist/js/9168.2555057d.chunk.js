@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[9168],{89168:(e,r,t)=>{t.r(r),t.d(r,{default:()=>l});var u=t(96540);let l=(0,u.memo)(e=>{let{}=e;return u.createElement("div",null,"ContainerLoadReport")})}}]);

@@ -1,0 +1,1 @@
+window.extraConfig = { platform: "PLATFORM_API", ws: "WS_API" }

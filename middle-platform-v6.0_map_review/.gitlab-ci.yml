@@ -1,0 +1,44 @@
+# 定义一个名为 'build-job' 的阶段（Job）
+build-job:
+  stage: build
+  # === 关键配置：指定 Runner ===
+  # 这一行告诉 GitLab，只有带有 'server2-ubuntu-shared' 标签的 Runner 才能运行这个 Job。
+  tags:
+    - server1-ubuntu-shared
+  script:
+    - echo "Starting build..."
+    - mvn clean package
+    - echo "Build complete."
+    - echo "Starting deploy"
+    - myproject_name=$(mvn help:evaluate -Dexpression=project.artifactId -q -DforceStdout)
+    - sudo rm -f /home/RMP_2/middle_platform_home/deployment/be/${myproject_name}*.jar
+    - sudo cp ${myproject_name}*.jar /home/RMP_2/middle_platform_home/deployment/be/
+    - touch /home/RMP_2/middle_platform_home/deployment/be/middle_platform_be_update.ok
+    - echo "Deploy complete"
+  only:
+    - /^deploy_v.*$/
+
+# 定义一个名为 'build-job' 的阶段（Job）
+package-job:
+  stage: build
+  # === 关键配置：指定 Runner ===
+  # 这一行告诉 GitLab，只有带有 'server2-ubuntu-shared' 标签的 Runner 才能运行这个 Job。
+  tags:
+    - server2-ubuntu-shared
+  script:
+    - echo "Starting build..."
+    - mvn clean package
+    - echo "Build complete."
+    - echo "Starting package"
+    - echo "$CI_COMMIT_BRANCH"
+    - echo "$CI_COMMIT_BRANCH" | grep -oE 'package_[vV]([0-9]+)\.'
+    - echo "$CI_COMMIT_BRANCH" | grep -oE 'package_[vV]([0-9]+)\.'| grep -oE '[0-9]+'
+    - rmp_main_version_number=$(echo "$CI_COMMIT_BRANCH" | grep -oE 'package_[vV]([0-9]+)\.'| grep -oE '[0-9]+' || true)
+    - echo "rmp_main_version_number=$rmp_main_version_number"
+    - myproject_name=$(mvn help:evaluate -Dexpression=project.artifactId -q -DforceStdout)
+    - sudo rm -f /home/rms_package/RMP/RMP_v$rmp_main_version_number/middle_platform/${myproject_name}*.jar
+    - sudo mkdir -p /home/rms_package/RMP/RMP_v$rmp_main_version_number/middle_platform/
+    - sudo cp target/${myproject_name}*.jar /home/rms_package/RMP/RMP_v$rmp_main_version_number/middle_platform/
+    - echo "Deploy complete"
+  only:
+    - /^package_v.*$/

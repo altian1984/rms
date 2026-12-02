@@ -1,0 +1,1390 @@
+{
+  "SSO": [
+    {
+      "path": "/SSO/userManager",
+      "name": "userManager",
+      "icon": "user",
+      "component": "/SSO/UserManager/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.userManager",
+      "label": "用户管理"
+    },
+    {
+      "path": "/SSO/sectionManager",
+      "name": "sectionManger",
+      "icon": "section",
+      "component": "/SSO/SectionManager/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "locale": "menu.sectionManger",
+      "label": "区域管理"
+    },
+    {
+      "path": "/SSO/roleManager",
+      "name": "roleManager",
+      "icon": "userRole",
+      "component": "/SSO/RoleManager/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "locale": "menu.roleManager",
+      "label": "角色"
+    },
+    {
+      "path": "/SSO/userLoginHistory",
+      "name": "userLoginHistory",
+      "icon": "history",
+      "component": "/SSO/UserLoginHistory/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.userLoginHistory",
+      "label": "登录历史"
+    },
+    {
+      "path": "/SSO/accountCenter",
+      "name": "accountCenter",
+      "icon": "home",
+      "component": "/SSO/AccountCenter/index",
+      "authority": [
+        "SUPERMANAGER",
+        "MANAGER",
+        "USER"
+      ],
+      "locale": "menu.accountCenter",
+      "label": "个人中心"
+    },
+    {
+      "path": "/SSO/channel",
+      "name": "channel",
+      "icon": "notification",
+      "authority": [
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/SSO/channel/broadcastChannel",
+          "name": "broadcastChannel",
+          "component": "/SSO/NotificationCenter/BroadcastChannel",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.channel.broadcastChannel",
+          "label": "广播频道"
+        },
+        {
+          "path": "/SSO/channel/channelSubscription",
+          "name": "channelSubscription",
+          "component": "/SSO/NotificationCenter/ChannelSubscription",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.channel.channelSubscription",
+          "label": "频道订阅"
+        }
+      ],
+      "locale": "menu.channel",
+      "label": "频道"
+    }
+  ],
+  "ResourceManage": [
+    {
+      "path": "/ResourceManage/load",
+      "name": "load",
+      "icon": "load",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/load/customSpecification",
+          "name": "customSpecification",
+          "component": "/ResourceManage/Load/CustomLoadSpecification",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.load.customSpecification",
+          "label": "载具规格"
+        },
+        {
+          "path": "/ResourceManage/load/loadManagement",
+          "name": "management",
+          "component": "/ResourceManage/Load/LoadManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.load.management",
+          "label": "载具列表"
+        },
+        {
+          "path": "/ResourceManage/load/circulation",
+          "name": "circulation",
+          "component": "/ResourceManage/Load/LoadCirculation",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.load.circulation",
+          "label": "载具流转记录"
+        },
+        {
+          "path": "/ResourceManage/load/sheinLoadManagement",
+          "name": "sheinManagement",
+          "component": "/ResourceManage/Load/SheinLoadManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.load.sheinManagement",
+          "label": "载具列表[希音]"
+        },
+        {
+          "path": "/ResourceManage/load/loadBindManagement",
+          "name": "nti56LoadBind",
+          "component": "/ResourceManage/Load/NTI56LoadBindManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "devMode": true,
+          "locale": "menu.load.nti56LoadBind",
+          "label": "载具绑定[今天国际]"
+        },
+        {
+          "path": "/ResourceManage/load/transferLoadPointBindManagement",
+          "name": "nti56TransferLoadPointBind",
+          "component": "/ResourceManage/Load/NTI56TransferLoadPointBindManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "devMode": true,
+          "locale": "menu.load.nti56TransferLoadPointBind",
+          "label": "转运载具点位绑定[今天国际]"
+        }
+      ],
+      "locale": "menu.load",
+      "label": "载具"
+    },
+    {
+      "path": "/ResourceManage/storage",
+      "name": "storage",
+      "icon": "storage",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/storage/storageTemplate",
+          "name": "template",
+          "component": "/ResourceManage/Storage/StorageTemplate",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.storage.template",
+          "label": "储位规格"
+        },
+        {
+          "path": "/ResourceManage/storage/storageLayout",
+          "name": "storageLayout",
+          "component": "/ResourceManage/Storage/StorageLayout/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.storage.storageLayout",
+          "label": "储位布局"
+        },
+        {
+          "path": "/ResourceManage/storage/storageManagement",
+          "name": "management",
+          "component": "/ResourceManage/Storage/StorageManagement/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.storage.management",
+          "label": "储位管理"
+        }
+      ],
+      "locale": "menu.storage",
+      "label": "储位"
+    },
+    {
+      "path": "/ResourceManage/vehicle",
+      "name": "vehicle",
+      "icon": "vehicle",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/vehicle/vehicleType",
+          "name": "customType",
+          "component": "/ResourceManage/Vehicle/VehicleType/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.customType",
+          "label": "车辆类型"
+        },
+        {
+          "path": "/ResourceManage/vehicle/vehicleList",
+          "name": "list",
+          "component": "/ResourceManage/Vehicle/VehicleList/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.list",
+          "label": "车辆列表"
+        },
+        {
+          "path": "/ResourceManage/vehicle/realTime",
+          "name": "realTime",
+          "component": "/ResourceManage/Vehicle/VehicleRealTime/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.realTime",
+          "label": "车辆详情"
+        },
+        {
+          "path": "/ResourceManage/vehicle/vehicleFaultManagement",
+          "name": "faultManagement",
+          "component": "/ResourceManage/Vehicle/VehicleFaultManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.faultManagement",
+          "label": "车辆故障查询"
+        },
+        {
+          "path": "/ResourceManage/vehicle/faultDefinition",
+          "name": "faultDefinition",
+          "component": "/ResourceManage/Vehicle/VehicleFaultDefinition/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.faultDefinition",
+          "label": "车辆故障定义"
+        },
+        {
+          "path": "/ResourceManage/vehicle/vehicleArchives",
+          "name": "vehicleArchives",
+          "component": "/ResourceManage/Vehicle/VehicleArchives/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.vehicleArchives",
+          "label": "车辆档案"
+        },
+        {
+          "path": "/ResourceManage/vehicle/vehicleLog",
+          "name": "vehicleLog",
+          "component": "/ResourceManage/Vehicle/VehicleLog/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.vehicleLog",
+          "label": "车辆日志"
+        },
+        {
+          "path": "/ResourceManage/vehicle/vehicleUpgrade",
+          "name": "vehicleUpgrade",
+          "component": "/ResourceManage/Vehicle/VehicleFirmWareUpgrade",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.vehicle.vehicleUpgrade",
+          "label": "车辆固件升级"
+        }
+      ],
+      "locale": "menu.vehicle",
+      "label": "车辆"
+    },
+    {
+      "path": "/ResourceManage/equipment",
+      "name": "equipment",
+      "icon": "equipment",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/equipment/hardwarePlclist",
+          "name": "hardwarePlc",
+          "component": "/ResourceManage/Equipment/HardwarePlcList",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.hardwarePlc",
+          "label": "控制器列表"
+        },
+        {
+          "path": "/ResourceManage/equipment/hardwarePlcStateManage",
+          "name": "hardwarePlcStateManage",
+          "component": "/ResourceManage/Equipment/HardwarePlcStateManage",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.hardwarePlcStateManage",
+          "label": "控制器状态管理"
+        },
+        {
+          "path": "/ResourceManage/equipment/equipmentType",
+          "name": "customType",
+          "component": "/ResourceManage/Equipment/CustomEquipmentType",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.customType",
+          "label": "设备类型"
+        },
+        {
+          "path": "/ResourceManage/equipment/equipmentList",
+          "name": "list",
+          "component": "/ResourceManage/Equipment/EquipmentList",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.list",
+          "label": "设备列表"
+        },
+        {
+          "path": "/ResourceManage/equipment/hosepEquipmentList",
+          "name": "hosepList",
+          "component": "/ResourceManage/Equipment/HosepEquipmentList",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.hosepList",
+          "label": "设备列表[何塞普]"
+        },
+        {
+          "path": "/ResourceManage/equipment/equipmentBindManage",
+          "name": "bind",
+          "component": "/ResourceManage/Equipment/EquipmentBindManage",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.bind",
+          "label": "设备绑定管理"
+        },
+        {
+          "path": "/ResourceManage/equipment/equipmentFaultManagement",
+          "name": "faultManagement",
+          "component": "/ResourceManage/Equipment/EquipmentFaultManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.faultManagement",
+          "label": "设备故障查询"
+        },
+        {
+          "path": "/ResourceManage/equipment/transferGantry",
+          "name": "transferGantry",
+          "component": "/ResourceManage/Equipment/TransferGantry",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.equipment.transferGantry",
+          "label": "转运门架"
+        }
+      ],
+      "locale": "menu.equipment",
+      "label": "设备"
+    },
+    {
+      "path": "/ResourceManage/charger",
+      "name": "charger",
+      "icon": "charger",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/charger/chargerType",
+          "name": "customType",
+          "component": "/ResourceManage/Charger/CustomChargerType",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.charger.customType",
+          "label": "充电桩类型"
+        },
+        {
+          "path": "/ResourceManage/charger/chargerList",
+          "name": "list",
+          "component": "/ResourceManage/Charger/ChargeList",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.charger.list",
+          "label": "充电桩列表"
+        },
+        {
+          "path": "/ResourceManage/charger/chargerFaultManagement",
+          "name": "faultManagement",
+          "component": "/ResourceManage/Charger/ChargerFaultManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.charger.faultManagement",
+          "label": "充电桩故障查询"
+        }
+      ],
+      "locale": "menu.charger",
+      "label": "充电桩"
+    },
+    {
+      "path": "/ResourceManage/gantry",
+      "name": "gantry",
+      "icon": "gantry",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/gantry/gantryList",
+          "name": "list",
+          "component": "/ResourceManage/Gantry/GantryList",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.gantry.list",
+          "label": "门架列表"
+        }
+      ],
+      "locale": "menu.gantry",
+      "label": "门架"
+    },
+    {
+      "path": "/ResourceManage/resourceLock",
+      "name": "resourceLock",
+      "icon": "lock",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/ResourceManage/resourceLock/occupancy",
+          "name": "occupancy",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "routes": [
+            {
+              "path": "/ResourceManage/resourceLock/occupancy/vehicleTargetLock",
+              "name": "vehicleTargetLock",
+              "component": "/ResourceManage/ResourceLock/VehicleTargetLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.resourceLock.occupancy.vehicleTargetLock",
+              "label": "车辆目标锁"
+            },
+            {
+              "path": "/ResourceManage/resourceLock/occupancy/loadStorageLock",
+              "name": "loadStorageLock",
+              "component": "/ResourceManage/ResourceLock/LoadStorageLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.resourceLock.occupancy.loadStorageLock",
+              "label": "载具储位锁"
+            },
+            {
+              "path": "/ResourceManage/resourceLock/occupancy/chargerLock",
+              "name": "chargerLock",
+              "component": "/ResourceManage/ResourceLock/ChargerLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.resourceLock.occupancy.chargerLock",
+              "label": "充电桩锁"
+            }
+          ],
+          "locale": "menu.resourceLock.occupancy",
+          "label": "占用锁"
+        },
+        {
+          "path": "/ResourceManage/resourceLock/task",
+          "name": "taskLock",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "routes": [
+            {
+              "path": "/ResourceManage/resourceLock/task/taskVehicleLock",
+              "name": "taskVehicleLock",
+              "component": "/ResourceManage/ResourceLock/TaskVehicleLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.resourceLock.taskLock.taskVehicleLock",
+              "label": "任务车辆锁"
+            },
+            {
+              "path": "/ResourceManage/resourceLock/task/taskLoadLock",
+              "name": "taskLoadLock",
+              "component": "/ResourceManage/ResourceLock/TaskLoadLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.resourceLock.taskLock.taskLoadLock",
+              "label": "任务载具锁"
+            },
+            {
+              "path": "/ResourceManage/resourceLock/task/taskTargetLock",
+              "name": "taskTargetLock",
+              "component": "/ResourceManage/ResourceLock/TaskTargetLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.resourceLock.taskLock.taskTargetLock",
+              "label": "任务目标锁"
+            },
+            {
+              "path": "/ResourceManage/resourceLock/task/taskStorageLock",
+              "name": "taskStorageLock",
+              "component": "/ResourceManage/ResourceLock/TaskStorageLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.resourceLock.taskLock.taskStorageLock",
+              "label": "任务储位锁"
+            }
+          ],
+          "locale": "menu.resourceLock.taskLock",
+          "label": "任务锁"
+        },
+        {
+          "path": "/ResourceManage/resourceLock/order",
+          "name": "order",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "routes": [
+            {
+              "path": "/ResourceManage/resourceLock/order/orderLoadLock",
+              "name": "orderLoadLock",
+              "component": "/ResourceManage/ResourceLock/OrderLoadLock",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.resourceLock.order.orderLoadLock",
+              "label": "订单载具锁"
+            }
+          ],
+          "locale": "menu.resourceLock.order",
+          "label": "订单锁"
+        }
+      ],
+      "locale": "menu.resourceLock",
+      "label": "资源锁"
+    },
+    {
+      "path": "/ResourceManage/generalMills",
+      "name": "generalMills",
+      "icon": "storage",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "devMode": true,
+      "routes": [
+        {
+          "path": "/ResourceManage/generalMills/materialType",
+          "name": "materialType",
+          "component": "/ResourceManage/GeneralMills/MaterialType",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "devMode": true,
+          "locale": "menu.generalMills.materialType",
+          "label": "物料类型"
+        },
+        {
+          "path": "/ResourceManage/generalMills/materialManage",
+          "name": "materialManage",
+          "component": "/ResourceManage/GeneralMills/MaterialManagement",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "devMode": true,
+          "locale": "menu.generalMills.materialManage",
+          "label": "物料管理"
+        },
+        {
+          "path": "/ResourceManage/generalMills/taskRecord",
+          "name": "taskRecord",
+          "component": "/ResourceManage/GeneralMills/TaskRecord",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "devMode": true,
+          "locale": "menu.generalMills.taskRecord",
+          "label": "任务记录"
+        }
+      ],
+      "locale": "menu.generalMills",
+      "label": "通用磨坊"
+    },
+    {
+      "path": "/ResourceManage/resourceBind",
+      "name": "resourceGroupMapping",
+      "icon": "binding",
+      "component": "/ResourceManage/ResourceBind/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.resourceGroupMapping",
+      "label": "资源分组绑定"
+    }
+  ],
+  "SmartTask": [
+    {
+      "path": "/SmartTask/MiddleStandardOrderPool",
+      "name": "middleStandardOrderPool",
+      "icon": "standardOrder",
+      "component": "/SmartTask/StandardOrderPool/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.middleStandardOrderPool",
+      "label": "订单池"
+    },
+    {
+      "path": "/SmartTask/historyOrderPool",
+      "name": "historyOrderPool",
+      "icon": "taskHistory",
+      "component": "/SmartTask/HistoryOderPool",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.historyOrderPool",
+      "label": "历史订单池"
+    },
+    {
+      "path": "/SmartTask/standardOrderPool",
+      "name": "standardTaskPool",
+      "icon": "taskQueue",
+      "component": "/SmartTask/StandardTaskPool",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.standardTaskPool",
+      "label": "任务池"
+    },
+    {
+      "path": "/SmartTask/taskHistory",
+      "name": "taskHistory",
+      "icon": "taskHistory",
+      "component": "/SmartTask/TaskHistory",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.taskHistory",
+      "label": "历史任务"
+    },
+    {
+      "path": "/SmartTask/ToteTransferTask",
+      "name": "toteTransferTask",
+      "icon": "sheinOrderPool",
+      "component": "/SmartTask/ToteTransferTask/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.toteTransferTask",
+      "label": "料箱转移任务[今天国际]"
+    },
+    {
+      "path": "/SmartTask/ToteGantryTask",
+      "name": "toteGantryTask",
+      "icon": "sheinOrderPool",
+      "component": "/SmartTask/ToteGantryTask/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.toteGantryTask",
+      "label": "门架任务[今天国际]"
+    },
+    {
+      "path": "/SmartTask/stationOrderPool",
+      "name": "stationOrderPool",
+      "icon": "stationTask",
+      "component": "/SmartTask/StationOrderPool/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.stationOrderPool",
+      "label": "站点任务"
+    },
+    {
+      "path": "/SmartTask/customTask",
+      "name": "customTask",
+      "icon": "customTask",
+      "component": "/SmartTask/CustomTask/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.customTask",
+      "label": "自定义任务"
+    },
+    {
+      "path": "/SmartTask/taskFlowBuilder",
+      "name": "taskFlowBuilder",
+      "icon": "customTask",
+      "component": "/SmartTask/TaskFlowBuilder/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.taskFlowBuilder",
+      "label": "自定义任务2"
+    },
+    {
+      "path": "/SmartTask/quickTask",
+      "name": "quickTask",
+      "icon": "quickTask",
+      "component": "/SmartTask/QuickTask/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.quickTask",
+      "label": "快捷任务"
+    },
+    {
+      "path": "/SmartTask/interfaceRequestTask",
+      "name": "interfaceRequestTask",
+      "icon": "interfaceRequestTask",
+      "component": "/SmartTask/InterfaceRequestTask/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.interfaceRequestTask",
+      "label": "快捷接口"
+    },
+    {
+      "path": "/SmartTask/limitEqualizer",
+      "name": "limitEqualizer",
+      "icon": "limit",
+      "component": "/SmartTask/TaskLimitEqualizer/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.limitEqualizer",
+      "label": "限流均衡器"
+    },
+    {
+      "path": "/SmartTask/trigger",
+      "name": "trigger",
+      "icon": "trigger",
+      "component": "/SmartTask/TaskTrigger/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.trigger",
+      "label": "触发器"
+    }
+  ],
+  "Map": [
+    {
+      "path": "/Map/map/editor",
+      "name": "editor",
+      "icon": "editor",
+      "component": "/Scene/MapEditor/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "locale": "menu.editor",
+      "label": "地图编辑"
+    },
+    {
+      "path": "/Map/map/monitor",
+      "name": "monitor",
+      "icon": "monitor",
+      "component": "/Scene/MapMonitor/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.monitor",
+      "label": "地图监控"
+    },
+    {
+      "path": "/Map/map/screenMonitor",
+      "name": "screenMonitor",
+      "icon": "screenMonitor",
+      "component": "/Scene/ScreenMonitor/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.screenMonitor",
+      "label": "大屏展示"
+    },
+    {
+      "path": "/Map/map/simulation",
+      "name": "simulation",
+      "icon": "simulation",
+      "component": "/Scene/Simulation/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.simulation",
+      "label": "仿真模拟"
+    }
+  ],
+  "Configuration": [
+    {
+      "path": "/Configuration/authorizationCenter",
+      "name": "authorizationCenter",
+      "icon": "authorization",
+      "component": "/Configuration/AuthorizationCenter/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "locale": "menu.authorizationCenter",
+      "label": "授权中心"
+    },
+    {
+      "path": "/Configuration/strategy",
+      "name": "strategy",
+      "icon": "strategy",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/Configuration/strategy/charging",
+          "name": "chargingStrategy",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "component": "/Configuration/ChargingStrategy/index",
+          "locale": "menu.strategy.chargingStrategy",
+          "label": "充电策略"
+        }
+      ],
+      "locale": "menu.strategy",
+      "label": "策略"
+    },
+    {
+      "path": "/Configuration/integration",
+      "name": "integration",
+      "icon": "layout",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/Configuration/integration/webHook",
+          "name": "webHook",
+          "component": "/Configuration/Integration/WebHook/index",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER"
+          ],
+          "locale": "menu.integration.webHook",
+          "label": "Webhook"
+        }
+      ],
+      "locale": "menu.integration",
+      "label": "系统集成"
+    },
+    {
+      "path": "/Configuration/system",
+      "name": "systemConfig",
+      "icon": "setting",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/Configuration/system/global",
+          "name": "globalConfig",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "routes": [
+            {
+              "path": "/Configuration/system/global/oem",
+              "name": "oem",
+              "component": "/Configuration/OEM/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.systemConfig.globalConfig.oem",
+              "label": "OEM"
+            },
+            {
+              "path": "/Configuration/system/global/customMenuManager",
+              "name": "customMenuManager",
+              "component": "/Configuration/CustomMenuManager/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.systemConfig.globalConfig.customMenuManager",
+              "label": "自定义菜单"
+            },
+            {
+              "path": "/Configuration/system/global/richEditor",
+              "name": "richEditor",
+              "component": "/Configuration/RichEditor/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.systemConfig.globalConfig.richEditor",
+              "label": "富文本编辑"
+            },
+            {
+              "path": "/Configuration/system/global/timeZone",
+              "name": "timeZone",
+              "component": "/Configuration/SystemTimezone/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.systemConfig.globalConfig.timeZone",
+              "label": "系统时区"
+            },
+            {
+              "path": "/Configuration/system/global/i18n",
+              "name": "i18n",
+              "component": "/Configuration/LanguageManage/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER",
+                "MANAGER"
+              ],
+              "locale": "menu.systemConfig.globalConfig.i18n",
+              "label": "国际化"
+            }
+          ],
+          "locale": "menu.systemConfig.globalConfig",
+          "label": "全域级配置"
+        },
+        {
+          "path": "/Configuration/system/section",
+          "name": "sectionConfig",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "routes": [
+            {
+              "path": "/Configuration/system/section/passWordPolicy",
+              "name": "passWordPolicy",
+              "component": "/Configuration/PasswordPolicy/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "hooks": [
+                "ntdev"
+              ],
+              "devMode": true,
+              "locale": "menu.systemConfig.sectionConfig.passWordPolicy",
+              "label": "密码参数配置"
+            },
+            {
+              "path": "/Configuration/system/section/parameterList",
+              "name": "parameterList",
+              "component": "/Configuration/SystemParameterList/index",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.systemConfig.sectionConfig.parameterList",
+              "label": "参数列表"
+            },
+            {
+              "path": "/Configuration/system/section/plugin",
+              "name": "plugin",
+              "component": "/Configuration/PluginFunctionList",
+              "authority": [
+                "ADMIN",
+                "SUPERMANAGER"
+              ],
+              "locale": "menu.systemConfig.sectionConfig.plugin",
+              "label": "插件功能清单"
+            }
+          ],
+          "locale": "menu.systemConfig.sectionConfig",
+          "label": "区域级配置"
+        }
+      ],
+      "locale": "menu.systemConfig",
+      "label": "系统配置"
+    }
+  ],
+  "DevOps": [
+    {
+      "path": "/DevOps/systemLogWarehouse",
+      "name": "systemLogWarehouse",
+      "icon": "systemLog",
+      "component": "/DevOps/IntegrationLogManagement",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "locale": "menu.systemLogWarehouse",
+      "label": "系统日志"
+    },
+    {
+      "path": "/DevOps/operationLog",
+      "name": "operationLog",
+      "icon": "log",
+      "component": "/DevOps/OperationLog/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.operationLog",
+      "label": "操作日志"
+    },
+    {
+      "path": "/DevOps/alertCenter",
+      "name": "alertCenter",
+      "icon": "alert",
+      "component": "/DevOps/AlertCenter/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER",
+        "USER"
+      ],
+      "locale": "menu.alertCenter",
+      "label": "告警中心"
+    },
+    {
+      "path": "/DevOps/PDA",
+      "name": "pda",
+      "icon": "pda",
+      "component": "/DevOps/PDA",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "hooks": [
+        "ntdev"
+      ],
+      "locale": "menu.pda",
+      "label": "虚拟PDA"
+    },
+    {
+      "path": "/DevOps/upgradeOnline",
+      "name": "upgradeOnline",
+      "icon": "upgrade",
+      "component": "/DevOps/UpgradeOnline/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.upgradeOnline",
+      "label": "在线升级"
+    },
+    {
+      "path": "/DevOps/performanceMonitoring",
+      "name": "performanceMonitoring",
+      "icon": "performanceMonitoring",
+      "component": "/DevOps/PerformanceMonitoring/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.performanceMonitoring",
+      "label": "性能监控"
+    },
+    {
+      "path": "/DevOps/feedback",
+      "name": "feedback",
+      "icon": "feedback",
+      "component": "/DevOps/FeedBack",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.feedback",
+      "label": "问题反馈"
+    },
+    {
+      "path": "/DevOps/utilBox",
+      "name": "utilBox",
+      "icon": "utilBox",
+      "component": "/DevOps/UtilBox/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.utilBox",
+      "label": "实用工具"
+    },
+    {
+      "path": "/DevOps/system/requestor",
+      "name": "requestor",
+      "icon": "api",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER"
+      ],
+      "component": "/Configuration/Requestor/index",
+      "locale": "menu.requestor",
+      "label": "接口请求库"
+    },
+    {
+      "path": "/DevOps/db",
+      "name": "db",
+      "icon": "db",
+      "component": "/DevOps/DataBase",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "hooks": [
+        "exp"
+      ],
+      "locale": "menu.db",
+      "label": "数据库操作"
+    },
+    {
+      "path": "/DevOps/dataManagementCenter",
+      "name": "dataManagementCenter",
+      "icon": "dataBase",
+      "component": "/DevOps/DataManagementCenter/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.dataManagementCenter",
+      "label": "数据管理中心"
+    }
+  ],
+  "Report": [
+    {
+      "path": "/Report/loadReport",
+      "name": "loadReport",
+      "icon": "loadReport",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "routes": [
+        {
+          "path": "/Report/loadReport/vehicleLoad",
+          "name": "vehicleLoad",
+          "component": "/Report/LoadReport/VehicleLoadReport",
+          "authority": [
+            "ADMIN",
+            "SUPERMANAGER",
+            "MANAGER"
+          ],
+          "locale": "menu.loadReport.vehicleLoad",
+          "label": "小车负载"
+        }
+      ],
+      "locale": "menu.loadReport",
+      "label": "负载报表"
+    },
+    {
+      "path": "/Report/taskReport",
+      "name": "taskReport",
+      "icon": "taskReport",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "component": "/Report/TaskReport/index",
+      "devMode": true,
+      "locale": "menu.taskReport",
+      "label": "任务报表"
+    }
+  ],
+  "LatentPod": [
+    {
+      "path": "/LatentPod/stationPickingManagement",
+      "name": "stationPickingManagement",
+      "icon": "stationPickingManagement",
+      "component": "/LatentPod/StationPickingManagement",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.stationPickingManagement",
+      "label": "站点拣选管理"
+    }
+  ],
+  "FlexibleSorting": [
+    {
+      "path": "/FlexibleSorting/sortingInformation",
+      "name": "sortingInformation",
+      "icon": "sortingInformation",
+      "component": "/FlexibleSorting/SortingInformation/index",
+      "authority": [
+        "ADMIN",
+        "SUPERMANAGER",
+        "MANAGER"
+      ],
+      "locale": "menu.sortingInformation",
+      "label": "分拣信息"
+    }
+  ]
+}

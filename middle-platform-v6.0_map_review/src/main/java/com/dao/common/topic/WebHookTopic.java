@@ -1,0 +1,99 @@
+package com.dao.common.topic;
+
+
+/**
+ * 需要在本地mq推送消息同时推送外部地址的topic
+ */
+public enum WebHookTopic {
+    //急停状态变化推送
+//    EMERGENCY_STOP_CHANGE(DaoPubCommonTopic.EMERGENCY_STOP_CHANGE),
+//
+//    //所有vehicle状态
+//    PLATFORM_MONITOR_OVERALL_VEHICLE_STATUS(DaoPubMonitorTopic.MONITOR_OVERALL_VEHICLE_STATUS),
+//
+//    //pod到站信息
+//    PLATFORM_MONITOR_POD_TO_WORKSTATION(DaoPubMonitorTopic.MONITOR_POD_TO_WORKSTATION),
+//    //货架位置发生改变
+//    POD_CELL_CHANGE(DaoPubCommonTopic.LOAD_CELL_CHANGE),
+//    //Vehicle到达该点的mq消息
+//    ARRIVE_SPECIFIED_CELL_MESSAGE(DaoPubCommonTopic.ARRIVE_SPECIFIED_CELL_MESSAGE),
+//
+//    CARRY_STORE_GROUP_TASK(DaoPubCommonTopic.CARRY_STORE_GROUP_TASK),
+//
+//
+//    //发送路由信息发生改变
+//    //MIX_ROBOT_ROUTE_CHANGING(MQConstant.MIX_ROBOT_ROUTE_CHANGING),
+//    //公用ACK
+//    PLATFORM_WCS_RCS_COMMON_ACK(DaoPubRcsTopic.PLATFORM_WCS_RCS_COMMON_ACK),
+//    //公用消息确认（必须带msgId）
+//    PLATFORM_RCS_COMMON_ACK(DaoPubCommonTopic.PLATFORM_RCS_COMMON_ACK),
+//
+//    RCS_CHARGING_PILE_START_CONNECTING(ChargerPubCommonTopic.RCS_CHARGING_PILE_START_CONNECTING),
+//
+//    RCS_CHARGING_PILE_START_CHARGING(ChargerPubCommonTopic.RCS_CHARGING_PILE_START_CHARGING),
+//
+//    RCS_CHARGING_PILE_END_CHARGE(ChargerPubCommonTopic.RCS_CHARGING_PILE_END_CHARGE),
+//
+//    RCS_CHARGING_PILE_CLEAR_ERROR(ChargerPubCommonTopic.RCS_CHARGING_PILE_CLEAR_ERROR),
+//    //告警中心消息推送
+//    //COORDINATOR_UI_PROBLEM_CHANGE(MQConstant.COORDINATOR_UI_PROBLEM_CHANGE),
+//
+//    //COORDINATOR_TEMPLATE_UI_SEND(TemplateConstant.TEMPLATE_UI_SEND),
+//    //推送暂停任务的事件至页面
+//    PLATFORM_MONITOR_PAUSE_TASK_EVENT(DaoPubMonitorTopic.MONITOR_PAUSE_TASK_EVENT),
+//
+//    //推送自动呼叫配置至页面
+//    PLATFORM_MONITOR_AUTO_TASK_CONFIG(DaoPubMonitorTopic.MONITOR_AUTO_TASK_CONFIG),
+//    //要求RCS重新加载配置
+//    PLATFORM_WCS_RCS_RELOAD_CONFIG(DaoPubRcsTopic.PLATFORM_WCS_RCS_RELOAD_CONFIG),
+//    //RCS配置订阅
+//    PLATFORM_WCS_RCS_CONFIG_RESPONSE(DaoPubRcsTopic.PLATFORM_WCS_RCS_CONFIG_RESPONSE),
+//    //pod状态 举例，发送给site1  s1_monitor_pod
+//    PLATFORM_MONITOR_POD(DaoPubMonitorTopic.MONITOR_LOAD),
+
+    //载具位置变化
+    PLATFORM_LOAD_CELL_CHANGE,
+    //储位变化
+    PLATFORM_STORE_CHANGE,
+    //车辆实时监控消息
+    PLATFORM_VEHICLE_REALTIME_INFO,
+    //车辆状态状态
+    PLATFORM_VEHICLE_COLOUR_CHANGE,
+    //所有vehicle电量情况
+    PLATFORM_VEHICLE_POWER_INFO,
+    //充电桩状态变化
+    PLATFORM_CHARGER_STATE_CHANGE,
+    //任务状态变化推送
+    PLATFORM_TASK_STATUS_CHANGE,
+    //车辆故障上报
+    PLATFORM_VEHICLE_ERROR_REPORT,
+    //告警中心消息推送
+    PLATFORM_PROBLEM_CHANGE,
+    //事件消息推送
+    PLATFORM_CUSTOM_EVENT_MESSAGE,
+    //分区急停
+    PLATFORM_PARTITION_ESTOP,
+
+    //暂停事件
+    PLATFORM_PAUSE,
+
+    //任务详情变化
+    PLATFORM_TASK_DETAIL,
+
+    //车辆急停状态
+    PLATFORM_VEHICLE_SCRAM,
+
+    //自定义消息推送
+    PLATFORM_CUSTOM_MESSAGE,
+
+    //订单推送
+    PLATFORM_ORDER_STATUS_CHANGE,
+
+    //站点状态推送
+    PLATFORM_STATION_STATUS_CHANGE,
+
+    //设备状态变化
+    PLATFORM_DEVICE_STATUS_CHANGE;
+
+
+}

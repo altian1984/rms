@@ -1,0 +1,84 @@
+[
+  {
+    "code": "ELEVATOR",
+    "name": "platform.device.elevator.name",
+    "desc": "platform.device.elevator.desc",
+    "isReadOnly": true,
+    "supportActions": [
+      {
+        "code": "ApplyElevator",
+        "name": "platform.device.elevator.ApplyElevator.name",
+        "desc": "platform.device.elevator.ApplyElevator.desc",
+        "blockingType": "HARD",
+        "isUserVisible": false,
+        "isReadOnly": true
+      },
+      {
+        "code": "CLOSE",
+        "name": "platform.device.elevator.CLOSE.name",
+        "desc": "platform.device.elevator.CLOSE.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "isReadOnly": true
+      },
+      {
+        "code": "OPEN",
+        "name": "platform.device.elevator.OPEN.name",
+        "desc": "platform.device.elevator.OPEN.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "isReadOnly": true
+      },
+      {
+        "code": "FIRST_FLOOR",
+        "name": "platform.device.elevator.FIRST_FLOOR.name",
+        "desc": "platform.device.elevator.FIRST_FLOOR.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "arriveLogic":0,
+        "isReadOnly": true,
+        "needSwitchLock": true
+      },
+      {
+        "code": "SENCOND_FLOOR",
+        "name": "platform.device.elevator.SENCOND_FLOOR.name",
+        "desc": "platform.device.elevator.SENCOND_FLOOR.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "arriveLogic": 1,
+        "isReadOnly": true,
+        "needSwitchLock": true
+      },
+      {
+        "code": "THIRD_FLOOR",
+        "name": "platform.device.elevator.THIRD_FLOOR.name",
+        "desc": "platform.device.elevator.THIRD_FLOOR.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "arriveLogic": 2,
+        "isReadOnly": true,
+        "needSwitchLock": true
+      },
+      {
+        "code": "FOURTH_FLOOR",
+        "name": "platform.device.elevator.FOURTH_FLOOR.name",
+        "desc": "platform.device.elevator.FOURTH_FLOOR.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "arriveLogic": 3,
+        "isReadOnly": true,
+        "needSwitchLock": true
+      },
+      {
+        "code": "FIFTH_FLOOR",
+        "name": "platform.device.elevator.FIFTH_FLOOR.name",
+        "desc": "platform.device.elevator.FIFTH_FLOOR.desc",
+        "blockingType": "HARD",
+        "isUserVisible": true,
+        "arriveLogic": 4,
+        "isReadOnly": true,
+        "needSwitchLock": true
+      }
+    ]
+  }
+]

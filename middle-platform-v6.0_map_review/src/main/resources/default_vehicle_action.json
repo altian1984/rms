@@ -1,0 +1,446 @@
+[
+  {
+    "actionCode": "Fetch",
+    "actionName": "取货",
+    "vehicleAction": {
+      "actionType": "Fetch",
+      "blockingType": "HARD",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "LOAD",
+          "value": "",
+          "valueDataType": "STRING",
+          "description": "adapter.simulator.action.parameter.description.LOAD",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.LOAD",
+          "code": "LOAD"
+        },
+        {
+          "key": "PICK_TIME",
+          "value": 6,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.PICK_TIME",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.PICK_TIME",
+          "code": "PICK_TIME"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  },
+  {
+    "actionCode": "Go",
+    "actionName": "路径导航",
+    "vehicleAction": {
+      "actionType": "Go",
+      "blockingType": "NONE",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "BACKWARD",
+          "value": "false",
+          "valueDataType": "BOOLEAN",
+          "description": "adapter.simulator.action.parameter.description.BACKWARD",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.BACKWARD",
+          "code": "BACKWARD"
+        },
+        {
+          "key": "accelerateSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.accelerateSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.accelerateSpeed",
+          "code": "accelerateSpeed"
+        },
+        {
+          "key": "decelerateSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.decelerateSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.decelerateSpeed",
+          "code": "decelerateSpeed"
+        },
+        {
+          "key": "emptyStraightForwardMaxSpeed",
+          "value": 1.2,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.emptyStraightForwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.emptyStraightForwardMaxSpeed",
+          "code": "emptyStraightForwardMaxSpeed"
+        },
+        {
+          "key": "emptyStraightBackwardMaxSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.emptyStraightBackwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.emptyStraightBackwardMaxSpeed",
+          "code": "emptyStraightBackwardMaxSpeed"
+        },
+        {
+          "key": "emptyCurveForwardMaxSpeed",
+          "value": 1.2,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.emptyCurveForwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.emptyCurveForwardMaxSpeed",
+          "code": "emptyCurveForwardMaxSpeed"
+        },
+        {
+          "key": "emptyCurveBackwardMaxSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.emptyCurveBackwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.emptyCurveBackwardMaxSpeed",
+          "code": "emptyCurveBackwardMaxSpeed"
+        },
+        {
+          "key": "heavyStraightForwardMaxSpeed",
+          "value": 1.2,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.heavyStraightForwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.heavyStraightForwardMaxSpeed",
+          "code": "heavyStraightForwardMaxSpeed"
+        },
+        {
+          "key": "heavyStraightBackwardMaxSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.heavyStraightBackwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.heavyStraightBackwardMaxSpeed",
+          "code": "heavyStraightBackwardMaxSpeed"
+        },
+        {
+          "key": "heavyCurveForwardMaxSpeed",
+          "value": 1.2,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.heavyCurveForwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.heavyCurveForwardMaxSpeed",
+          "code": "heavyCurveForwardMaxSpeed"
+        },
+        {
+          "key": "heavyCurveBackwardMaxSpeed",
+          "value": 1,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.heavyCurveBackwardMaxSpeed",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.heavyCurveBackwardMaxSpeed",
+          "code": "heavyCurveBackwardMaxSpeed"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  },
+  {
+    "actionCode": "Charge",
+    "actionName": "充电",
+    "vehicleAction": {
+      "actionType": "Charge",
+      "blockingType": "HARD",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "chargeTimeConsume",
+          "value": 60,
+          "valueDataType": "INTEGER",
+          "description": "adapter.simulator.action.parameter.description.chargeTimeConsume",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.chargeTimeConsume",
+          "code": "chargeTimeConsume"
+        },
+        {
+          "key": "actionBatteryLife",
+          "value": 8,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.actionBatteryLife",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.actionBatteryLife",
+          "code": "actionBatteryLife"
+        },
+        {
+          "key": "idleBatteryLife",
+          "value": 16,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.idleBatteryLife",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.idleBatteryLife",
+          "code": "idleBatteryLife"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  },
+  {
+    "actionCode": "Turn",
+    "actionName": "转弯",
+    "vehicleAction": {
+      "actionType": "Turn",
+      "blockingType": "SOFT",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "ANGLE",
+          "value": "0",
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.ANGLE",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.ANGLE",
+          "code": "ANGLE"
+        },
+        {
+          "key": "SPIN",
+          "value": "true",
+          "valueDataType": "BOOLEAN",
+          "description": "adapter.simulator.action.parameter.description.SPIN",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.SPIN",
+          "code": "SPIN"
+        },
+        {
+          "key": "DEFAULT_TURN_SPEED",
+          "value": 2,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.DEFAULT_TURN_SPEED",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.DEFAULT_TURN_SPEED",
+          "code": "DEFAULT_TURN_SPEED"
+        },
+        {
+          "key": "HEAVY_TURN_SPEED",
+          "value": 2.5,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.HEAVY_TURN_SPEED",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.HEAVY_TURN_SPEED",
+          "code": "HEAVY_TURN_SPEED"
+        },
+        {
+          "key": "TURN_FLAG",
+          "value": "true",
+          "valueDataType": "BOOLEAN",
+          "description": "adapter.simulator.action.parameter.description.TURN_FLAG",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.TURN_FLAG",
+          "code": "TURN_FLAG"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  },
+  {
+    "actionCode": "Put",
+    "actionName": "放货",
+    "vehicleAction": {
+      "actionType": "Put",
+      "blockingType": "HARD",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "LOAD",
+          "value": "",
+          "valueDataType": "STRING",
+          "description": "adapter.simulator.action.parameter.description.LOAD",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.LOAD",
+          "code": "LOAD"
+        },
+        {
+          "key": "VEHICLE_CONTAINER",
+          "value": "0",
+          "valueDataType": "STRING",
+          "description": "adapter.simulator.action.parameter.description.VEHICLE_CONTAINER",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.VEHICLE_CONTAINER",
+          "code": "VEHICLE_CONTAINER"
+        },
+        {
+          "key": "STORE",
+          "value": "",
+          "valueDataType": "STRING",
+          "description": "adapter.simulator.action.parameter.description.STORE",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.STORE",
+          "code": "STORE"
+        },
+        {
+          "key": "PUT_TIME",
+          "value": 6,
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.PUT_TIME",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.PUT_TIME",
+          "code": "PUT_TIME"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  },
+  {
+    "actionCode": "LoadTurn",
+    "actionName": "载具旋转",
+    "vehicleAction": {
+      "actionType": "LoadTurn",
+      "blockingType": "HARD",
+      "released": false,
+      "releaseTime": 0,
+      "actionParameters": [
+        {
+          "key": "ANGLE",
+          "value": "",
+          "valueDataType": "STRING",
+          "description": "adapter.simulator.action.parameter.description.ANGLE",
+          "isOptional": true,
+          "isSupportVariable": false,
+          "useDefault": false,
+          "isDefault": false,
+          "name": "adapter.simulator.action.parameter.name.ANGLE",
+          "code": "ANGLE"
+        },
+        {
+          "key": "LOAD_TURN_SPEED",
+          "value": "2.5",
+          "valueDataType": "FLOAT",
+          "description": "adapter.simulator.action.parameter.description.LOAD_TURN_SPEED",
+          "isOptional": false,
+          "isSupportVariable": false,
+          "useDefault": true,
+          "isDefault": true,
+          "name": "adapter.simulator.action.parameter.name.LOAD_TURN_SPEED",
+          "code": "LOAD_TURN_SPEED"
+        }
+      ],
+      "finishTime": 0,
+      "startTime": 0,
+      "responseTime": 0,
+      "executeTime": 0,
+      "updateEstimatedTime": false,
+      "estimatedTime": 0.0
+    },
+    "disable": false,
+    "hidden": false
+  }
+]

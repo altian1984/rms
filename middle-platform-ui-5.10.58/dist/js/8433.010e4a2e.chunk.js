@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[8433],{58433:(e,r,t)=>{t.r(r),t.d(r,{default:()=>u});var s=t(96540);let u=(0,s.memo)(e=>{let{}=e;return s.createElement("div",null,"SystemParameters")})}}]);

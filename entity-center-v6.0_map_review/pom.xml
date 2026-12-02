@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.dao</groupId>
+    <artifactId>entity-center</artifactId>
+    <version>v6.0.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <name>entity-center</name>
+    <description>date entity center</description>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <java.version>1.8</java.version>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <skipProguard>false</skipProguard>
+        <privateRepoUrl>http://121.41.45.208:10107/repository/rmp</privateRepoUrl>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>always</updatePolicy>
+            </snapshots>
+        </repository>
+    </repositories>
+
+    <distributionManagement>
+        <snapshotRepository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+        </snapshotRepository>
+        <repository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+        </repository>
+    </distributionManagement>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-mongodb</artifactId>
+            <version>2.2.6.RELEASE</version>
+            <exclusions>
+                <exclusion>
+                    <artifactId>mongodb-drive</artifactId>
+                    <groupId>org.mongodb</groupId>
+                </exclusion>
+                <exclusion>
+                    <groupId>org.slf4j</groupId>
+                    <artifactId>jcl-over-slf4j</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+            <version>2.2.6.RELEASE</version>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.40</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.datatype</groupId>
+            <artifactId>jackson-datatype-jsr310</artifactId>
+            <version>2.9.8</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.8.1</version>
+        </dependency>
+        <dependency>
+            <groupId>io.vertx</groupId>
+            <artifactId>vertx-core</artifactId>
+            <version>4.2.7</version>
+        </dependency>
+        <dependency>
+            <groupId>jakarta.validation</groupId>
+            <artifactId>jakarta.validation-api</artifactId>
+            <version>2.0.2</version>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <!--<finalName>${artifactId}</finalName>-->
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+                <includes>
+                    <include>**/version.txt</include>
+                    <include>**/application.yaml</include>
+                </includes>
+            </resource>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>false</filtering>
+                <excludes>
+                    <exclude>**/version.txt</exclude>
+                    <exclude>**/application.yaml</exclude>
+                </excludes>
+            </resource>
+        </resources>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.0.2</version>
+                <executions>
+                    <execution>
+                        <id>copy-resources</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>${basedir}/target</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <directory>${basedir}/target/classes</directory>
+                                    <includes>
+                                        <include>version.txt</include>
+                                    </includes>
+                                    <filtering>true</filtering>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.6.1</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>pl.project13.maven</groupId>
+                <artifactId>git-commit-id-plugin</artifactId>
+                <version>2.2.5</version>
+                <executions>
+                    <execution>
+                        <id>get-the-git-infos</id>
+                        <goals>
+                            <goal>revision</goal>
+                        </goals>
+                        <!-- *NOTE*: The default phase of revision is initialize, but in case you want to change it, you can do so by adding the phase here -->
+                        <phase>initialize</phase>
+                    </execution>
+                    <execution>
+                        <id>validate-the-git-infos</id>
+                        <goals>
+                            <goal>validateRevision</goal>
+                        </goals>
+                        <!-- *NOTE*: The default phase of validateRevision is verify, but in case you want to change it, you can do so by adding the phase here -->
+                        <phase>package</phase>
+                    </execution>
+                </executions>
+                <configuration>
+                    <verbose>true</verbose>
+                    <generateGitPropertiesFile>true</generateGitPropertiesFile>
+                    <injectAllReactorProjects>true</injectAllReactorProjects>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>2.22.1</version>
+                <configuration>
+                    <skip>true</skip>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>com.github.wvengen</groupId>
+                <artifactId>proguard-maven-plugin</artifactId>
+                <version>2.3.1</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>proguard</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <skip>${skipProguard}</skip>
+                    <injar>${project.build.finalName}.jar</injar>
+                    <outjar>${project.build.finalName}.jar</outjar>
+                    <proguardVersion>7.0.0</proguardVersion>
+                    <inLibsFilter>!META-INF/**,!META-INF/versions/9/**.class</inLibsFilter>
+                    <obfuscate>true</obfuscate>
+                    <options>
+                        <option>-dontshrink</option>
+                        <option>-dontoptimize</option>
+                        <option>-dontwarn com.dao.dto.**,com.dao.entity.**</option>
+                        <!-- This option will replace all strings in reflections method invocations with new class names.
+                        For example, invokes Class.forName('className')-->
+                        <option>-adaptclassstrings</option>
+                        <option>-obfuscationdictionary keywords.txt</option>
+                        <option>-classobfuscationdictionary windowsx.txt</option>
+                        <option>-packageobfuscationdictionary windows.txt</option>
+                        <option>-dontusemixedcaseclassnames</option>
+
+                        <!-- This option will save all original annotations and etc. Otherwise all we be removed from files.-->
+                        <option>-keepattributes Exceptions,InnerClasses,Signature,Deprecated,
+                            SourceFile,LineNumberTable,*Annotation*,EnclosingMethod
+                        </option>
+                        <!-- This option will save all original names in interfaces (without obfuscate).-->
+                        <option>-keepnames class **</option>
+                        <!--this will help to find spring bean when lib is referred by another jar-->
+                        <option>-keepdirectories</option>
+                        <!-- This option will save all original methods parameters in files defined in -keep sites,
+                        otherwise all param names will be obfuscate.-->
+                        <option>-keepparameternames</option>
+                        <!--<option>-useuniqueclassmembernames</option>-->
+                        <option>-keeppackagenames</option>
+                        <!--<option>-repackageclasses 'com.dao.myobfuscated'</option>-->
+                        <!-- This option will save all original class files (without obfuscate) but obfuscate all in domain package.-->
+                        <!--<option>-keep class-->
+                        <!--com.dao.controller.**,com.dao.repository.**,com.dao.interceptor.**,com.dao.config.**,-->
+                        <!--com.dao.WCSApplication,com.dao.dto.**,com.dao.entity.**,-->
+                        <!--!com.dao.** { *; }-->
+                        <!--</option>-->
+                        <!-- This option will save all original class files (without obfuscate) in service package-->
+                        <!--<option>-keep class com.slm.proguard.example.spring.boot.service { *; }</option>-->
+                        <!-- This option will save all original interfaces files (without obfuscate) in all packages.-->
+                        <!--<option>-keep interface * extends * { *; }</option>-->
+                        <!-- This option will save all original defined annotations in all class in all packages.-->
+                        <option>-keep class
+                            com.dao.dto.**,
+                            com.dao.entity.**,
+                            com.dao.AGVMap.**,
+                            com.dao.matrixMap.**,
+                            com.dao.traffic.**,
+                            com.dao.mapf.pojo.map.**,
+                            com.dao.certificate.**
+                            {*;}
+                        </option>
+                        <option>-keepclassmembers class ** {
+                            <!--@org.springframework.beans.factory.annotation.Autowired *;-->
+                            <!--@org.springframework.beans.factory.annotation.Value *;-->
+                            @org.springframework.context.annotation.Bean *;
+                            <!--@org.springframework.cache.annotation.Cacheable *;-->
+                            <!--@org.springframework.cache.annotation.CacheEvict *;-->
+                            <!--@org.springframework.cache.annotation.CachePut *;-->
+                            @org.springframework.stereotype.Controller *;
+                            @org.springframework.web.bind.annotation.* *;
+                            @org.springframework.cache.annotation.* *;
+                            public *;
+                            protected *;
+                            }
+                        </option>
+                        <!--<option>-keepclassmembers class com.dao.controller.**  {-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Autowired *;&ndash;&gt;-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Value *;&ndash;&gt;-->
+                        <!--*;-->
+                        <!--}-->
+                        <!--</option>-->
+                        <!--<option>-keepclassmembers class com.dao.repository.**  {-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Autowired *;&ndash;&gt;-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Value *;&ndash;&gt;-->
+                        <!--*;-->
+                        <!--}-->
+                        <!--</option>-->
+                    </options>
+                    <libs>
+                        <!-- Include main JAVA library required.-->
+                        <lib>${java.home}/lib/rt.jar</lib>
+                        <lib>${java.home}/lib/jce.jar</lib>
+                    </libs>
+                </configuration>
+            </plugin>
+
+            <!-- Maven assembly must be run after proguard obfuscation so it take already obfuscated files.-->
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>2.2.6.RELEASE</version>
+                <configuration>
+                    <includeSystemScope>true</includeSystemScope>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal>
+                        </goals>
+                        <configuration>
+                            <mainClass>com.dao.App</mainClass>
+                            <!--只安装可依赖包-->
+                            <attach>false</attach>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

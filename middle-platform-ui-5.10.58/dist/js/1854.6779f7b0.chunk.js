@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[1854],{1854:(e,t,r)=>{r.r(t),r.d(t,{default:()=>l});var u=r(96540);let l=(0,u.memo)(e=>{let{}=e;return u.createElement("div",null,"SpeedStrategy")})}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[5467],{45467:(e,r,u)=>{u.r(r),u.d(r,{default:()=>t});var l=u(96540);let t=(0,l.memo)(e=>{let{}=e;return l.createElement("div",null,"MapRecorder")})}}]);

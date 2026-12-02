@@ -1,0 +1,16 @@
+# 定义一个名为 'build-job' 的阶段（Job）
+build-job:
+  stage: build
+
+  # === 关键配置：指定 Runner ===
+  # 这一行告诉 GitLab，只有带有 'server2-ubuntu-shared' 标签的 Runner 才能运行这个 Job。
+  tags:
+    - server2-ubuntu-shared
+
+  script:
+    - echo "Starting build..."
+    - mvn clean deploy
+    - echo "Build complete."
+
+  only:
+    - /^deploy.*$/

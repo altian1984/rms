@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[2381],{42381:(e,u,r)=>{r.r(u),r.d(u,{default:()=>l});var t=r(96540);let l=(0,t.memo)(e=>{let{}=e;return t.createElement("div",null,"SortTaskQueue")})}}]);

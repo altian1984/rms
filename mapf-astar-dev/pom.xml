@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.dao</groupId>
+    <artifactId>mapf</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <java.version>1.8</java.version>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+        <skipProguard>false</skipProguard>
+        <privateRepoUrl>http://52.83.193.245:10107/repository/rmp</privateRepoUrl>
+    </properties>
+    <repositories>
+        <repository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>always</updatePolicy>
+            </snapshots>
+        </repository>
+    </repositories>
+
+    <distributionManagement>
+        <snapshotRepository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+        </snapshotRepository>
+        <repository>
+            <id>rmp</id>
+            <url>${privateRepoUrl}</url>
+        </repository>
+    </distributionManagement>
+
+    <dependencies>
+<!--        <dependency>-->
+<!--            <groupId>com.mushiny</groupId>-->
+<!--            <artifactId>middle-platform</artifactId>-->
+<!--            <version>5.9.0-SNAPSHOT</version>-->
+<!--            <scope>compile</scope>-->
+<!--            <type>jar</type>-->
+<!--        </dependency>-->
+        <dependency>
+            <groupId>org.jheaps</groupId>
+            <artifactId>jheaps</artifactId>
+            <version>0.14</version>
+        </dependency>
+        <dependency>
+            <groupId>com.dao</groupId>
+            <artifactId>entity-center</artifactId>
+            <version>v6.0.0-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.dao</groupId>
+            <artifactId>collision</artifactId>
+            <version>6.0.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-math3</artifactId>
+            <version>3.6.1</version>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.40</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>${artifactId}-${version}</finalName>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.6.1</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>2.22.1</version>
+                <configuration>
+                    <skip>true</skip>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>com.mushiny</groupId>
+                <artifactId>rms-maven-plugin</artifactId>
+                <version>1.0-SNAPSHOT</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>protect</goal>
+                        </goals>
+                        <phase>compile</phase>
+                    </execution>
+                </executions>
+                <configuration>
+                    <protectClassNames>
+                        <!--<protectClassName>AStarGraphBuilder</protectClassName>-->
+                    </protectClassNames>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>com.github.wvengen</groupId>
+                <artifactId>proguard-maven-plugin</artifactId>
+                <version>2.3.1</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>proguard</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <injar>${project.build.finalName}.jar</injar>
+                    <outjar>${project.build.finalName}.jar</outjar>
+                    <proguardVersion>7.0.0</proguardVersion>
+                    <inLibsFilter>!META-INF/**,!META-INF/versions/9/**.class</inLibsFilter>
+                    <obfuscate>true</obfuscate>
+                    <options>
+                        <option>-dontshrink</option>
+                        <option>-dontoptimize</option>
+                        <option>-dontwarn com.dao.dto.**,com.dao.entity.**</option>
+                        <!-- This option will replace all strings in reflections method invocations with new class names.
+                        For example, invokes Class.forName('className')-->
+                        <option>-adaptclassstrings</option>
+                        <option>-obfuscationdictionary keywords.txt</option>
+                        <option>-classobfuscationdictionary windowsx.txt</option>
+                        <option>-packageobfuscationdictionary windows.txt</option>
+                        <option>-dontusemixedcaseclassnames</option>
+
+                        <!-- This option will save all original annotations and etc. Otherwise all we be removed from files.-->
+                        <option>-keepattributes Exceptions,InnerClasses,Signature,Deprecated,
+                            SourceFile,LineNumberTable,*Annotation*,EnclosingMethod
+                        </option>
+                        <!-- This option will save all original names in interfaces (without obfuscate).-->
+                        <option>-keepnames class **</option>
+                        <!--this will help to find spring bean when lib is referred by another jar-->
+                        <option>-keepdirectories</option>
+                        <!-- This option will save all original methods parameters in files defined in -keep sites,
+                        otherwise all param names will be obfuscate.-->
+                        <option>-keepparameternames</option>
+                        <!--<option>-useuniqueclassmembernames</option>-->
+                        <option>-keeppackagenames</option>
+                        <!--<option>-repackageclasses 'com.mushiny.wcs.myobfuscated'</option>-->
+                        <!-- This option will save all original class files (without obfuscate) but obfuscate all in domain package.-->
+                        <!--<option>-keep class-->
+                        <!--com.mushiny.wcs.controller.**,com.mushiny.wcs.repository.**,com.mushiny.wcs.interceptor.**,com.mushiny.wcs.config.**,-->
+                        <!--com.mushiny.wcs.WCSApplication,com.mushiny.wcs.dto.**,com.mushiny.wcs.entity.**,-->
+                        <!--!com.mushiny.wcs.** { *; }-->
+                        <!--</option>-->
+                        <!-- This option will save all original class files (without obfuscate) in service package-->
+                        <!--<option>-keep class com.slm.proguard.example.spring.boot.service { *; }</option>-->
+                        <!-- This option will save all original interfaces files (without obfuscate) in all packages.-->
+                        <!--<option>-keep interface * extends * { *; }</option>-->
+                        <!-- This option will save all original defined annotations in all class in all packages.-->
+                        <option>-keep class
+                            com.dao.dto.**,
+                            com.dao.entity.**,
+                            com.dao.map.**,
+                            com.dao.mapc.arithmetic.**,
+                            com.dao.traffic.**
+                            {*;}
+                        </option>
+                        <option>-keepclassmembers class ** {
+                            <!--@org.springframework.beans.factory.annotation.Autowired *;-->
+                            <!--@org.springframework.beans.factory.annotation.Value *;-->
+                            @org.springframework.context.annotation.Bean *;
+                            <!--@org.springframework.cache.annotation.Cacheable *;-->
+                            <!--@org.springframework.cache.annotation.CacheEvict *;-->
+                            <!--@org.springframework.cache.annotation.CachePut *;-->
+                            @org.springframework.stereotype.Controller *;
+                            @org.springframework.web.bind.annotation.* *;
+                            @org.springframework.cache.annotation.* *;
+                            public *;
+                            protected *;
+                            }
+                        </option>
+                        <!--<option>-keepclassmembers class com.mushiny.wcs.controller.**  {-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Autowired *;&ndash;&gt;-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Value *;&ndash;&gt;-->
+                        <!--*;-->
+                        <!--}-->
+                        <!--</option>-->
+                        <!--<option>-keepclassmembers class com.mushiny.wcs.repository.**  {-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Autowired *;&ndash;&gt;-->
+                        <!--&lt;!&ndash;@org.springframework.beans.factory.annotation.Value *;&ndash;&gt;-->
+                        <!--*;-->
+                        <!--}-->
+                        <!--</option>-->
+                    </options>
+                    <libs>
+                        <!-- Include main JAVA library required.-->
+                        <lib>${java.home}/lib/rt.jar</lib>
+                        <lib>${java.home}/lib/jce.jar</lib>
+                    </libs>
+                </configuration>
+            </plugin>
+
+
+        </plugins>
+    </build>
+
+</project>

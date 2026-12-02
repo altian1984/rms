@@ -1,0 +1,93 @@
+package com.dao.common;
+
+/**
+ * @author：wangrifeng
+ * @date: 2020/4/15
+ */
+public class MQReceiveConstant {
+
+    //wcs->simulator
+    public static final String WCS_RCS_VEHICLE_LOGIN_RESPONSE = "WCS_RCS_VEHICLE_LOGIN_RESPONSE";
+
+    public static final String WCS_RCS_RCS_CONFIG_RESPONSE = "WCS_RCS_RCS_CONFIG_RESPONSE";
+
+    public static final String WCS_RCS_COMMON_ACK = "WCS_RCS_COMMON_ACK";
+
+    public static final String WCS_RCS_REQ_RCS_RELOAD_CONFIG = "WCS_RCS_REQ_RCS_RELOAD_CONFIG";
+
+    public static final String WCS_RCS_VEHICLE_CANCEL_TASK = "WCS_RCS_VEHICLE_CANCEL_TASK";
+
+    public static final String WCS_RCS_RCS_HEARTBEAT_RESPONSE = "WCS_RCS_RCS_HEARTBEAT_RESPONSE";
+
+    public static final String WCS_RCS_VEHICLE_RESUME = "WCS_RCS_VEHICLE_RESUME";
+
+    public static final String WCS_COORDINATOR_TRAFFIC_PATH_ACTION_TASK = "WCS_COORDINATOR_TRAFFIC_PATH_ACTION_TASK";
+
+    public static final String WCS_COORDINATOR_TRAFFIC_VEHICLE_CANCEL_TASK = "WCS_COORDINATOR_TRAFFIC_VEHICLE_CANCEL_TASK";
+
+    public static final String RCS_COORDINATOR_PATH_ACTION_ACK = "RCS_COORDINATOR_PATH_ACTION_ACK";
+
+    public static final String RCS_COORDINATOR_PATH_ACTION_VEHICLE_EXECUTE_INFO = "RCS_COORDINATOR_PATH_ACTION_VEHICLE_EXECUTE_INFO";
+
+    public static final String RCS_COORDINATOR_TASK_CANCEL_ACK = "RCS_COORDINATOR_TASK_CANCEL_ACK";
+
+    public static final String RCS_COORDINATOR_ACTION_FINISHED = "RCS_COORDINATOR_ACTION_FINISHED";
+
+    public static final String COORDINATOR_CHARGER_RELOAD = "COORDINATOR_CHARGER_RELOAD";
+
+    public static final String COORDINATOR_PROBLEM_DATA_CHANGE = "COORDINATOR_PROBLEM_DATA_CHANGE";
+
+    public static final String RCS_COORDINATOR_VEHICLE_PAUSE = "RCS_COORDINATOR_ALL_VEHICLE_PAUSE";
+
+    public static final String RCS_COORDINATOR_VEHICLE_RESUME = "RCS_COORDINATOR_VEHICLE_RESUME";
+
+    public static final String RCS_COORDINATOR_VEHICLE_REMOVE = "RCS_COORDINATOR_VEHICLE_REMOVE";
+
+    public static final String RCS_COORDINATOR_VEHICLE_OFFLINE = "RCS_COORDINATOR_VEHICLE_OFFLINE";
+
+
+    //充电服务->mixVehicle
+    /**
+     * 请求充电桩的地图点位
+     */
+    public static final String COORDINATOR_CHARGER_MAP_REQUEST = "COORDINATOR_CHARGER_MAP_REQUEST";
+
+    /**
+     * 充电桩状态改变
+     */
+    public static final String COORDINATOR_CHARGER_STATUS_CHARGE = "COORDINATOR_CHARGER_STATUS_CHARGE";
+
+    /**
+     * 充电桩心跳信息
+     */
+    public static final String COORDINATOR_CHARGER_HEART_BEAT = "COORDINATOR_CHARGER_HEART_BEAT";
+
+    public static final String CHARGER_COORDINATOR_SERVICE_HEARTBEAT = "CHARGER_COORDINATOR_SERVICE_HEARTBEAT";
+
+    /**
+     * 充电桩登陆消息
+     */
+    public static final String COORDINATOR_CHARGER_LOGIN = "COORDINATOR_CHARGER_LOGIN";
+
+    public static final String WCS_COORDINATOR_ACK = "WCS_COORDINATOR_ACK";
+
+    public static final String WCS_COORDINATOR_VEHICLE_LOGIN_RESPONSE = "WCS_COORDINATOR_VEHICLE_LOGIN_RESPONSE";
+
+    public static final String LATENT_LIFTING_RCS_COORDINATOR_RT_STATUS = "LATENT_LIFTING_RCS_COORDINATOR_RT_STATUS";
+
+    public static final String TOTE_RCS_COORDINATOR_RT_STATUS = "TOTE_RCS_COORDINATOR_RT_STATUS";
+    
+    public static final String FORK_LIFTING_RCS_COORDINATOR_RT_STATUS = "FORK_LIFTING_RCS_COORDINATOR_RT_STATUS";
+
+    public static final String SORTER_RCS_COORDINATOR_RT_STATUS = "SORTER_RCS_COORDINATOR_RT_STATUS";
+
+    public static final String LATENT_LIFTING_RCS_WCS_VEHICLE_LOGIN = "LATENT_LIFTING_RCS_WCS_VEHICLE_LOGIN";
+
+    public static final String LATENT_LIFTING_RCS_COORDINATOR_NETWORK_CHECK = "LATENT_LIFTING_RCS_COORDINATOR_NETWORK_CHECK";
+
+    /**
+     * 收到路由改变后的回复
+     */
+    public static final String MIX_ROBOT_ROUTE_CHANGE_ACK = "MIX_ROBOT_ROUTE_CHANGE_ACK";
+
+}

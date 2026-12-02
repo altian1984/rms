@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrms_gui=self.webpackChunkrms_gui||[]).push([[1870],{11870:(e,r,s)=>{s.r(r),s.d(r,{default:()=>a});var u=s(96540);let a=(0,u.memo)(()=>u.createElement("div",null,"TransferGantry"))}}]);
